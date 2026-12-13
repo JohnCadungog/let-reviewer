@@ -1,0 +1,5 @@
+﻿type,subject,lesson,text,choice_a,choice_b,choice_c,choice_d,answer,explanation_or_meaning,difficulty
+lesson,Life and Works of Rizal,Rizal’s Exile in Dapitan,"Rizal was exiled to Dapitan from 1892 to 1896. There he built a school, a clinic and a water system.",,,,,,,
+term,Life and Works of Rizal,Rizal’s Exile in Dapitan,Dapitan,,,,,,"Place of Rizal’s exile, 1892 to 1896",
+question,Life and Works of Rizal,Rizal’s Exile in Dapitan,Where was Rizal exiled from 1892 to 1896?,Calamba,Dapitan,Fort Santiago,Hong Kong,B,"He was exiled to Dapitan, Zamboanga del Norte.",easy
+question,Mathematics,,What is 25% of 80?,15,20,25,30,B,0.25 × 80 = 20,easy
