@@ -42,6 +42,7 @@ export function shuffle<T>(arr: T[]): T[] {
 const SECONDS_PER_ITEM: Record<ExamType, number> = {
   genEd: (EXAMS.genEd.minutes * 60) / EXAMS.genEd.items,
   profEd: (EXAMS.profEd.minutes * 60) / EXAMS.profEd.items,
+  spec: (EXAMS.spec.minutes * 60) / EXAMS.spec.items,
 }
 
 function make(mode: Mode, title: string, qs: Question[], feedback: boolean, timeLimitMs?: number, shortBy?: number): SessionState {
@@ -71,7 +72,7 @@ export interface StartOptions {
 async function pool(scope?: string, lessonId?: number) {
   if (lessonId) return db.questions.where('lessonId').equals(lessonId).toArray()
   if (!scope || scope === 'all') return db.questions.toArray()
-  if (scope === 'genEd' || scope === 'profEd') {
+  if (scope === 'genEd' || scope === 'profEd' || scope === 'spec') {
     const ids = SUBJECTS.filter((s) => s.exam === scope).map((s) => s.id)
     return db.questions.where('subject').anyOf(ids).toArray()
   }
@@ -110,19 +111,19 @@ export async function startSession(o: StartOptions): Promise<SessionState | null
     const qs = shuffle(await pool(o.subject, o.lessonId)).slice(0, count)
     if (!qs.length) return null
     const label = o.lessonId ? (await db.lessons.get(o.lessonId))?.title ?? 'Lesson' : scopeName(o.subject)
-    return make('quick', `Quick Drill · ${label}`, qs, true)
+    return make('quick', `Quick quiz · ${label}`, qs, true)
   }
   if (o.mode === 'weak') {
     const qs = (await weakRanked(o.subject)).slice(0, count)
     if (!qs.length) return null
-    return make('weak', 'Weak-Spot Drill', qs, true)
+    return make('weak', 'Practice my mistakes', qs, true)
   }
   if (o.mode === 'subject') {
     const all = shuffle(await pool(o.subject))
     const qs = all.slice(0, count)
     if (!qs.length) return null
     const exam = subject(o.subject!).exam
-    return make('subject', `Subject Test · ${subject(o.subject!).name}`, qs, false, qs.length * SECONDS_PER_ITEM[exam] * 1000, Math.max(0, count - qs.length))
+    return make('subject', `Practice test · ${subject(o.subject!).name}`, qs, false, qs.length * SECONDS_PER_ITEM[exam] * 1000, Math.max(0, count - qs.length))
   }
   if (o.mode === 'mock') {
     const exam = (o.subject as ExamType) ?? 'genEd'
@@ -139,23 +140,23 @@ export async function startSession(o: StartOptions): Promise<SessionState | null
     }
     if (!picked.length) return null
     const ordered = shuffle(picked)
-    return make('mock', `Mock Board Exam · ${EXAMS[exam].name}`, ordered, false, EXAMS[exam].minutes * 60_000 * (ordered.length / EXAMS[exam].items), EXAMS[exam].items - ordered.length)
+    return make('mock', `Full practice exam · ${EXAMS[exam].name}`, ordered, false, EXAMS[exam].minutes * 60_000 * (ordered.length / EXAMS[exam].items), EXAMS[exam].items - ordered.length)
   }
   if (o.mode === 'flagged') {
     const qs = shuffle(await db.questions.where('flagged').equals(1).toArray())
     if (!qs.length) return null
-    return make('flagged', 'Flagged questions', qs, true)
+    return make('flagged', 'Saved for later', qs, true)
   }
   if (o.mode === 'missed') {
     const qs = (await db.questions.bulkGet(o.ids ?? [])).filter((q): q is Question => !!q)
     if (!qs.length) return null
-    return make('missed', 'Missed questions', shuffle(qs), true)
+    return make('missed', 'Questions you missed', shuffle(qs), true)
   }
   return null
 }
 
 export function scopeName(scope?: string) {
   if (!scope || scope === 'all') return 'All subjects'
-  if (scope === 'genEd' || scope === 'profEd') return EXAMS[scope].name
+  if (scope === 'genEd' || scope === 'profEd' || scope === 'spec') return EXAMS[scope].name
   return subject(scope).name
 }

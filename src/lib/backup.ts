@@ -1,11 +1,11 @@
 import { db } from './db'
 
-const TABLES = ['lessons', 'terms', 'questions', 'cards', 'attempts', 'results', 'settings', 'activity'] as const
+const TABLES = ['lessons', 'terms', 'questions', 'cards', 'attempts', 'results', 'settings', 'activity', 'topics', 'levels', 'sheets', 'drafts'] as const
 
 export async function exportBackup() {
   const data: Record<string, unknown[]> = {}
   for (const t of TABLES) data[t] = await db.table(t).toArray()
-  return JSON.stringify({ app: 'let-reviewer', version: 1, exportedAt: new Date().toISOString(), data })
+  return JSON.stringify({ app: 'let-reviewer', version: 2, exportedAt: new Date().toISOString(), data })
 }
 
 const revive = (_k: string, v: unknown) =>

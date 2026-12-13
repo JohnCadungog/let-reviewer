@@ -1,7 +1,7 @@
 import { useCallback, useEffect, useState } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
 import { SubjectChip } from '../components/ui'
-import { db, type FlashCard } from '../lib/db'
+import { db, logActivity, type FlashCard } from '../lib/db'
 import { endOfToday, previewIntervals, rate, Rating, type Grade } from '../lib/srs'
 import { shuffle } from '../lib/session'
 import { subject } from '../lib/subjects'
@@ -20,6 +20,7 @@ async function loadDeck(deck: string | null, all: boolean) {
   else cards = await db.cards.toArray()
   const end = endOfToday()
   // interleave subjects: shuffle, so the review mixes topics like the real exam
+  cards = cards.filter((c) => c.inReview !== 0)
   return shuffle(all ? cards : cards.filter((c) => c.dueAt <= end))
 }
 
@@ -45,6 +46,10 @@ export default function Review() {
   }, [deck, all])
 
   const card = queue?.[0]
+  useEffect(() => {
+    // clearing the whole Daily Review counts toward the daily goal
+    if (!deck && !all && queue && queue.length === 0 && done > 0) logActivity(0, { reviewCleared: true })
+  }, [queue, done, deck, all])
   useEffect(() => {
     setFlipped(false)
     if (card) previewIntervals(card).then(setIvl)

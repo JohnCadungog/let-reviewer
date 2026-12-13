@@ -1,9 +1,10 @@
 import { useLiveQuery } from 'dexie-react-hooks'
 import { Link, useNavigate } from 'react-router-dom'
 import { Badge, Bar, pct } from '../components/ui'
-import { db, streak } from '../lib/db'
+import { db } from '../lib/db'
+import { streak } from '../services/streak'
 import { saveSession, startSession } from '../lib/session'
-import { EXAMS, subject, subjectsFor, type ExamType } from '../lib/subjects'
+import { EXAMS, EXAM_ORDER, subject, subjectsFor } from '../lib/subjects'
 
 export default function Progress() {
   const nav = useNavigate()
@@ -108,7 +109,7 @@ export default function Progress() {
         )}
       </div>
 
-      {(Object.keys(EXAMS) as ExamType[]).map((e) => (
+      {EXAM_ORDER.map((e) => (
         <div key={e} className="card stack">
           <div className="row between">
             <h2>{EXAMS[e].name}</h2>

@@ -1,6 +1,8 @@
 import { db, getSetting, setSetting } from './db'
 import { SAMPLE_LESSONS, SAMPLE_QUESTIONS } from '../data/samples'
 import { newCard } from './srs'
+import { SAMPLE_TOPICS } from '../data/topics'
+import { addPathCard, addTopic } from '../services/content'
 
 export async function seedIfEmpty() {
   if (await getSetting('seeded', false)) return
@@ -32,8 +34,24 @@ export async function seedIfEmpty() {
   })
 }
 
+/** Sample topics with level paths, added once (also for people who already had v1 or v2). */
+export async function seedTopics() {
+  if (await getSetting('seededV2', false)) return
+  await setSetting('seededV2', true)
+  for (const t of SAMPLE_TOPICS) {
+    const topicId = await addTopic(t.subject, t.title, true)
+    for (const [i, cards] of t.levels.entries())
+      for (const [front, back] of cards) await addPathCard(topicId, { front, back, level: i + 1, sample: true })
+    for (const q of t.questions ?? [])
+      await db.questions.add({ subject: t.subject, topicId, stem: q.stem, choices: q.choices, answer: q.answer, explanation: q.explanation, difficulty: 'easy', flagged: 0, sample: true, created: Date.now() })
+  }
+}
+
 export async function removeSamples() {
-  await db.transaction('rw', [db.lessons, db.terms, db.questions, db.cards, db.attempts], async () => {
+  await db.transaction('rw', [db.lessons, db.terms, db.questions, db.cards, db.attempts, db.topics, db.levels], async () => {
+    const ts = (await db.topics.filter((t) => !!t.sample).primaryKeys()) as number[]
+    await db.levels.where('topicId').anyOf(ts).delete()
+    await db.topics.bulkDelete(ts)
     const qs = (await db.questions.filter((q) => !!q.sample).primaryKeys()) as number[]
     await db.attempts.where('questionId').anyOf(qs).delete()
     await db.questions.bulkDelete(qs)

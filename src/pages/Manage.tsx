@@ -7,7 +7,9 @@ import { db, getSetting, setSetting, type Difficulty, type Question } from '../l
 import { download, importCsv, templateCsv, type ImportReport } from '../lib/csv'
 import { exportBackup, importBackup } from '../lib/backup'
 import { removeSamples } from '../lib/seed'
-import { EXAMS, subject, subjectsFor, type ExamType } from '../lib/subjects'
+import { EXAMS, EXAM_ORDER, subject, subjectsFor } from '../lib/subjects'
+import { GOALS, type Goal } from '../services/streak'
+import { TIMER_MODES, timerMode, type TimerMode } from '../services/study'
 
 function useCopy() {
   const toast = useToast()
@@ -24,7 +26,7 @@ function useCopy() {
 function SubjectSelect({ value, onChange }: { value: string; onChange: (v: string) => void }) {
   return (
     <select className="input" value={value} onChange={(e) => onChange(e.target.value)}>
-      {(Object.keys(EXAMS) as ExamType[]).map((e) => (
+      {EXAM_ORDER.map((e) => (
         <optgroup key={e} label={EXAMS[e].name}>
           {subjectsFor(e).map((s) => (
             <option key={s.id} value={s.id}>{s.name}</option>
@@ -59,6 +61,35 @@ export default function Manage() {
   )
 }
 
+function Choice<T extends string>({ label, hint, value, options, onPick }: { label: string; hint?: string; value: T | undefined; options: [T, string][]; onPick: (v: T) => void }) {
+  return (
+    <div className="field" role="group" aria-label={label}>
+      <span style={{ fontWeight: 600, fontSize: '0.92rem' }}>{label}</span>
+      {hint && <span className="hint">{hint}</span>}
+      <div className="seg wrap">
+        {options.map(([v, name]) => (
+          <button key={v} className={value === v ? 'on' : ''} onClick={() => onPick(v)}>{name}</button>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+function StudySettings() {
+  const goal = useLiveQuery(() => getSetting<Goal>('goal', 'light'), [])
+  const timer = useLiveQuery(() => timerMode(), [])
+  const mascot = useLiveQuery(() => getSetting<boolean>('mascot', true), [])
+  const lang = useLiveQuery(() => getSetting<'en' | 'tl'>('lapisLang', 'en'), [])
+  return (
+    <>
+      <Choice label="Daily goal" hint={goal ? GOALS[goal].desc : ''} value={goal} options={(Object.keys(GOALS) as Goal[]).map((g) => [g, GOALS[g].name])} onPick={(v) => setSetting('goal', v)} />
+      <Choice label="Default timer for levels" hint={timer ? TIMER_MODES[timer].desc : ''} value={timer} options={(Object.keys(TIMER_MODES) as TimerMode[]).map((t) => [t, TIMER_MODES[t].name])} onPick={(v) => setSetting('timerMode', v)} />
+      <Choice label="Lapis, your study buddy" value={mascot === undefined ? undefined : mascot ? 'on' : 'off'} options={[['on', 'Show'], ['off', 'Hide']]} onPick={(v) => setSetting('mascot', v === 'on')} />
+      <Choice label="Lapis talks in" value={lang} options={[['en', 'English'], ['tl', 'Taglish']]} onPick={(v) => setSetting('lapisLang', v)} />
+    </>
+  )
+}
+
 function Settings() {
   const { theme, setTheme } = useApp()
   const toast = useToast()
@@ -84,6 +115,7 @@ function Settings() {
           </button>
         </div>
       </label>
+      <StudySettings />
       <div className="field" role="group" aria-label="Appearance">
         <span style={{ fontWeight: 600, fontSize: '0.92rem' }}>Appearance</span>
         <div className="seg">
@@ -151,7 +183,7 @@ function ImportSection() {
       {err && <p className="notice warn small" role="alert">{err}</p>}
       {report && (
         <div className={`notice ${report.skipped.length ? 'warn' : 'ok'} small`} role="status">
-          Imported {report.lessons} new lessons, {report.terms} key terms and {report.questions} questions.
+          Imported {report.topics} new topics, {report.cards} level cards, {report.lessons} new lessons, {report.terms} key terms and {report.questions} questions.
           {report.skipped.length > 0 && (
             <>
               {' '}

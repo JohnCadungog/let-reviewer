@@ -60,7 +60,10 @@ export const endOfToday = () => {
   return d.getTime()
 }
 
-export const dueCards = () => db.cards.where('dueAt').belowOrEqual(endOfToday()).toArray()
+/** Cards still on the level path (inReview === 0) are not in daily review yet. */
+export const inReview = (c: FlashCard) => c.inReview !== 0
+export const dueCollection = () => db.cards.where('dueAt').belowOrEqual(endOfToday()).filter(inReview)
+export const dueCards = () => dueCollection().toArray()
 
 /** A missed question becomes (or resets) a flashcard so it comes back until it sticks. */
 export async function cardForMistake(q: { id?: number; subject: string; stem: string; choices: string[]; answer: number; explanation: string; lessonId?: number }) {

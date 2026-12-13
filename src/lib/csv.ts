@@ -1,6 +1,7 @@
 import { db, type Difficulty } from './db'
 import { findSubject } from './subjects'
 import { newCard } from './srs'
+import { addPathCard, addTopic } from '../services/content'
 
 /** RFC 4180-style CSV parser: quoted fields, escaped quotes, commas and newlines inside quotes. */
 export function parseCsv(text: string): string[][] {
@@ -40,19 +41,24 @@ export function parseCsv(text: string): string[][] {
 const esc = (v: string) => (/[",\n\r]/.test(v) ? `"${v.replace(/"/g, '""')}"` : v)
 export const toCsv = (rows: string[][]) => rows.map((r) => r.map(esc).join(',')).join('\r\n') + '\r\n'
 
-export const TEMPLATE_HEADER = ['type', 'subject', 'lesson', 'text', 'choice_a', 'choice_b', 'choice_c', 'choice_d', 'answer', 'explanation_or_meaning', 'difficulty']
+export const TEMPLATE_HEADER = ['type', 'subject', 'lesson', 'text', 'choice_a', 'choice_b', 'choice_c', 'choice_d', 'answer', 'explanation_or_meaning', 'difficulty', 'topic', 'level']
 
 export const TEMPLATE_ROWS: string[][] = [
   TEMPLATE_HEADER,
   ['lesson', 'Life and Works of Rizal', 'Rizal’s Exile in Dapitan', 'Rizal was exiled to Dapitan from 1892 to 1896. There he built a school, a clinic and a water system.', '', '', '', '', '', '', ''],
   ['term', 'Life and Works of Rizal', 'Rizal’s Exile in Dapitan', 'Dapitan', '', '', '', '', '', 'Place of Rizal’s exile, 1892 to 1896', ''],
   ['question', 'Life and Works of Rizal', 'Rizal’s Exile in Dapitan', 'Where was Rizal exiled from 1892 to 1896?', 'Calamba', 'Dapitan', 'Fort Santiago', 'Hong Kong', 'B', 'He was exiled to Dapitan, Zamboanga del Norte.', 'easy'],
-  ['question', 'Mathematics', '', 'What is 25% of 80?', '15', '20', '25', '30', 'B', '0.25 × 80 = 20', 'easy'],
+  ['question', 'Mathematics', '', 'What is 25% of 80?', '15', '20', '25', '30', 'B', '0.25 × 80 = 20', 'easy', 'Percent', ''],
+  ['card', 'Common Competencies', '', 'Julienne', '', '', '', '', '', 'Matchstick cut, about 3 mm × 3 mm × 5 cm', '', 'Basic knife cuts', '1'],
+  ['card', 'Common Competencies', '', 'Brunoise', '', '', '', '', '', 'Tiny dice, about 3 mm cubes, cut from julienne', '', 'Basic knife cuts', '1'],
+  ['card', 'Common Competencies', '', 'Chiffonade', '', '', '', '', '', 'Leafy herbs rolled and sliced into thin ribbons', '', 'Basic knife cuts', '2'],
 ]
 
 export const templateCsv = () => toCsv(TEMPLATE_ROWS)
 
 export interface ImportReport {
+  cards: number
+  topics: number
   lessons: number
   terms: number
   questions: number
@@ -61,7 +67,7 @@ export interface ImportReport {
 
 export async function importCsv(text: string): Promise<ImportReport> {
   const rows = parseCsv(text)
-  const report: ImportReport = { lessons: 0, terms: 0, questions: 0, skipped: [] }
+  const report: ImportReport = { cards: 0, topics: 0, lessons: 0, terms: 0, questions: 0, skipped: [] }
   if (!rows.length) return report
   const header = rows[0].map((h) => h.trim().toLowerCase())
   const col = (name: string) => header.indexOf(name)
@@ -95,6 +101,18 @@ export async function importCsv(text: string): Promise<ImportReport> {
     return id
   }
 
+  const topicCache = new Map<string, number>()
+  const topicId = async (subjectId: string, title: string) => {
+    if (!title) return undefined
+    const key = `${subjectId}|${title.toLowerCase()}`
+    if (!topicCache.has(key)) {
+      const before = await db.topics.count()
+      topicCache.set(key, await addTopic(subjectId, title))
+      if ((await db.topics.count()) > before) report.topics++
+    }
+    return topicCache.get(key)
+  }
+
   for (let i = 0; i < body.length; i++) {
     const r = body[i]
     const line = i + (hasHeader ? 2 : 1)
@@ -110,8 +128,23 @@ export async function importCsv(text: string): Promise<ImportReport> {
       report.skipped.push({ line, reason: 'The text column is empty' })
       continue
     }
-    if (type === 'lesson') {
-      await lessonId(subj.id, lessonTitle || 'Untitled lesson', text)
+    const tid = await topicId(subj.id, get(r, 'topic'))
+    if (type === 'card') {
+      const back = get(r, 'explanation_or_meaning')
+      if (!back) {
+        report.skipped.push({ line, reason: 'A card needs its answer in explanation_or_meaning' })
+        continue
+      }
+      if (!tid) {
+        report.skipped.push({ line, reason: 'A card needs a topic, so it can go on that topic’s level path' })
+        continue
+      }
+      const lv = parseInt(get(r, 'level'), 10)
+      await addPathCard(tid, { front: text, back, level: lv > 0 ? lv : undefined })
+      report.cards++
+    } else if (type === 'lesson') {
+      const lid = await lessonId(subj.id, lessonTitle || 'Untitled lesson', text)
+      if (tid && lid) await db.lessons.update(lid, { topicId: tid })
     } else if (type === 'term') {
       const meaning = get(r, 'explanation_or_meaning')
       if (!meaning) {
@@ -135,6 +168,7 @@ export async function importCsv(text: string): Promise<ImportReport> {
       await db.questions.add({
         subject: subj.id,
         lessonId: await lessonId(subj.id, lessonTitle),
+        topicId: tid,
         stem: text,
         choices,
         answer,
@@ -145,7 +179,7 @@ export async function importCsv(text: string): Promise<ImportReport> {
       })
       report.questions++
     } else {
-      report.skipped.push({ line, reason: `Type "${get(r, 'type')}" should be lesson, term or question` })
+      report.skipped.push({ line, reason: `Type "${get(r, 'type')}" should be card, lesson, term or question` })
     }
   }
   return report

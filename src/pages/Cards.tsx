@@ -3,10 +3,10 @@ import { Link } from 'react-router-dom'
 import { Badge } from '../components/ui'
 import { db, type CardSource } from '../lib/db'
 import { endOfToday } from '../lib/srs'
-import { EXAMS, subjectsFor, type ExamType } from '../lib/subjects'
+import { EXAMS, EXAM_ORDER, subjectsFor } from '../lib/subjects'
 
 const SOURCES: { id: CardSource; name: string; desc: string; color: string }[] = [
-  { id: 'note', name: 'My Notes', desc: 'Things you typed in to memorize', color: 'var(--blue)' },
+  { id: 'note', name: 'My notes', desc: 'Things you typed in to memorize', color: 'var(--blue)' },
   { id: 'mistake', name: 'Mistakes', desc: 'Questions you got wrong in drills', color: 'var(--coral)' },
   { id: 'lesson', name: 'Lesson key terms', desc: 'Highlighted terms from your lessons', color: '#D99A1E' },
   { id: 'question', name: 'Saved questions', desc: 'Questions you turned into cards', color: 'var(--green)' },
@@ -14,7 +14,7 @@ const SOURCES: { id: CardSource; name: string; desc: string; color: string }[] =
 
 export default function Cards() {
   const stats = useLiveQuery(async () => {
-    const all = await db.cards.toArray()
+    const all = (await db.cards.toArray()).filter((c) => c.inReview !== 0)
     const end = endOfToday()
     const by = (key: (c: (typeof all)[number]) => string) => {
       const m: Record<string, { due: number; total: number }> = {}
@@ -36,9 +36,9 @@ export default function Cards() {
       <div className="page-head">
         <div>
           <h1>Flashcards</h1>
-          <p>{stats.total} cards · reviews scheduled with spaced repetition</p>
+          <p>{stats.total} cards · each comes back right before you would forget it</p>
         </div>
-        <Link to="/lessons?tab=notes" className="btn small">+ Add card</Link>
+        <div className="row"><Link to="/sheets" className="btn small">Cheat sheets</Link><Link to="/notes" className="btn primary small">+ Add your own</Link></div>
       </div>
 
       <div className="card row between" style={{ padding: 20 }}>
@@ -73,7 +73,7 @@ export default function Cards() {
         </div>
       </div>
 
-      {(Object.keys(EXAMS) as ExamType[]).map((e) => (
+      {EXAM_ORDER.map((e) => (
         <div key={e} className="stack">
           <h2>{EXAMS[e].name}</h2>
           <div className="subject-grid">

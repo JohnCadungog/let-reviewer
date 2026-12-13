@@ -1,4 +1,4 @@
-export type ExamType = 'genEd' | 'profEd'
+export type ExamType = 'genEd' | 'profEd' | 'spec'
 
 export interface Subject {
   id: string
@@ -10,10 +10,13 @@ export interface Subject {
   items: number
 }
 
-export const EXAMS: Record<ExamType, { name: string; items: number; minutes: number }> = {
-  genEd: { name: 'General Education', items: 150, minutes: 120 },
-  profEd: { name: 'Professional Education', items: 150, minutes: 180 },
+export const EXAMS: Record<ExamType, { name: string; short: string; code: string; items: number; minutes: number; weight: number }> = {
+  genEd: { name: 'General Education', short: 'Gen Ed', code: 'GE', items: 150, minutes: 120, weight: 0.2 },
+  profEd: { name: 'Professional Education', short: 'Prof Ed', code: 'PE', items: 150, minutes: 180, weight: 0.4 },
+  spec: { name: 'Specialization: TLE', short: 'Specialization', code: 'SP', items: 150, minutes: 180, weight: 0.4 },
 }
+
+export const EXAM_ORDER: ExamType[] = ['genEd', 'profEd', 'spec']
 
 export const SUBJECTS: Subject[] = [
   { id: 'eng', name: 'Purposive Communication (English)', short: 'EN', exam: 'genEd', color: '#2F6FDE', items: 15 },
@@ -31,6 +34,12 @@ export const SUBJECTS: Subject[] = [
   { id: 'learn', name: 'Learners and Learning Principles', short: 'LL', exam: 'profEd', color: '#2C8F6E', items: 30 },
   { id: 'assess', name: 'Assessment of Learning', short: 'AS', exam: 'profEd', color: '#7A5BB0', items: 22 },
   { id: 'field', name: 'Field Study and Internship', short: 'FS', exam: 'profEd', color: '#B07A1E', items: 30 },
+  // Specialization: Technology and Livelihood Education (BTLEd), areas and weights from the PRC LEPT TOS (PQF Level 6)
+  { id: 'tle-common', name: 'Common Competencies (HE, IA, ICT, AFA)', short: 'CC', exam: 'spec', color: '#C0567A', items: 75 },
+  { id: 'tle-explore', name: 'Teaching Exploratory Courses', short: 'EX', exam: 'spec', color: '#2D8C9E', items: 42 },
+  { id: 'tle-method', name: 'Trainers’ Methodology', short: 'TM', exam: 'spec', color: '#6A7F2A', items: 15 },
+  { id: 'tle-assess', name: 'TLE Assessment and Evaluation', short: 'AE', exam: 'spec', color: '#8C5A3C', items: 10 },
+  { id: 'tle-research', name: 'TLE Research', short: 'RE', exam: 'spec', color: '#5468A8', items: 8 },
 ]
 
 const byId = new Map(SUBJECTS.map((s) => [s.id, s]))

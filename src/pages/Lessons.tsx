@@ -4,7 +4,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import { Badge, Icon, SubjectChip, useToast } from '../components/ui'
 import { db } from '../lib/db'
 import { newCard } from '../lib/srs'
-import { EXAMS, SUBJECTS, subject, subjectsFor, type ExamType } from '../lib/subjects'
+import { EXAMS, EXAM_ORDER, SUBJECTS, subject, subjectsFor } from '../lib/subjects'
 
 export default function Lessons() {
   const [params, setParams] = useSearchParams()
@@ -49,7 +49,7 @@ function LessonList() {
     )
   return (
     <>
-      {(Object.keys(EXAMS) as ExamType[]).map((e) => {
+      {EXAM_ORDER.map((e) => {
         const subs = subjectsFor(e).filter((s) => lessons.some((l) => l.subject === s.id))
         if (!subs.length) return null
         return (
@@ -87,7 +87,7 @@ function LessonList() {
 
 type NoteMode = 'term' | 'blank' | 'list'
 
-function Notes() {
+export function Notes() {
   const toast = useToast()
   const [mode, setMode] = useState<NoteMode>('term')
   const [subj, setSubj] = useState(SUBJECTS[0].id)
@@ -156,7 +156,7 @@ function Notes() {
         <label className="field">
           Subject
           <select className="input" value={subj} onChange={(e) => setSubj(e.target.value)}>
-            {(Object.keys(EXAMS) as ExamType[]).map((e) => (
+            {EXAM_ORDER.map((e) => (
               <optgroup key={e} label={EXAMS[e].name}>
                 {subjectsFor(e).map((s) => (
                   <option key={s.id} value={s.id}>{s.name}</option>
@@ -243,3 +243,18 @@ const SubjectChipLegend = () => (
     Each subject keeps one color everywhere, so the color itself reminds you of the subject. Example: <SubjectChip id="rizal" />
   </p>
 )
+
+export function NotesPage() {
+  return (
+    <div className="page">
+      <div className="page-head">
+        <div>
+          <Link to="/cards" className="btn ghost small">‹ Flashcards</Link>
+          <h1>My notes</h1>
+          <p>Type anything you want to memorize. It becomes a flashcard right away.</p>
+        </div>
+      </div>
+      <Notes />
+    </div>
+  )
+}

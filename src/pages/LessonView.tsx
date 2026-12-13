@@ -50,7 +50,7 @@ export default function LessonView() {
       <div className="page">
         <div className="card empty">
           <h2>Lesson not found</h2>
-          <Link to="/lessons" className="btn">Back to Lessons</Link>
+          <Link to="/subjects" className="btn">Back to Subjects</Link>
         </div>
       </div>
     )
@@ -85,7 +85,7 @@ export default function LessonView() {
   return (
     <div className="page">
       <div className="stack" style={{ gap: 8 }}>
-        <Link to="/lessons" className="btn ghost small" style={{ alignSelf: 'flex-start' }}>‹ Lessons</Link>
+        <Link to={`/subject/${lesson.subject}`} className="btn ghost small" style={{ alignSelf: 'flex-start' }}>‹ {subject(lesson.subject).name}</Link>
         <SubjectChip id={lesson.subject} />
         {editing ? (
           <input className="input" value={title} onChange={(e) => setTitle(e.target.value)} aria-label="Lesson title" />
@@ -95,8 +95,9 @@ export default function LessonView() {
       </div>
 
       <div className="row">
+        <Link to={`/sheet/lesson/${lesson.id}`} className="btn">Cheat sheet</Link>
         <button className="btn primary" onClick={drill} disabled={!qCount}>
-          {qCount ? `Drill this lesson (${qCount})` : 'No questions for this lesson yet'}
+          {qCount ? `Quiz me on this lesson (${qCount})` : 'No questions for this lesson yet'}
         </button>
         {terms.some((t) => !carded.has(t.id)) && (
           <button className="btn" onClick={addAll}>
@@ -131,7 +132,7 @@ export default function LessonView() {
                   if (!(await ask(`Delete "${lesson.title}" and its key terms? Its questions stay in the bank.`, 'Delete lesson'))) return
                   await db.terms.where('lessonId').equals(lessonId).delete()
                   await db.lessons.delete(lessonId)
-                  nav('/lessons')
+                  nav(`/subject/${lesson.subject}`)
                 }}
               >
                 <Icon name="trash" /> Delete lesson

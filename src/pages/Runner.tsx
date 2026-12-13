@@ -71,7 +71,7 @@ export default function Runner() {
           }),
         )
         for (const it of items) if (!it.correct) await cardForMistake(qs.get(it.questionId)!)
-        await logActivity(items.length)
+        await logActivity(items.length, { answers: items.length })
       }
       const id = await db.results.add({ mode: state.mode, title: state.title, at: Date.now(), durationMs: state.elapsedMs, items })
       clearSession()
@@ -119,7 +119,7 @@ export default function Runner() {
         })
         await db.attempts.add({ questionId: q.id!, subject: q.subject, lessonId: q.lessonId, correct, ms: spent, at: Date.now(), mode: s.mode })
         if (!correct) await cardForMistake(q)
-        await logActivity()
+        await logActivity(1, { answers: 1 })
       } else {
         update((p) => {
           const answers = [...p.answers]
@@ -167,7 +167,7 @@ export default function Runner() {
     const flagged = q.flagged === 1 ? 0 : 1
     await db.questions.update(q.id!, { flagged })
     setQs((m) => new Map(m).set(q.id!, { ...q, flagged }))
-    toast(flagged ? 'Flagged. Find it in Practice, Flagged questions.' : 'Flag removed')
+    toast(flagged ? 'Saved. Find it later under Practice, Saved for later.' : 'Removed from Saved for later')
   }, [q, toast])
 
   const makeCard = useCallback(async () => {
@@ -298,7 +298,7 @@ export default function Runner() {
         )}
         <div className="row">
           <button className={`btn small ${q.flagged ? 'on' : ''}`} onClick={toggleFlag} aria-pressed={q.flagged === 1}>
-            <Icon name="flag" /> {q.flagged ? 'Flagged' : 'Flag'}
+            <Icon name="flag" /> {q.flagged ? 'Saved for later' : 'Save for later'}
           </button>
           <button className="btn small" onClick={makeCard}>
             <Icon name="card_add" /> Make flashcard
@@ -317,7 +317,7 @@ export default function Runner() {
         </button>
       </div>
       <p className="xsmall muted center keys-hint">
-        Keys: <kbd>1</kbd>–<kbd>4</kbd> answer · <kbd>Enter</kbd> next · <kbd>F</kbd> flag
+        Keys: <kbd>1</kbd>–<kbd>4</kbd> answer · <kbd>Enter</kbd> next · <kbd>F</kbd> save for later
       </p>
     </div>
   )

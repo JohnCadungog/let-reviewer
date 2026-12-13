@@ -3,15 +3,15 @@ import { useState } from 'react'
 import { useNavigate, useSearchParams } from 'react-router-dom'
 import { Badge, useConfirm, useToast } from '../components/ui'
 import { db } from '../lib/db'
-import { EXAMS, subjectsFor, type ExamType } from '../lib/subjects'
+import { EXAMS, EXAM_ORDER, subjectsFor, type ExamType } from '../lib/subjects'
 import { loadSession, saveSession, startSession, type Mode } from '../lib/session'
 
 const MODES: { id: Mode; name: string; desc: string; color: string }[] = [
-  { id: 'quick', name: 'Quick Drill', desc: 'Short burst, answer shown after each item', color: 'var(--blue)' },
-  { id: 'weak', name: 'Weak-Spot Drill', desc: 'Questions you miss most, from your weakest subjects', color: 'var(--coral)' },
-  { id: 'subject', name: 'Subject Test', desc: 'One subject, timed, results at the end', color: '#8A4FC4' },
-  { id: 'mock', name: 'Mock Board Exam', desc: '150 items at real exam time and subject mix', color: 'var(--green)' },
-  { id: 'flagged', name: 'Flagged questions', desc: 'Items you marked to come back to', color: '#D99A1E' },
+  { id: 'quick', name: 'Quick quiz', desc: '10 questions. See the answer right after each one.', color: 'var(--blue)' },
+  { id: 'weak', name: 'Practice my mistakes', desc: 'Questions you got wrong before, until you get them right.', color: 'var(--coral)' },
+  { id: 'subject', name: 'Practice test', desc: 'One subject, timed. See your score at the end.', color: '#8A4FC4' },
+  { id: 'mock', name: 'Full practice exam', desc: '150 questions, timed like the real LET.', color: 'var(--green)' },
+  { id: 'flagged', name: 'Saved for later', desc: 'Questions you flagged to come back to.', color: '#D99A1E' },
 ]
 
 export default function Practice() {
@@ -41,7 +41,7 @@ export default function Practice() {
     if (loadSession() && !(await ask('You have an unfinished session. Starting a new one replaces it.', 'Start new'))) return
     const s = await startSession({ mode, subject: mode === 'mock' ? exam : scope, count })
     if (!s) {
-      toast('No questions here yet. Add some in Lessons, Add content.')
+      toast('No questions here yet. Add some from Settings and content.')
       return
     }
     saveSession(s)
@@ -55,7 +55,7 @@ export default function Practice() {
       <div className="page">
         <div className="page-head">
           <div>
-            <h1>Practice</h1>
+            <h1>All ways to practice</h1>
             <p>{counts.total} questions in your bank</p>
           </div>
         </div>
@@ -65,7 +65,7 @@ export default function Practice() {
               <span className="grow">
                 {m.name}
                 <br />
-                <span className="meta">{m.id === 'flagged' ? `${counts.flagged} flagged · ` : ''}{m.desc}</span>
+                <span className="meta">{m.id === 'flagged' ? `${counts.flagged} saved · ` : ''}{m.desc}</span>
               </span>
               <span aria-hidden="true">›</span>
             </button>
@@ -82,7 +82,7 @@ export default function Practice() {
     <div className="page">
       <div className="page-head">
         <div>
-          <button className="btn ghost small" onClick={() => setParams({})}>‹ All modes</button>
+          <button className="btn ghost small" onClick={() => setParams({})}>‹ Back</button>
           <h1>{meta.name}</h1>
           <p>{meta.desc}</p>
         </div>
@@ -90,7 +90,7 @@ export default function Practice() {
 
       {mode !== 'flagged' && (
         <div className="seg" role="tablist" aria-label="Exam">
-          {(Object.keys(EXAMS) as ExamType[]).map((e) => (
+          {EXAM_ORDER.map((e) => (
             <button
               key={e}
               role="tab"
