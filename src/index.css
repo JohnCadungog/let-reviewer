@@ -74,7 +74,11 @@ mark { background: var(--yellow); color: inherit; padding: 0 0.15em; border-radi
 .app { display: flex; min-height: 100dvh; }
 .main { flex: 1; min-width: 0; padding: 20px 16px calc(var(--tab-h) + 28px + env(safe-area-inset-bottom)); }
 .page { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 20px; }
-.page-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.page-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.page-head > div:first-child { flex: 1 1 240px; min-width: 0; }
+.page-head .btn, .page-head .row { flex: none; }
+.page-head .btn { white-space: nowrap; }
+.page > .back, .page > a.btn.ghost.small:first-child, .page > .btn.ghost.small:first-child { align-self: flex-start; }
 .page-head p { color: var(--ink-2); font-size: 0.95rem; }
 
 .tabbar {
@@ -95,6 +99,7 @@ mark { background: var(--yellow); color: inherit; padding: 0 0.15em; border-radi
 .seg button svg { width: 16px; height: 16px; vertical-align: -3px; }
 .keys-hint { display: none; }
 @media (hover: hover) and (pointer: fine) { .keys-hint { display: block; } }
+@media (hover: none) { kbd, .kbd-sep { display: none; } }
 
 @media (min-width: 900px) {
   .main { padding: 32px 32px 48px; }
@@ -155,8 +160,8 @@ mark { background: var(--yellow); color: inherit; padding: 0 0.15em; border-radi
 .btn.on { background: var(--blue-tint); border-color: var(--blue); color: var(--blue-ink); }
 
 /* Forms */
-label.field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 0.92rem; }
-label.field .hint { font-weight: 400; color: var(--ink-3); font-size: 0.82rem; }
+label.field, div.field { display: flex; flex-direction: column; gap: 6px; font-weight: 600; font-size: 0.92rem; }
+label.field .hint, div.field .hint { font-weight: 400; color: var(--ink-3); font-size: 0.82rem; }
 .input, select.input, textarea.input {
   width: 100%; min-height: 48px; padding: 10px 14px; border-radius: 12px; border: 1px solid var(--line);
   background: var(--surface); font-size: 1rem; font-weight: 400;
@@ -372,7 +377,7 @@ a.trail-card:hover { border-color: var(--c, var(--blue)); }
 .node.open { background: var(--c, var(--blue)); color: #fff; box-shadow: 0 0 0 4px color-mix(in srgb, var(--c, var(--blue)) 25%, transparent); }
 .node.done { background: var(--green); color: #fff; }
 .node.boss { border-radius: 12px; }
-@media (min-width: 700px) { .trail-step.alt { padding-left: 48px; } .trail::before { display: none; } }
+
 details > summary { cursor: pointer; min-height: 32px; }
 
 /* ---------- Cheat sheets ---------- */

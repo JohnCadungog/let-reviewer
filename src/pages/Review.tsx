@@ -136,7 +136,7 @@ export default function Review() {
             )}
           </>
         ) : (
-          <p className="hint">Say the answer in your head, then tap to check · <kbd>Space</kbd></p>
+          <p className="hint">Say the answer in your head, then tap to check<span className="kbd-sep"> · </span><kbd>Space</kbd></p>
         )}
       </div>
 
@@ -147,7 +147,7 @@ export default function Review() {
               <button key={x.g} className={`btn ${x.cls}`} onClick={() => grade(x.g)}>
                 {x.label}
                 <small>
-                  {ivl[x.g] ?? ''} · <kbd>{i + 1}</kbd>
+                  {ivl[x.g] ?? ''}<span className="kbd-sep"> · </span><kbd>{i + 1}</kbd>
                 </small>
               </button>
             ))}

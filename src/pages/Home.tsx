@@ -100,7 +100,7 @@ export default function Home() {
           <span className="grow">
             <span className="xsmall muted">Continue your path · {subject(next.path.topic.subject).name}</span>
             <strong>{next.path.topic.title}</strong>
-            <span className="small muted">{next.level.level === 0 ? 'Boss quiz' : `Level ${next.level.level}`} · {next.level.code}</span>
+            <span className="small muted">{next.level.level === 0 ? 'Boss quiz' : `Level ${next.level.level}`}</span>
           </span>
           <span className="btn primary">Play</span>
         </Link>

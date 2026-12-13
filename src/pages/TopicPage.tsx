@@ -2,7 +2,7 @@ import { useLiveQuery } from 'dexie-react-hooks'
 import { useState } from 'react'
 import { Link, useNavigate, useParams } from 'react-router-dom'
 import { Ring, Stars } from '../components/Ring'
-import { Icon, SubjectChip, useConfirm, useToast } from '../components/ui'
+import { Icon, useConfirm, useToast } from '../components/ui'
 import { db } from '../lib/db'
 import { addPathCard, BOSS, deleteTopic, topicPath, type LevelInfo } from '../services/content'
 import { subject } from '../lib/subjects'
@@ -165,7 +165,7 @@ export default function TopicPage() {
           </button>
         </div>
       </details>
-      <p className="xsmall muted"><SubjectChip id={s.id} /> Pass a level with 80% to unlock the next. Passed cards join your Daily Review.</p>
+      <p className="xsmall muted center">Pass a level with 80% to unlock the next. Passed cards join your Daily Review.</p>
     </div>
   )
 }
