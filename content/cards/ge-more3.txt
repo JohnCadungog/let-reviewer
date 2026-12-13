@@ -1,0 +1,113 @@
+@ rizal
+# Rizal: travels, ideas and legacy
+Rizal's first trip abroad | 1882 to Spain, to finish his studies and observe Europe
+Rizal's second trip abroad | 1888; traveled through Japan, the US and Europe
+Rizal in Hong Kong | Practiced ophthalmology (1891-1892) and planned a Filipino colony in Borneo
+Rizal's fiancée in Hong Kong period | Leonor Rivera married Henry Kipping in 1891
+Rizal's friend who helped print the Noli | Maximo Viola, who lent him money
+Rizal's views on revolution | Preferred reform and education; believed people must be ready for freedom
+Rizal and the Katipunan | Bonifacio sent Pio Valenzuela to Dapitan in 1896; Rizal disagreed with an immediate revolt
+Rizal volunteered as | Military doctor in Cuba; arrested on the way
+Rizal's trial | Military court martial, December 26, 1896
+Rizal's defense counsel | Lt. Luis Taviel de Andrade
+Rizal's last words (traditionally) | "Consummatum est" (It is finished)
+Rizal Day | December 30
+Rizal Monument | Luneta; designed by Richard Kissling ("Motto Stella")
+Rizal's languages | Knew over 20 languages and dialects (commonly cited 22)
+Rizal's scientific contributions in Dapitan | Collected specimens; species named after him (Draco rizali, Rhacophorus rizali, Apogonia rizali)
+Rizal's "Noli" character representing the reformist | Ibarra
+Rizal's "Fili" character representing the revolutionary | Simoun
+Rizal's "Fili" character representing the friar-educated students | Isagani, Basilio, Makaraig
+Padre Florentino | Priest who receives Simoun's last confession in El Fili
+Kabesang Tales | Farmer turned bandit after losing his land in El Fili
+Juli | Kabesang Tales' daughter in El Fili
+Doña Victorina | Filipina who pretends to be Spanish in the Noli
+Tasio the Philosopher | Wise old man considered crazy in the Noli
+Pilosopo Tasyo's writing | Wrote in hieroglyphics for future generations
+Rizal's "Letter to the Women of Malolos" date | 1889
+Morga's Sucesos author | Antonio de Morga (1609)
+Rizal's essay "Sobre la Indolencia de los Filipinos" | Published in La Solidaridad (1890)
+"Filipinas Dentro de Cien Años" | The Philippines a Century Hence, 1889-1890
+"Junto al Pasig" | Play written by Rizal as a student at Ateneo
+"El Consejo de los Dioses" | Allegorical play by Rizal honoring Cervantes
+"Mi Retiro" | Poem Rizal wrote in Dapitan
+"Canto del Viajero" | Rizal's "Song of the Traveler"
+"Mi Primera Inspiración" | Rizal poem written for his mother's birthday
+@ cw
+# Global economy and the Philippines
+Gross Domestic Product (GDP) | Total value of goods and services produced within a country
+Gross National Income (GNI) | GDP plus net income from abroad
+Inflation | General increase in prices
+Bangko Sentral ng Pilipinas | Central bank of the Philippines
+Tariff | Tax on imported goods
+Quota | Limit on the quantity of imports
+Balance of trade | Exports minus imports
+Trade deficit | Imports exceed exports
+Foreign direct investment | Investment by foreign companies in local businesses
+Philippine economic zones | Managed by PEZA (Philippine Economic Zone Authority)
+CREATE Act | RA 11534 (2021), corporate tax reform
+Public Service Act amendment | RA 11659 (2022), opened some sectors to foreign ownership
+Regional Comprehensive Economic Partnership (RCEP) | Large Asia-Pacific trade agreement; Philippines ratified in 2023
+International Criminal Court | The Philippines withdrew in 2019
+UNCLOS | UN Convention on the Law of the Sea; basis of the 2016 arbitral ruling
+Exclusive Economic Zone | 200 nautical miles from the baseline
+Territorial sea | 12 nautical miles from the baseline
+Philippine Maritime Zones Act | RA 12064 (2024)
+Archipelagic Sea Lanes Act | RA 12065 (2024)
+Global value chain | Production spread across several countries
+Gig economy | Short-term, freelance work through online platforms
+Fourth Industrial Revolution | Fusion of digital, physical and biological technologies (AI, robotics, IoT)
+Internet of Things | Everyday devices connected to the internet
+@ hist
+# Readings in Philippine history
+Readings in Philippine History | GE course using primary sources to study Philippine history
+Historiography | Writing of history; study of how history is written
+History from below | Focus on ordinary people rather than elites
+Pantayong Pananaw | Zeus Salazar's Filipino-centered perspective in history
+Teodoro Agoncillo | Historian; "Revolt of the Masses"; History of the Filipino People
+Renato Constantino | Nationalist historian; "The Philippines: A Past Revisited"
+William Henry Scott | Historian of pre-colonial Philippines; "Barangay"
+Gregorio Zaide | Prolific textbook historian
+Site of the First Mass controversy | Limasawa vs Masao (Butuan); National Historical Institute upheld Limasawa
+Cavite Mutiny accounts | Spanish (Izquierdo, Montero) vs Filipino (Pardo de Tavera) versions
+Retraction of Rizal controversy | Debate on whether Rizal retracted his writings against the Church
+Cry of Rebellion controversy | Disputed dates and places (Balintawak, Pugad Lawin, Kangkong)
+Agrarian reform | Distribution of land to farmers
+CARP | Comprehensive Agrarian Reform Program (RA 6657, 1988)
+PD 27 | Marcos' land reform for rice and corn lands (1972)
+Philippine constitutions | 1899 (Malolos), 1935, 1973, 1987 (plus the 1943 Japanese-sponsored and 1986 Freedom Constitution)
+Taxation history | From tributo under Spain to the modern income and value-added tax
+Philippine Commission | US body governing the Philippines (Schurman and Taft Commissions)
+William Howard Taft | First civil governor of the Philippines (1901)
+Jones Law creation | Philippine Senate and House replaced the Philippine Commission
+Hare-Hawes-Cutting Act | 1933 independence law rejected by the Philippine Legislature
+Quezon's Commonwealth programs | National language, social justice, defense
+Hukbalahap | Anti-Japanese guerrilla army later in rebellion against the government
+@ eth
+# Ethics: applied situations
+A cashier receives extra change by mistake. Ethical act? | Return the excess; honesty
+Copying a classmate's assignment | Academic dishonesty
+A worker reports a safety violation | Whistleblowing for the common good
+Lying to protect someone's feelings | White lie; debated in ethics
+Utilitarian view of lying to save lives | Permissible if it produces the greatest good
+Kantian view of lying | Always wrong; cannot be universalized
+Virtue ethics view of honesty | An honest person tells the truth out of good character
+Paying a bribe to get a permit faster | Corruption; unethical and illegal (RA 3019)
+RA 3019 | Anti-Graft and Corrupt Practices Act
+Plunder | Amassing ill-gotten wealth of at least ₱50 million (RA 7080)
+Ombudsman | Investigates public officials for wrongdoing
+Freedom of Information | EO 2 s. 2016 for the executive branch
+Moral principle of beneficence | Do good
+Moral principle of non-maleficence | Do no harm
+Principle of autonomy | Respect a person's right to decide
+Principle of justice (bioethics) | Fair distribution of benefits and burdens
+Euthanasia | Ending life to relieve suffering; ethically debated
+Abortion in the Philippines | Illegal under the Revised Penal Code
+Capital punishment in the Philippines | Abolished in 2006 (RA 9346)
+Social justice (1987 Constitution) | Article XIII
+Common good | Conditions that allow all members of society to flourish
+Subsidiarity | Decisions made at the lowest level possible
+Solidarity | Unity and shared responsibility for others
+Stewardship example | Planting trees, reducing waste
+Ethical consumerism | Buying products that are ethically produced
+Fair trade | Fair prices and conditions for producers

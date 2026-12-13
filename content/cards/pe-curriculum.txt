@@ -1,0 +1,218 @@
+@ curr
+# Curriculum foundations
+Curriculum | All the learning experiences planned and guided by the school
+Ralph Tyler | Tyler's rationale: four basic questions of curriculum (objectives, experiences, organization, evaluation)
+Hilda Taba | Grassroots (inductive) curriculum model; teachers design curriculum
+Franklin Bobbitt | Curriculum as preparation for adult life; activity analysis
+Wheeler's model | Cyclical curriculum development
+Kerr's model | Objectives, knowledge, learning experiences, evaluation interrelated
+Saylor and Alexander | Curriculum as a plan for providing learning opportunities
+Allan Glatthorn | Seven types of curriculum
+Recommended curriculum | Proposed by experts and organizations (DepEd, CHED)
+Written curriculum | Documents like curriculum guides and syllabi
+Taught curriculum | What teachers actually teach
+Supported curriculum | Resources that support teaching (textbooks, technology)
+Assessed curriculum | What is tested
+Learned curriculum | What students actually learn
+Hidden curriculum | Unintended lessons from school environment and practices
+Null curriculum | What is not taught (Eisner)
+Elliot Eisner | Explicit, implicit and null curriculum
+Subject-centered design | Curriculum organized around subjects
+Discipline design | Focus on the structure of academic disciplines
+Correlation design | Links two subjects while keeping them separate
+Broad fields design | Combines related subjects into one (general science, social studies)
+Learner-centered design | Built around learners' needs and interests
+Problem-centered design | Built around real-life problems
+Curriculum scope | Breadth and depth of content
+Curriculum sequence | Order in which content is taught
+Continuity (curriculum) | Vertical repetition of key concepts across levels
+Integration (curriculum) | Horizontal linking of content across subjects
+Articulation | Smooth connection across levels (vertical) and subjects (horizontal)
+Balance (curriculum) | Equal weight to all aspects of content and development
+Curriculum mapping | Aligning content, skills and assessment across grades
+Curriculum implementation | Putting the planned curriculum into practice
+Curriculum evaluation | Judging the worth of a curriculum
+CIPP model | Stufflebeam: Context, Input, Process, Product evaluation
+Formative curriculum evaluation | During development, to improve it
+Summative curriculum evaluation | At the end, to judge its effectiveness
+Stakeholders of curriculum | Learners, teachers, parents, administrators, community, government
+Curriculum guide (CG) | DepEd document listing standards and competencies
+Content standards | What learners should know
+Performance standards | What learners should be able to do with what they know
+Learning competencies | Specific knowledge and skills learners must show
+Most Essential Learning Competencies (MELCs) | Streamlined competencies for pandemic-time learning (2020)
+Spiral progression | K to 12 approach where topics are revisited with increasing depth
+Outcomes-Based Education (OBE) | Curriculum designed backward from intended learning outcomes (William Spady)
+Constructive alignment | John Biggs; align outcomes, teaching activities and assessment
+Understanding by Design (UbD) | Wiggins and McTighe; backward design
+Stages of backward design | 1. Desired results, 2. Acceptable evidence, 3. Learning plan
+Six facets of understanding (UbD) | Explain, interpret, apply, have perspective, empathize, have self-knowledge
+Enduring understanding | Big idea worth remembering beyond the classroom
+Essential question | Open-ended question that guides inquiry
+GRASPS | Goal, Role, Audience, Situation, Product/Performance, Standards for performance tasks
+WHERETO | UbD guide for planning learning activities
+# Objectives and lesson planning
+Instructional objective | Statement of what learners will be able to do after instruction
+SMART objective | Specific, Measurable, Attainable, Realistic, Time-bound
+ABCD of objectives | Audience, Behavior, Condition, Degree
+Original Bloom's taxonomy (1956) | Knowledge, comprehension, application, analysis, synthesis, evaluation
+Revised Bloom's taxonomy (2001) | Remember, understand, apply, analyze, evaluate, create (Anderson and Krathwohl)
+Highest level in revised Bloom's | Create
+Verbs for "remember" | List, define, recall, name, identify
+Verbs for "understand" | Explain, summarize, classify, paraphrase
+Verbs for "apply" | Use, solve, demonstrate, implement
+Verbs for "analyze" | Compare, differentiate, organize, attribute
+Verbs for "evaluate" | Judge, critique, defend, justify
+Verbs for "create" | Design, compose, construct, produce
+Knowledge dimension (revised Bloom's) | Factual, conceptual, procedural, metacognitive
+Cognitive domain | Thinking and knowledge
+Affective domain | Feelings, values, attitudes (Krathwohl)
+Krathwohl's affective levels | Receiving, responding, valuing, organization, characterization
+Psychomotor domain | Physical and motor skills
+Simpson's psychomotor levels | Perception, set, guided response, mechanism, complex overt response, adaptation, origination
+Dave's psychomotor levels | Imitation, manipulation, precision, articulation, naturalization
+Marzano's taxonomy | Retrieval, comprehension, analysis, knowledge utilization, metacognition, self-system
+SOLO taxonomy | Biggs and Collis: prestructural, unistructural, multistructural, relational, extended abstract
+Daily Lesson Log (DLL) | Template for teachers with more than 1 year experience, covering a week (DO 42 s. 2016)
+Detailed Lesson Plan (DLP) | Required for newly hired teachers (less than 1 year)
+Parts of a lesson plan | Objectives, subject matter, procedure, assessment, assignment
+4As of a lesson | Activity, Analysis, Abstraction, Application
+5Es model | Engage, Explore, Explain, Elaborate, Evaluate
+7Es model | Elicit, Engage, Explore, Explain, Elaborate, Evaluate, Extend
+Herbartian steps | Preparation, presentation, comparison/association, generalization, application
+Motivation in a lesson | Arouses interest at the start
+Review/drill | Recalls previous lessons
+Closure | Summarizes key points at the end of a lesson
+Set induction | Opening activity that prepares learners for the lesson
+# Methods and strategies
+Deductive method | From rule to examples (general to specific)
+Inductive method | From examples to rule (specific to general)
+Lecture method | Teacher-centered oral presentation
+Demonstration method | Teacher shows how to do something step by step
+Discovery method | Learners discover concepts through guided exploration
+Inquiry-based learning | Learners investigate questions through research and experimentation
+Problem-based learning | Learners solve an ill-structured real-world problem
+Project-based learning | Learners create a product over an extended time
+Cooperative learning | Small groups working toward a shared goal with individual accountability
+Elements of cooperative learning | Positive interdependence, individual accountability, face-to-face interaction, social skills, group processing (Johnson and Johnson)
+Jigsaw | Each member learns one part and teaches it to the group (Elliot Aronson)
+Think-Pair-Share | Think alone, discuss with a partner, share with the class
+Numbered Heads Together | Group members discuss; teacher calls a number to answer
+Round robin | Each member takes a turn sharing
+Socratic method | Teaching by asking probing questions
+Brainstorming | Generating many ideas without criticism
+Role playing | Learners act out situations to explore feelings and viewpoints
+Simulation | Imitation of a real-life situation
+Case study method | Analysis of a real or realistic situation
+Field trip | Learning by visiting places outside school
+Mastery learning | Benjamin Bloom; learners must master each unit before moving on
+Personalized System of Instruction | Fred Keller; self-paced mastery with proctors
+Direct instruction | Explicit, teacher-led, step-by-step teaching
+Gradual release of responsibility | I do, we do, you do
+Microteaching | Short teaching practice to a small group, focusing on one skill
+Team teaching | Two or more teachers plan and teach together
+Peer tutoring | Learners teach one another
+Reciprocal teaching | Summarizing, questioning, clarifying, predicting (Palincsar and Brown)
+Flipped classroom | Learners study content at home and do activities in class
+Blended learning | Combination of face-to-face and online learning
+Differentiated instruction | Adjusting content, process, product and learning environment to learners' needs
+Tiered activities | Same skill at different levels of difficulty
+Learning stations | Learners rotate among different activity areas
+KWL chart | What I Know, Want to know, Learned
+Graphic organizer | Visual tool to organize information (Venn diagram, concept map)
+Concept map | Diagram showing relationships among concepts (Novak)
+Fishbone diagram | Cause-and-effect organizer
+Venn diagram use | Comparing and contrasting
+Anticipation guide | Statements learners agree or disagree with before reading
+Exit ticket | Short response at the end of class to check understanding
+Wait time | Pause after asking a question; ideally 3 to 5 seconds (Mary Budd Rowe)
+Convergent question | Has one correct answer
+Divergent question | Has many possible answers
+Higher-order questions | Require analysis, evaluation or creation
+Leading question | Suggests the answer; should be avoided
+Integrative teaching | Connecting content across subjects
+Thematic teaching | Organizing instruction around a theme
+Content-based instruction | Teaching language through subject content
+Interdisciplinary approach | Combining two or more disciplines to study a topic
+Multidisciplinary approach | Several subjects look at one theme separately
+Transdisciplinary approach | Learning organized around real-world issues beyond subject lines
+Reflective teaching | Teachers think critically about their practice to improve
+Outcome of reflective practice (Schön) | Reflection-in-action and reflection-on-action
+Contextualization | Relating lessons to learners' local setting
+Localization | Using local materials and information in lessons
+Indigenization | Adapting lessons to the culture of indigenous learners
+# Educational technology
+Educational technology | Use of tools, processes and resources to improve teaching and learning
+Edgar Dale | Cone of Experience
+Base of Dale's cone | Direct, purposeful experiences (most concrete)
+Top of Dale's cone | Verbal symbols (most abstract)
+Order of Dale's cone (bottom to top) | Direct experiences, contrived, dramatized, demonstrations, field trips, exhibits, motion pictures/TV, recordings/radio/still pictures, visual symbols, verbal symbols
+Contrived experience | Edited copy of reality (models, mock-ups, simulations)
+Dramatized experience | Role-playing, plays, puppetry
+ASSURE model | Analyze learners, State objectives, Select methods/media/materials, Utilize, Require learner participation, Evaluate and revise
+ADDIE model | Analysis, Design, Development, Implementation, Evaluation
+SAMR model | Ruben Puentedura: Substitution, Augmentation, Modification, Redefinition
+Redefinition (SAMR) | Technology allows new tasks previously inconceivable
+Substitution (SAMR) | Technology replaces a tool with no functional change
+TPACK | Technological Pedagogical Content Knowledge (Mishra and Koehler)
+Instructional material criteria | Relevant, appropriate to learners, accurate, durable, attractive
+Realia | Real objects used in teaching
+Model | Three-dimensional representation of a real object
+Mock-up | Arrangement emphasizing certain features of a real thing
+Diorama | Three-dimensional scene in a small box
+Flannel board | Board covered with felt for sticking cutouts
+Overhead projector | Projects transparencies onto a screen
+Visualizer (document camera) | Projects real objects and documents
+Font size for slides | At least 24 points for readability
+6×6 rule | No more than 6 lines and 6 words per line on a slide
+Learning Management System (LMS) | Software for delivering and managing online courses (Moodle, Google Classroom)
+Synchronous learning | Real-time online learning (video calls)
+Asynchronous learning | Learning at one's own pace and time (recorded videos, forums)
+MOOC | Massive Open Online Course
+Open Educational Resources (OER) | Free materials that can be reused and adapted
+Creative Commons | Licenses that allow sharing with conditions
+Fair use | Limited use of copyrighted material for teaching without permission
+Copyright in the Philippines | RA 8293, Intellectual Property Code
+Cyberbullying | Bullying through digital technology
+RA 10175 | Cybercrime Prevention Act of 2012
+Digital citizenship | Responsible and ethical use of technology
+Digital footprint | Trail of data a person leaves online
+Netiquette | Etiquette in online communication
+Phishing | Fraud to steal personal data through fake messages
+Gamification | Using game elements in non-game settings
+Game-based learning | Learning through playing educational games
+Augmented reality | Digital elements laid over the real world
+Virtual reality | Fully immersive computer-generated environment
+Artificial intelligence in education | Adaptive learning, tutoring systems, generative tools; requires ethical and critical use
+DepEd Commons | DepEd online platform for open learning resources
+Self-Learning Modules (SLM) | Printed modules used in modular distance learning
+Modular distance learning | Learning through printed or digital modules at home
+Computer-assisted instruction | Use of computers to deliver instruction
+Drill and practice software | Programs that give repeated practice with feedback
+Tutorial software | Programs that teach new content step by step
+Simulation software | Programs that model real-world systems
+# New literacies and 21st century skills
+Literacy | Ability to read, write, compute and understand
+Functional literacy | Ability to use literacy skills in daily life
+Multiliteracies | New London Group; many modes and cultures of meaning-making
+Digital literacy | Ability to find, evaluate, create and communicate information using digital tools
+Media literacy | Ability to access, analyze, evaluate and create media
+Information literacy | Ability to find, evaluate and use information effectively
+Financial literacy | Understanding of money, saving, budgeting and investing
+Cultural literacy | Understanding of one's culture and others'
+Ecological literacy | Understanding of natural systems and sustainability
+Critical literacy | Questioning power, bias and perspective in texts
+Globalization literacy | Understanding global interconnections
+Social literacy | Ability to interact effectively with others
+Fake news | False information presented as news
+Lateral reading | Checking other sources to verify a website's credibility
+CRAAP test | Currency, Relevance, Authority, Accuracy, Purpose
+Echo chamber | Environment where one hears only views like one's own
+Filter bubble | Algorithms show content that matches past behavior
+21st century learning skills | Critical thinking, creativity, collaboration, communication
+Information, media and technology skills | 21st century skill set for digital-age learners
+Life and career skills | Flexibility, initiative, social skills, productivity, leadership
+Higher-order thinking skills (HOTS) | Analyzing, evaluating and creating
+PISA | Programme for International Student Assessment (OECD); tests 15-year-olds in reading, math, science
+TIMSS | Trends in International Mathematics and Science Study
+National Achievement Test (NAT) | DepEd test of learners' achievement in key grades

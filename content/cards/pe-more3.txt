@@ -1,0 +1,133 @@
+@ prof
+# Historical and philosophical foundations: more
+Plato's ideal teacher | Leads learners to recall truths already in the soul (dialectic method)
+Plato's The Republic | Describes education for the ideal state; allegory of the cave
+Allegory of the cave | Education as moving from ignorance (shadows) to truth (light)
+Aristotle's view of education | Develop virtue and reason; learning through the senses
+Quintilian | Roman educator; wrote Institutio Oratoria; against corporal punishment
+Saint Thomas Aquinas | Scholasticism; harmonized faith and reason
+Desiderius Erasmus | Renaissance humanist educator
+Martin Luther | Promoted universal education so people could read the Bible
+Ignatius of Loyola | Founded the Jesuits; Ratio Studiorum
+Ratio Studiorum | Jesuit plan of studies (1599)
+John Locke's tabula rasa | Mind at birth is a blank slate
+Jean-Jacques Rousseau's Émile | Child should learn naturally, guided by nature
+Herbert Spencer | "What knowledge is of most worth?" Science
+William Heard Kilpatrick | Project method
+Edward Thorndike in education | Educational measurement; laws of learning
+Lev Vygotsky in education | Social interaction drives learning
+Booker T. Washington | Industrial education for African Americans
+A.S. Neill | Summerhill School; freedom-based education
+Ivan Illich | Deschooling Society; criticized institutionalized schooling
+Nel Noddings | Ethics of care in education
+bell hooks | Teaching to Transgress; engaged pedagogy
+Maxine Greene | Imagination and aesthetic education
+Mortimer Adler | Paideia Proposal; Great Books
+Theodore Brameld | Reconstructionism
+George Counts | "Dare the School Build a New Social Order?"
+Philosophy of education: Behaviorism | Teacher shapes behavior with reinforcement
+Philosophy of education: Linguistic philosophy | Clarifying language and meaning
+Teacher with idealist philosophy | Emphasizes character, ideas and moral values
+Teacher with realist philosophy | Emphasizes facts, science and observation
+Teacher with pragmatist philosophy | Emphasizes experience, problem solving and what works
+Teacher with existentialist philosophy | Emphasizes learners' choices and personal meaning
+Teacher with essentialist philosophy | Emphasizes core subjects and discipline
+Teacher with progressivist philosophy | Emphasizes learners' interests and activity
+Teacher with perennialist philosophy | Emphasizes classics and timeless truths
+Teacher with reconstructionist philosophy | Emphasizes social change and justice
+Eastern philosophy: Confucianism in education | Respect for teachers, moral cultivation, rote learning of classics
+Eastern philosophy: Taoism | Harmony with nature; learning through simplicity
+Eastern philosophy: Buddhism | Mindfulness, compassion, the Middle Way
+Filipino philosophy of education | Rooted in values of family, faith, community (kapwa)
+Mabini's El Verdadero Decálogo | Ten commandments of patriotism and civic duty
+Rizal's views on education | Education is key to national progress and freedom
+Mabini on education | Education should develop love of country and virtue
+@ learn
+# More learning theories and development
+Classical vs operant conditioning | Classical: involuntary responses to stimuli; operant: voluntary behavior shaped by consequences
+Thorndike's trial and error | Learning through repeated attempts and success
+Law of effect application | Praise correct answers right away
+Spontaneous recovery example | A forgotten fear returns briefly after time
+Generalization example | A child afraid of one dog fears all dogs
+Discrimination example | A child knows the school bell from other bells
+Shaping example | Rewarding a shy learner first for raising a hand, then for answering
+Token economy example | Stars exchanged for free time
+Modeling example | Teacher shows the correct way to hold a knife
+Self-efficacy sources | Mastery experiences, vicarious experiences, verbal persuasion, emotional states
+Most powerful source of self-efficacy | Mastery experiences (past success)
+Bruner's discovery learning example | Learners find patterns in data without being told the rule
+Ausubel's meaningful learning | New ideas linked to existing knowledge
+Rote learning | Memorizing without understanding
+Gagné's learning hierarchy | Simple skills must be learned before complex ones
+Gagné's five learning outcomes | Verbal information, intellectual skills, cognitive strategies, motor skills, attitudes
+Gagné's nine events | Gain attention, inform objectives, recall prior learning, present content, guide learning, elicit performance, give feedback, assess, enhance retention and transfer
+Cognitive dissonance | Discomfort from holding conflicting beliefs (Festinger)
+Piaget vs Vygotsky | Piaget: development leads learning; Vygotsky: learning leads development
+Piaget's view of language | Thought comes before language
+Vygotsky's view of language | Language shapes thought
+Information processing: encoding | Changing information into a form that can be stored
+Information processing: storage | Keeping information over time
+Information processing: retrieval | Getting information out of memory
+Recognition vs recall | Recognition identifies (multiple choice); recall produces (essay)
+Dual coding theory | Allan Paivio; words and images together improve memory
+Levels of processing | Craik and Lockhart; deeper processing leads to better memory
+Primacy effect | Better recall of the first items
+Recency effect | Better recall of the last items
+Zeigarnik effect | Unfinished tasks are remembered better
+Attention span | Length of time one can focus; shorter in young children
+Selective attention | Focusing on one stimulus while ignoring others
+Executive functions | Working memory, inhibitory control, cognitive flexibility
+Emotional intelligence components | Self-awareness, self-regulation, motivation, empathy, social skills
+Temperament types (Thomas and Chess) | Easy, difficult, slow-to-warm-up
+Adolescent brain | Prefrontal cortex matures last; more risk-taking
+Peer pressure | Influence of peers to conform
+Moral development of girls (Gilligan) | Emphasis on care and relationships
+Middle childhood | About 6 to 12 years; industry, friendships, concrete thinking
+Early childhood | About 2 to 6 years; play, language explosion, preoperational thinking
+Infancy | Birth to about 2 years; attachment and sensorimotor learning
+Late adolescence | About 18 to early 20s; identity formation and independence
+Language milestone: first words | About 12 months
+Language milestone: two-word sentences | About 18 to 24 months
+Language milestone: vocabulary explosion | Around 18 months to 2 years
+Holophrase | Single word expressing a whole idea ("Milk!" = I want milk)
+Telegraphic speech | Two- or three-word sentences without small words ("Mommy go")
+Overregularization | Applying grammar rules too widely ("goed" for went)
+Physical development in adolescence | Growth spurt, secondary sex characteristics
+Girls' growth spurt | Usually earlier than boys'
+Self-concept in middle childhood | Based more on comparison with peers
+Identity crisis | Erikson's term for adolescents searching for who they are
+@ curr
+# More educational technology and media
+Instructional media selection criteria | Objectives, learner characteristics, content, practicality, cost
+Projected media | Slides, videos, multimedia projectors
+Non-projected media | Charts, models, realia, chalkboard
+Audio media | Radio, podcasts, recordings
+Multimedia | Combination of text, images, audio and video
+Hypermedia | Linked multimedia (web pages)
+Interactive whiteboard | Touch-sensitive display connected to a computer
+Mayer's multimedia principles | People learn better from words and pictures than words alone
+Coherence principle | Exclude extraneous words, pictures and sounds
+Redundancy principle | Do not add on-screen text that repeats narration
+Signaling principle | Highlight essential material
+Contiguity principle | Place words near corresponding pictures
+Segmenting principle | Present lessons in learner-paced segments
+Chart types | Tree, flow, tabular, pie, bar, line
+Flow chart | Shows steps of a process
+Tree chart | Shows development or hierarchy
+Pie chart | Shows parts of a whole
+Bar graph | Compares quantities
+Line graph | Shows trends over time
+Poster design principles | Simple, bold, one main idea, readable from a distance
+Educational radio/TV in the Philippines | DepEd TV and radio-based instruction during the pandemic
+Learning resource evaluation | Content accuracy, alignment, appropriateness, design
+LRMDS | Learning Resource Management and Development System (DepEd)
+Copyright of government works | Government works are not copyrighted, but approval needed for commercial use (RA 8293)
+Copyright duration (RA 8293) | Life of the author plus 50 years
+Plagiarism tools | Software that checks text similarity
+Online safety for learners | Protect personal information, report harassment
+Screen time guidance | Balance technology use with physical activity and rest
+Assistive technology | Devices that help learners with disabilities (screen readers, hearing aids)
+Screen reader | Software that reads text aloud for blind users
+Text-to-speech | Converts written text into spoken words
+Speech-to-text | Converts spoken words into text
+Accessibility features | Captions, alt text, adjustable fonts

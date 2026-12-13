@@ -1,0 +1,186 @@
+@ tle-explore
+# Meat, poultry and seafood fabrication
+Beef primal cuts | Chuck, rib, short loin, sirloin, round, brisket, shank, plate, flank
+Tenderloin | Most tender beef cut, from the short loin; for steaks and roasting
+Sirloin | Tender cut from the back; for steaks
+Rib-eye | Well-marbled steak from the rib section
+T-bone steak | Short loin cut with a T-shaped bone, tenderloin and strip
+Brisket | Tough breast cut; for braising, corned beef
+Chuck | Shoulder cut; for stews and ground beef
+Shank (beef) | Leg cut; for bulalo and osso buco
+Round | Hind leg; lean, for roasts and tapa
+Flank | Belly cut; for stir-fry and grilling, sliced against the grain
+Pork primal cuts | Shoulder (kasim), loin, belly (liempo), leg (pigue)
+Liempo | Pork belly
+Kasim | Pork shoulder
+Pigue | Pork leg (ham)
+Pata | Pork leg/knuckle; for crispy pata and paksiw
+Pork chop | Slice from the loin
+Spare ribs | From the belly side of the ribs
+Lamb | Meat from a sheep less than one year old
+Mutton | Meat from an older sheep
+Veal | Meat from a young calf
+Chevon | Goat meat
+Poultry classes | Chicken, duck, turkey, goose, guinea fowl, pigeon
+Broiler (chicken) | Young chicken, about 6 to 8 weeks old
+Roaster | Older, larger chicken for roasting
+Stewing hen | Mature hen; tough, best for moist cooking
+White meat of poultry | Breast and wings; less fat and connective tissue
+Dark meat of poultry | Legs and thighs; more myoglobin and fat
+Trussing | Tying poultry to keep its shape while cooking
+Eight-piece cut chicken | 2 breasts, 2 wings, 2 thighs, 2 drumsticks
+Supreme (chicken) | Boneless breast with the first wing bone attached
+Fish market forms: whole/round | As caught, not cleaned
+Drawn fish | Whole fish with entrails removed
+Dressed fish | Scaled, gutted, often head and fins removed
+Steak (fish) | Cross-section slice of a large dressed fish
+Fillet | Boneless side of fish
+Butterfly fillet | Two fillets joined by the belly skin
+Round fish | Fish with eyes on both sides and one fillet per side (bangus, tilapia)
+Flat fish | Fish with both eyes on one side; four fillets (sole, flounder)
+Deveining shrimp | Removing the intestinal tract along the back
+Live shellfish test | Shells closed or close when tapped
+Squid preparation | Remove head, ink sac, quill and skin
+Meat grading (US) | Prime, choice, select (by marbling)
+Aging meat | Holding meat to improve tenderness and flavor
+Mechanical tenderizing | Pounding, grinding, cutting
+Chemical tenderizing | Marinades with acid or enzymes (papain, bromelain)
+Marinade | Seasoned liquid to flavor and tenderize
+Brining | Soaking meat in salted water for moisture
+Rendering | Melting fat out of meat
+Deglazing | Adding liquid to a pan to dissolve browned bits (fond)
+Fond | Browned bits left in a pan after searing
+Larding | Inserting strips of fat into lean meat
+Barding | Covering lean meat with fat before roasting
+# Food processing: more methods and quality
+Fruit preserving: candying | Fruit soaked in increasing sugar concentrations
+Fruit leather | Puréed fruit dried into a thin sheet
+Dried mango | Philippine export processed by drying with sugar
+Banana chips | Fried or dried sliced bananas
+Vegetable pickles (atchara) ingredients | Green papaya, carrot, ginger, vinegar, sugar, salt
+Fish sauce processing | Fish and salt fermented for months; liquid drained
+Smoked fish process | Brining, draining, smoking
+Hot smoking | Smoking at higher temperatures that also cooks the fish (tinapa)
+Cold smoking | Smoking at low temperatures without cooking
+Drying methods | Sun drying, solar drying, oven or mechanical drying
+Solar dryer | Uses sun's heat in a covered dryer; cleaner than open sun drying
+Sun drying disadvantage | Contamination by dust, insects and weather
+Moisture content of dried fish | Low, to prevent microbial growth
+Brine concentration test | Hydrometer or salinometer
+Sterilizing jars | Boil for at least 10 minutes before filling
+Hot pack | Filling jars with hot food
+Raw (cold) pack | Filling jars with raw food, then adding hot liquid
+Venting (canning) | Releasing air from the pressure canner before pressurizing
+Can seam inspection | Checks double seams for leaks
+Swells in canned goods | Spoilage producing gas; discard
+Flat sour | Spoilage in cans with no gas; sour taste
+Quality control in processing | Checking raw materials, process and finished products
+Packaging functions | Protect, preserve, inform, attract buyers
+Primary packaging | In direct contact with the product
+Secondary packaging | Groups primary packages (boxes)
+Vacuum packing | Removing air before sealing to extend shelf life
+Modified atmosphere packaging | Replacing air with gas mixtures to extend shelf life
+Food additive | Substance added to food for preservation, color, flavor or texture
+Preservatives examples | Sodium benzoate, potassium sorbate, nitrites
+Antioxidant additive | Prevents rancidity (vitamin E, BHA, BHT)
+Rancidity | Spoilage of fats causing off odor and flavor
+Browning of cut fruit | Enzymatic browning; prevent with lemon juice or salt water
+Blanching before freezing vegetables | Inactivates enzymes that cause quality loss
+Shelf life | Period a product remains safe and of good quality
+Good Manufacturing Practices areas | Premises, equipment, personnel hygiene, sanitation, processing, storage
+Product costing for processed food | Raw materials + packaging + labor + overhead
+Product label nutrition facts | Serving size, calories, nutrients per serving
+# Food and beverage: drinks and bar basics
+Non-alcoholic beverages | Water, juices, coffee, tea, soft drinks, chocolate drinks
+Hot beverages | Coffee, tea, chocolate
+Cold beverages | Juices, iced tea, shakes, smoothies
+Smoothie | Blended fruit drink, often with yogurt or milk
+Shake | Blended drink with ice cream or milk
+Coffee species: Arabica | Mild, aromatic, more acidic; higher quality
+Coffee species: Robusta | Strong, bitter, more caffeine
+Kapeng barako | Liberica coffee from Batangas
+Coffee roast levels | Light, medium, dark
+French press | Coffee steeped then pressed with a plunger
+Drip coffee | Hot water poured over ground coffee through a filter
+Latte art | Designs made by pouring steamed milk into espresso
+Milk steaming temperature | About 60 to 65 °C
+Tea brewing: green tea water | About 70 to 80 °C to avoid bitterness
+Tea brewing: black tea water | Near boiling, about 95 to 100 °C
+Salabat | Filipino ginger tea
+Bar tools | Jigger, shaker, strainer, bar spoon, muddler
+Jigger | Measures liquor
+Shaker | Mixes drinks with ice
+Muddler | Crushes fruits and herbs in a glass
+Cocktail methods | Shake, stir, build, blend, layer
+Build method | Ingredients poured directly into the serving glass
+Garnishes for drinks | Citrus wedges, cherries, mint, olives
+Highball glass | Tall glass for mixed drinks
+Old-fashioned (rocks) glass | Short glass for drinks on ice
+Responsible service of alcohol | Do not serve minors or intoxicated guests
+Legal drinking age in the Philippines | 18 years old
+Lambanog | Philippine coconut liquor
+Tuba | Coconut palm wine
+Basi | Ilocano sugarcane wine
+# Dressmaking: tailoring and men's garments
+Tailoring | Making fitted garments, especially men's suits, trousers and jackets
+Tailored suit parts | Jacket, trousers, sometimes vest
+Lapel | Folded front edge of a jacket that continues the collar
+Vent (jacket) | Slit at the back hem of a jacket
+Single-breasted jacket | One row of buttons with narrow overlap
+Double-breasted jacket | Two rows of buttons with wide overlap
+Trousers measurements | Waist, hip, crotch, inseam, outseam, thigh, knee, bottom
+Pleated trousers | Have folds at the front waist for room
+Flat-front trousers | No pleats; slimmer look
+Fly front | Zipper or button opening at the front of trousers
+Welt pocket | Pocket with a strip of fabric finishing the opening
+Patch pocket | Pocket sewn on the outside of a garment
+Slant pocket | Diagonal side pocket of trousers
+Fusible interfacing | Bonds with heat from an iron
+Canvas (tailoring) | Stiff interlining that gives a jacket shape
+Pad stitching | Hand stitches that shape the lapel and collar
+Polo/shirt measurements | Neck, chest, shoulder, sleeve length, shirt length, cuff
+Barong measurements | Neck, chest, shoulder, sleeve, length, cuff
+School uniform construction | Common dressmaking project in TLE
+Quality check of a finished garment | Even seams, matched notches, correct fit, clean finish, no loose threads
+Production sewing | Assembly-line sewing in garment factories
+Costing a garment | Fabric + notions + labor + overhead + profit
+# Caregiving and housekeeping: more procedures
+Assisting with ambulation | Help client walk using a gait belt, standing on the weak side
+Using a cane | Held on the strong side; move cane with the weak leg
+Wheelchair safety | Lock brakes before transferring
+Transfer bed to wheelchair | Place chair at the strong side, lock wheels, assist pivot
+Range of motion exercises | Moving joints through their full range to prevent stiffness
+Passive ROM | Caregiver moves the client's joints
+Active ROM | Client moves joints independently
+Oral care for an unconscious client | Position on side; use swabs; avoid aspiration
+Denture care | Clean over a basin of water or towel to prevent breakage
+Shaving a client | Shave in the direction of hair growth
+Assisting with eating for a visually impaired client | Describe food positions using clock directions
+Measuring urine output | Use a graduated container
+Specimen collection | Label properly with name, date and time
+Bedpan use | Warm it, place under the client, provide privacy
+Hot water bag precaution | Check temperature and cover to prevent burns
+Infection control: soiled linen | Hold away from the body; never shake
+Communication with the elderly | Speak clearly, face them, be patient
+Communication with the hearing impaired | Face the person, speak clearly, use gestures or writing
+Palliative care | Comfort care for serious illness
+Hospice care | End-of-life care focused on comfort
+Death care (post-mortem) | Respectful care of the body after death
+Caregiver stress | Exhaustion from caring for others; needs rest and support
+Mattress turning | Done regularly to even out wear
+Bathroom amenities restocking | Replace guest supplies during room cleaning
+Glass cleaning | Use glass cleaner and lint-free cloth, top to bottom
+Dusting technique | Dust from high to low with a damp cloth
+Mopping technique | Figure-eight motion, starting from the far corner toward the exit
+Carpet care | Vacuum daily; deep-clean periodically
+Stain on carpet | Blot, do not rub
+Hotel room inspection | Supervisor checks cleaned rooms before releasing them
+Room checklist | List of items to clean and check in a room
+Housekeeping report | Room status report sent to the front office
+Linen discard | Torn or stained linen removed from service
+Laundry water temperature for whites | Hot water
+Laundry water temperature for colors | Cold or warm to prevent fading
+Washing machine overload | Reduces cleaning and damages the machine
+Dry cleaning | Cleaning with solvents instead of water
+Starching | Stiffens fabric
+Bluing | Makes white fabrics look whiter

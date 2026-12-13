@@ -1,0 +1,307 @@
+@ sci
+# Biology and the human body
+Cell | Basic unit of structure and function of living things
+Robert Hooke | First to see and name cells (cork, 1665)
+Anton van Leeuwenhoek | First to observe living microorganisms; Father of Microbiology
+Cell theory proponents | Schleiden (plants), Schwann (animals), Virchow (cells come from cells)
+Nucleus | Control center of the cell; contains DNA
+Mitochondria | Powerhouse of the cell; site of cellular respiration
+Ribosome | Site of protein synthesis
+Chloroplast | Site of photosynthesis in plant cells
+Cell wall | Rigid outer layer of plant cells, made of cellulose
+Cell membrane | Controls what enters and leaves the cell
+Vacuole | Storage of water and materials; large in plant cells
+Golgi apparatus | Packages and ships proteins
+Endoplasmic reticulum | Transports materials; rough ER has ribosomes
+Lysosome | Contains digestive enzymes; suicide bag of the cell
+Prokaryote | Cell without a true nucleus (bacteria)
+Eukaryote | Cell with a true nucleus (plants, animals, fungi)
+Mitosis | Cell division producing two identical diploid cells (growth, repair)
+Meiosis | Cell division producing four haploid sex cells (gametes)
+Stages of mitosis | Prophase, metaphase, anaphase, telophase (PMAT)
+Human chromosome number | 46 (23 pairs)
+DNA | Deoxyribonucleic acid; carries genetic information
+DNA bases | Adenine, thymine, guanine, cytosine (A-T, G-C)
+RNA base replacing thymine | Uracil
+Watson and Crick | Described the double helix structure of DNA (1953)
+Gregor Mendel | Father of Genetics; experiments with pea plants
+Dominant trait | Trait that shows when at least one dominant allele is present
+Recessive trait | Trait that shows only when two recessive alleles are present
+Genotype | Genetic makeup (e.g., Tt)
+Phenotype | Observable trait (e.g., tall)
+Homozygous | Two identical alleles (TT or tt)
+Heterozygous | Two different alleles (Tt)
+Tt × Tt phenotype ratio | 3 : 1
+Tt × Tt genotype ratio | 1 TT : 2 Tt : 1 tt
+Sex chromosomes of a male | XY
+Mutation | Change in the DNA sequence
+Charles Darwin | Theory of evolution by natural selection; On the Origin of Species (1859)
+Natural selection | Organisms better adapted to their environment survive and reproduce
+Taxonomy levels | Domain, kingdom, phylum, class, order, family, genus, species
+Carolus Linnaeus | Father of Taxonomy; binomial nomenclature
+Binomial nomenclature | Two-part scientific name: genus and species (Homo sapiens)
+Photosynthesis equation | 6CO₂ + 6H₂O + light → C₆H₁₂O₆ + 6O₂
+Cellular respiration | Glucose + oxygen → carbon dioxide + water + energy (ATP)
+ATP | Adenosine triphosphate; energy currency of the cell
+Chlorophyll | Green pigment that absorbs light for photosynthesis
+Stomata | Tiny pores in leaves for gas exchange
+Xylem | Plant tissue that carries water up from roots
+Phloem | Plant tissue that carries food (sugars)
+Transpiration | Loss of water vapor from leaves
+Producer | Organism that makes its own food (plants)
+Consumer | Organism that eats other organisms
+Decomposer | Breaks down dead matter (bacteria, fungi)
+Food chain | Path of energy from one organism to the next
+10% rule | About 10% of energy passes to the next trophic level
+Mutualism | Both organisms benefit (bee and flower)
+Commensalism | One benefits, the other is unaffected (barnacle on a whale)
+Parasitism | One benefits, the other is harmed (tick on a dog)
+Biodiversity | Variety of life in an area
+Ecosystem | Living things interacting with their nonliving environment
+Biotic factors | Living parts of an ecosystem
+Abiotic factors | Nonliving parts (sunlight, water, soil, temperature)
+Largest organ of the human body | Skin
+Largest internal organ | Liver
+Longest bone | Femur (thigh bone)
+Smallest bone | Stapes (in the middle ear)
+Number of bones in an adult | 206
+Heart chambers | Four: two atria and two ventricles
+Artery | Carries blood away from the heart
+Vein | Carries blood back to the heart
+Capillary | Smallest blood vessel; site of exchange
+Red blood cells | Carry oxygen using hemoglobin
+White blood cells | Fight infection
+Platelets | Help blood clot
+Universal donor blood type | O negative
+Universal recipient blood type | AB positive
+Alveoli | Air sacs in the lungs where gas exchange occurs
+Small intestine | Main site of digestion and absorption
+Large intestine | Absorbs water; forms feces
+Villi | Finger-like projections in the small intestine that increase absorption
+Pancreas | Produces insulin and digestive enzymes
+Insulin | Hormone that lowers blood sugar
+Nephron | Functional unit of the kidney
+Neuron | Nerve cell; basic unit of the nervous system
+Cerebrum | Largest part of the brain; thinking, memory, voluntary action
+Cerebellum | Coordinates balance and movement
+Medulla oblongata | Controls breathing, heartbeat and blood pressure
+Pituitary gland | Master gland of the endocrine system
+Thyroid gland | Regulates metabolism; needs iodine
+Vitamin A deficiency | Night blindness
+Vitamin C deficiency | Scurvy
+Vitamin D deficiency | Rickets
+Vitamin B1 (thiamine) deficiency | Beriberi
+Iodine deficiency | Goiter
+Iron deficiency | Anemia
+Antibiotics work against | Bacteria (not viruses)
+Vaccine | Stimulates the immune system to make antibodies against a disease
+Edward Jenner | Developed the first vaccine (smallpox)
+Alexander Fleming | Discovered penicillin (1928)
+Louis Pasteur | Germ theory; pasteurization; rabies vaccine
+Dengue vector | Aedes aegypti mosquito
+Malaria vector | Female Anopheles mosquito
+Leptospirosis spread by | Urine of infected animals, especially rats, in floodwater
+Tuberculosis cause | Mycobacterium tuberculosis (bacteria)
+# Chemistry and matter
+Matter | Anything that has mass and occupies space
+States of matter | Solid, liquid, gas, plasma
+Solid | Definite shape and volume
+Liquid | Definite volume, no definite shape
+Gas | No definite shape or volume
+Melting | Solid to liquid
+Freezing | Liquid to solid
+Evaporation | Liquid to gas
+Condensation | Gas to liquid
+Sublimation | Solid directly to gas (dry ice, naphthalene)
+Deposition | Gas directly to solid (frost)
+Element | Pure substance made of one kind of atom
+Compound | Two or more elements chemically combined in fixed proportion
+Mixture | Two or more substances physically combined
+Homogeneous mixture | Uniform throughout (salt solution, air)
+Heterogeneous mixture | Not uniform; parts visible (halo-halo, sand and water)
+Solution | Homogeneous mixture of solute and solvent
+Universal solvent | Water
+Suspension | Heterogeneous mixture whose particles settle over time
+Colloid | Particles stay dispersed and scatter light (milk, gelatin)
+Tyndall effect | Scattering of light by colloid particles
+Physical change | Change in form without forming a new substance (melting ice, cutting paper)
+Chemical change | Forms a new substance (burning, rusting, cooking egg)
+Signs of chemical change | Color change, gas, precipitate, heat or light, odor
+Atom | Smallest particle of an element that keeps its properties
+Proton | Positive particle in the nucleus
+Neutron | Neutral particle in the nucleus
+Electron | Negative particle outside the nucleus
+Atomic number | Number of protons
+Mass number | Protons + neutrons
+Isotopes | Same element, different number of neutrons
+Ion | Atom with a charge from gaining or losing electrons
+Cation | Positive ion
+Anion | Negative ion
+J.J. Thomson | Discovered the electron; plum pudding model
+Ernest Rutherford | Gold foil experiment; discovered the nucleus
+Niels Bohr | Electrons in energy levels (orbits)
+John Dalton | Atomic theory: matter is made of indivisible atoms
+Dmitri Mendeleev | Father of the Periodic Table
+Periodic table period | Horizontal row
+Periodic table group | Vertical column; elements with similar properties
+Group 1 elements | Alkali metals (very reactive)
+Group 17 elements | Halogens
+Group 18 elements | Noble gases (inert)
+Na | Sodium
+K | Potassium
+Fe | Iron
+Au | Gold
+Ag | Silver
+Pb | Lead
+Hg | Mercury
+Cu | Copper
+Sn | Tin
+Most abundant gas in Earth's atmosphere | Nitrogen (about 78%)
+Oxygen in Earth's atmosphere | About 21%
+Most abundant element in Earth's crust | Oxygen
+Most abundant element in the universe | Hydrogen
+Chemical formula of water | H₂O
+Table salt | Sodium chloride (NaCl)
+Baking soda | Sodium bicarbonate (NaHCO₃)
+Vinegar contains | Acetic acid
+Ionic bond | Transfer of electrons between a metal and a nonmetal
+Covalent bond | Sharing of electrons between nonmetals
+pH scale | 0 to 14; 7 is neutral
+Acid | pH below 7; sour; turns blue litmus red
+Base | pH above 7; bitter, slippery; turns red litmus blue
+Neutralization | Acid + base → salt + water
+Catalyst | Speeds up a reaction without being used up
+Enzyme | Biological catalyst (protein)
+Exothermic reaction | Releases heat
+Endothermic reaction | Absorbs heat
+Law of conservation of mass | Mass is neither created nor destroyed in a chemical reaction (Lavoisier)
+Rusting | Iron reacting with oxygen and water
+Combustion | Burning: fuel + oxygen → carbon dioxide + water + heat
+Boiling point of water at sea level | 100 °C
+Freezing point of water | 0 °C
+Density formula | mass / volume
+# Physics and energy
+Force | Push or pull; measured in newtons (N)
+Newton's first law | Law of inertia: an object stays at rest or in motion unless acted on by a net force
+Newton's second law | F = ma
+Newton's third law | For every action there is an equal and opposite reaction
+Inertia | Resistance of an object to a change in motion
+Mass vs weight | Mass is the amount of matter; weight is the force of gravity on it
+Acceleration due to gravity on Earth | About 9.8 m/s²
+Speed | Distance / time (scalar)
+Velocity | Speed with direction (vector)
+Acceleration | Change in velocity / time
+Momentum | mass × velocity
+Work | Force × distance; measured in joules
+Power | Work / time; measured in watts
+Kinetic energy | Energy of motion: ½mv²
+Potential energy | Stored energy due to position: mgh
+Law of conservation of energy | Energy cannot be created or destroyed, only changed in form
+Friction | Force that opposes motion between surfaces
+Simple machines | Lever, pulley, wheel and axle, inclined plane, wedge, screw
+Conduction | Heat transfer by direct contact
+Convection | Heat transfer by movement of fluids
+Radiation | Heat transfer by electromagnetic waves (sunlight)
+Transverse wave | Particles vibrate perpendicular to the wave direction (light)
+Longitudinal wave | Particles vibrate parallel to the wave direction (sound)
+Sound cannot travel through | A vacuum
+Sound travels fastest in | Solids
+Speed of light | About 300,000 km/s
+Electromagnetic spectrum (long to short wavelength) | Radio, microwave, infrared, visible, ultraviolet, X-ray, gamma
+Visible light colors | ROYGBIV: red, orange, yellow, green, blue, indigo, violet
+Reflection | Bouncing of light off a surface
+Refraction | Bending of light as it passes from one medium to another
+Convex lens | Converging lens; used for farsightedness
+Concave lens | Diverging lens; used for nearsightedness
+Ohm's law | V = IR (voltage = current × resistance)
+Unit of electric current | Ampere
+Unit of resistance | Ohm
+Series circuit | One path; if one bulb breaks, all go out
+Parallel circuit | Multiple paths; other bulbs stay lit
+Conductor | Material that allows electricity to flow easily (copper)
+Insulator | Material that resists electricity (rubber, plastic)
+Like magnetic poles | Repel
+Unlike magnetic poles | Attract
+Isaac Newton | Laws of motion and universal gravitation
+Albert Einstein | Theory of relativity; E = mc²
+Galileo Galilei | Improved the telescope; studied falling bodies
+Renewable energy | Solar, wind, hydro, geothermal, biomass
+Nonrenewable energy | Coal, oil, natural gas, nuclear fuel
+Geothermal energy | Heat from inside the Earth; the Philippines is a major producer
+# Earth, space and environment
+Layers of the Earth | Crust, mantle, outer core, inner core
+Lithosphere | Rigid outer layer: crust and upper mantle
+Plate tectonics | Earth's lithosphere is made of moving plates
+Alfred Wegener | Continental drift theory; Pangaea
+Epicenter | Point on the surface directly above an earthquake's focus
+Focus (hypocenter) | Point inside the Earth where an earthquake starts
+Richter scale / magnitude | Measures energy released by an earthquake
+Intensity | Measures effects of an earthquake at a place
+PHIVOLCS | Philippine Institute of Volcanology and Seismology
+PAGASA | Philippine Atmospheric, Geophysical and Astronomical Services Administration
+Pacific Ring of Fire | Belt of volcanoes and earthquakes around the Pacific; includes the Philippines
+Mayon Volcano | Active volcano in Albay known for its near-perfect cone
+Taal Volcano | Active volcano in Batangas, within a lake
+Pinatubo eruption | 1991; one of the largest eruptions of the 20th century
+Igneous rock | Formed from cooled magma or lava (granite, basalt)
+Sedimentary rock | Formed from compacted sediments (limestone, sandstone)
+Metamorphic rock | Formed by heat and pressure (marble, slate)
+Weathering | Breaking down of rocks
+Erosion | Moving of weathered material by water, wind or ice
+Troposphere | Lowest layer of the atmosphere; where weather happens
+Stratosphere | Layer containing the ozone layer
+Ozone layer | Absorbs harmful ultraviolet radiation
+Greenhouse effect | Gases trap heat in the atmosphere
+Main greenhouse gases | Carbon dioxide, methane, water vapor, nitrous oxide
+Climate change | Long-term change in global temperature and weather patterns
+Weather vs climate | Weather is short-term; climate is long-term average
+Typhoon | Tropical cyclone in the northwest Pacific
+Storm surge | Abnormal rise of seawater caused by a storm
+El Niño | Warming of the Pacific; drought in the Philippines
+La Niña | Cooling of the Pacific; more rain in the Philippines
+Water cycle | Evaporation, condensation, precipitation, collection
+Solar system planets in order | Mercury, Venus, Earth, Mars, Jupiter, Saturn, Uranus, Neptune
+Largest planet | Jupiter
+Hottest planet | Venus
+Red Planet | Mars
+Closest star to Earth | The Sun
+Solar eclipse | Moon passes between the Sun and Earth
+Lunar eclipse | Earth passes between the Sun and Moon
+Rotation of Earth | Causes day and night (about 24 hours)
+Revolution of Earth | Causes the year and, with tilt, the seasons (about 365¼ days)
+Light-year | Distance light travels in one year
+RA 9003 | Ecological Solid Waste Management Act of 2000
+RA 8749 | Philippine Clean Air Act of 1999
+RA 9275 | Philippine Clean Water Act of 2004
+RA 10121 | Philippine Disaster Risk Reduction and Management Act of 2010
+3Rs | Reduce, reuse, recycle
+Biodegradable | Can be broken down by microorganisms
+# Science, technology and society
+Science | Systematic study of the natural world through observation and experiment
+Technology | Application of knowledge to solve practical problems
+Scientific method steps | Problem, hypothesis, experiment, data analysis, conclusion
+Hypothesis | Testable prediction or tentative answer
+Theory | Well-tested explanation supported by much evidence
+Scientific law | Describes what happens in nature, often as an equation
+Independent variable | The factor the experimenter changes
+Dependent variable | The factor measured in response
+Controlled variables | Factors kept constant
+Control group | Group not given the treatment, for comparison
+Paradigm shift | Thomas Kuhn's idea of a major change in scientific thinking
+Good life (Aristotle) | Eudaimonia: flourishing through virtue
+Martin Heidegger on technology | Technology is a way of revealing; warned of enframing
+Information age | Era marked by computers and digital information
+Intellectual revolution: Copernican | Sun-centered (heliocentric) model of the universe
+Intellectual revolution: Darwinian | Evolution by natural selection
+Intellectual revolution: Freudian | Unconscious mind shapes behavior
+Mesoamerican contributions | Maya calendar and astronomy, Aztec chinampas
+Genetically modified organism (GMO) | Organism whose DNA was changed using genetic engineering
+Golden Rice | Rice engineered to produce beta-carotene (vitamin A source)
+Nanotechnology | Science of materials at the scale of 1 to 100 nanometers
+Biotechnology | Use of living organisms to make useful products
+Stem cells | Cells that can develop into many cell types
+DOST | Department of Science and Technology
+Philippine inventions | Bamboo incubator (Fe del Mundo), mango flower induction (Ramon Barba), Sing-Along System karaoke (Roberto del Rosario)
+Fe del Mundo | National Scientist for pediatrics; improved the bamboo incubator
+Ramon Barba | Induced mango flowering using potassium nitrate
+Biodiesel from coconut | Coco-methyl ester; a Philippine biofuel

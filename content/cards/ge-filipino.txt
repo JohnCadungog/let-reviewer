@@ -1,0 +1,219 @@
+@ fil
+# Wika at komunikasyon
+Wika | Masistemang balangkas ng sinasalitang tunog na pinipili at isinasaayos sa paraang arbitraryo (Gleason)
+Katangian ng wika | Masistema, sinasalita, arbitraryo, dinamiko, may kultura, natatangi, ginagamit
+Arbitraryo | Napagkasunduan ng mga gumagamit ang kahulugan ng mga salita
+Dinamiko | Ang wika ay nagbabago at umuunlad
+Wikang pambansa ng Pilipinas | Filipino (Konstitusyon ng 1987, Artikulo XIV, Seksyon 6)
+Artikulo XIV, Seksyon 6 (1987) | Ang wikang pambansa ng Pilipinas ay Filipino
+Opisyal na wika ng Pilipinas | Filipino at Ingles (Artikulo XIV, Seksyon 7)
+Pangulong nagproklama ng wikang pambansa batay sa Tagalog (1937) | Manuel L. Quezon
+Ama ng Wikang Pambansa | Manuel L. Quezon
+Surian ng Wikang Pambansa | Itinatag noong 1936 (Batas Komonwelt Blg. 184)
+Komisyon sa Wikang Filipino (KWF) | Ahensyang nangangasiwa sa wikang Filipino (RA 7104, 1991)
+Pilipino bilang tawag sa wikang pambansa | 1959, Kautusang Pangkagawaran Blg. 7 ni Kalihim Jose E. Romero
+Buwan ng Wikang Pambansa | Agosto (Proklamasyon Blg. 1041, 1997)
+Lingua franca | Wikang ginagamit ng mga taong may magkakaibang unang wika upang magkaunawaan
+Unang wika (L1) | Wikang kinagisnan; mother tongue
+Pangalawang wika (L2) | Wikang natutunan pagkatapos ng unang wika
+Bilingguwalismo | Paggamit ng dalawang wika
+Multilingguwalismo | Paggamit ng higit sa dalawang wika
+MTB-MLE | Mother Tongue-Based Multilingual Education
+Dayalek | Barayti ng wika batay sa heograpikong lugar
+Sosyolek | Barayti ng wika batay sa pangkat panlipunan
+Idyolek | Natatanging paraan ng pagsasalita ng isang indibidwal
+Etnolek | Barayti ng wika mula sa isang pangkat-etniko
+Register | Barayti ng wika batay sa larangan o propesyon
+Pidgin | Wikang nabuo mula sa pangangailangan ng dalawang pangkat na walang iisang wika; walang katutubong tagapagsalita
+Creole | Pidgin na naging unang wika ng isang komunidad (hal. Chavacano)
+Homogenous na wika | Pagkakapareho ng wika
+Heterogenous na wika | Pagkakaiba-iba ng wika dahil sa iba't ibang salik
+Mga gamit ng wika ayon kay Halliday | Instrumental, regulatori, interaksyonal, personal, heuristiko, impormatibo, imahinatibo
+Instrumental na gamit | Pagtugon sa pangangailangan (hal. pakikiusap, pag-uutos)
+Regulatori na gamit | Pagkontrol sa kilos ng iba (hal. batas, direksyon)
+Interaksyonal na gamit | Pakikipag-ugnayan sa kapwa
+Heuristiko na gamit | Paghahanap ng impormasyon (hal. pagtatanong)
+Imahinatibo na gamit | Paggamit ng malikhaing pagpapahayag (hal. tula)
+Teoryang Bow-wow | Nagmula ang wika sa paggaya sa tunog ng kalikasan at hayop
+Teoryang Ding-dong | Bawat bagay ay may sariling tunog na kumakatawan dito
+Teoryang Pooh-pooh | Nagmula ang wika sa masidhing damdamin (sakit, tuwa, galit)
+Teoryang Yo-he-ho | Nagmula ang wika sa tunog na nalilikha sa sama-samang paggawa
+Teoryang Tore ng Babel | Batay sa Bibliya; ginulo ng Diyos ang wika ng tao
+Baybayin | Sinaunang sistema ng pagsulat ng mga Tagalog; binubuo ng 17 titik (3 patinig, 14 katinig)
+Abakada | Alpabeto ni Lope K. Santos (1940), 20 titik
+Bagong Alpabetong Filipino (1987) | 28 titik, kasama ang C, F, J, Ñ, Q, V, X, Z
+Ortograpiyang Pambansa | Gabay sa wastong pagbaybay sa Filipino na inilabas ng KWF
+# Gramatika at retorika
+Ponolohiya | Pag-aaral ng mga tunog ng wika
+Morpolohiya | Pag-aaral ng pagbuo ng salita
+Sintaks | Pag-aaral ng pagbuo ng pangungusap
+Semantika | Pag-aaral ng kahulugan
+Ponema | Pinakamaliit na yunit ng tunog na nagpapabago ng kahulugan
+Morpema | Pinakamaliit na yunit ng salita na may kahulugan
+Pares minimal | Dalawang salitang magkaiba sa iisang ponema lamang (hal. pala/bala)
+Diptonggo | Patinig na sinusundan ng malapatinig na w o y sa iisang pantig (hal. bahay, sayaw)
+Klaster | Dalawang magkatabing katinig sa iisang pantig (hal. plato, tren)
+Panlapi | Morpemang ikinakabit sa salitang-ugat
+Unlapi | Panlaping nasa unahan (hal. mag-, um- sa simula: magluto)
+Gitlapi | Panlaping nasa gitna (hal. -um-, -in-: sumulat)
+Hulapi | Panlaping nasa hulihan (hal. -an, -in: sulatin)
+Kabilaan | Panlaping nasa unahan at hulihan (hal. ka-...-an: kabaitan)
+Laguhan | Panlaping nasa unahan, gitna at hulihan (hal. pinagsumikapan)
+Asimilasyon | Pagbabago ng tunog dahil sa katabing tunog (pang + bayan = pambayan)
+Metatesis | Pagpapalit ng posisyon ng ponema (lipad + -in = nilipad, hindi linipad)
+Pagkakaltas | Pagkawala ng ponema (takip + -an = takpan)
+Pangngalan | Salitang tumutukoy sa tao, bagay, hayop, lugar o pangyayari
+Panghalip | Salitang humahalili sa pangngalan
+Pandiwa | Salitang nagsasaad ng kilos o galaw
+Pang-uri | Salitang naglalarawan sa pangngalan o panghalip
+Pang-abay | Salitang naglalarawan sa pandiwa, pang-uri o kapwa pang-abay
+Pang-ukol | Nag-uugnay sa pangngalan sa ibang salita (sa, para sa, ayon sa, tungkol sa)
+Pangatnig | Nag-uugnay ng salita, parirala o sugnay (at, pero, dahil, kung)
+Pang-angkop | Nag-uugnay sa panuring at tinuturingan (na, -ng, -g)
+Pantukoy | Salitang nauuna sa pangngalan (ang, si, ang mga, sina)
+Pangawing | Nag-uugnay sa paksa at panaguri sa di-karaniwang ayos (ay)
+Aspekto ng pandiwa | Perpektibo (naganap), imperpektibo (nagaganap), kontemplatibo (magaganap)
+Perpektibo | Aspektong tapos na (hal. kumain)
+Imperpektibo | Aspektong nagaganap o ginagawa pa (hal. kumakain)
+Kontemplatibo | Aspektong gagawin pa lamang (hal. kakain)
+Perpektibong katatapos | Kagagaling lamang (hal. kakakain)
+Pokus sa tagaganap (aktor) | Ang paksa ang gumagawa ng kilos (Kumain ng mangga si Ana)
+Pokus sa layon | Ang paksa ang tumatanggap ng kilos (Kinain ni Ana ang mangga)
+Pokus sa ganapan | Ang paksa ang lugar ng kilos (Pinagtaniman niya ang bakuran)
+Pokus sa tagatanggap | Ang paksa ang pinaglalaanan ng kilos (Ipinagluto niya ang anak)
+Pokus sa gamit | Ang paksa ang kasangkapan sa kilos (Ipinanghiwa niya ang kutsilyo)
+Pokus sa sanhi | Ang paksa ang dahilan ng kilos (Ikinatuwa niya ang balita)
+Karaniwang ayos ng pangungusap | Panaguri muna bago paksa (Masipag si Ana)
+Di-karaniwang ayos | Paksa muna bago panaguri, may "ay" (Si Ana ay masipag)
+Paksa | Ang pinag-uusapan sa pangungusap
+Panaguri | Ang nagsasabi tungkol sa paksa
+Payak na pangungusap | May isang buong diwa
+Tambalang pangungusap | Dalawa o higit pang sugnay na makapag-iisa
+Hugnayang pangungusap | Isang sugnay na makapag-iisa at isang di-makapag-iisa
+Langkapang pangungusap | Dalawa o higit pang sugnay na makapag-iisa at isa o higit pang di-makapag-iisa
+"Ng" vs "nang" | Ng: pantukoy sa layon o pag-aari; nang: pang-abay, katumbas ng "noong" o "upang", o pag-uulit (takbo nang takbo)
+"Din/rin" | "Din" pagkatapos ng katinig; "rin" pagkatapos ng patinig o w/y
+"Daw/raw" | "Daw" pagkatapos ng katinig; "raw" pagkatapos ng patinig o w/y
+"Kung" vs "kong" | Kung: pangatnig na panubali; kong: ko + pang-angkop -ng
+"Pahirin" vs "pahiran" | Pahirin: alisin ang dumi; pahiran: lagyan ng anumang bagay
+"Subukin" vs "subukan" | Subukin: tikman o suriin; subukan: tingnan nang palihim
+"Operahin" vs "operahan" | Operahin: tiyak na bahagi ng katawan; operahan: ang tao
+Tayutay | Matalinghagang pagpapahayag (figure of speech)
+Pagtutulad (simile) | Paghahambing gamit ang tulad ng, parang, kawangis
+Pagwawangis (metapora) | Tuwirang paghahambing nang walang pang-ugnay
+Pagsasatao (personipikasyon) | Pagbibigay ng katangiang pantao sa bagay
+Pagmamalabis (hayperbole) | Labis na pagpapahayag
+Pagtawag (apostrophe) | Pakikipag-usap sa bagay na walang buhay o taong wala
+Pag-uyam (irony) | Pangungutya sa paraang tila papuri
+Pagpapalit-tawag (metonimi) | Pagpapalit ng pangalan ng bagay sa kaugnay nito
+Pagpapalit-saklaw (senekdoke) | Bahagi para sa kabuuan o kabuuan para sa bahagi
+Onomatopeya (paghihimig) | Paggamit ng salitang gumagaya sa tunog
+Pagtanggi (litotes) | Paggamit ng "hindi" upang magpahiwatig ng kabaligtaran
+Idyoma | Pahayag na may di-tuwirang kahulugan
+"Ilaw ng tahanan" | Ina
+"Haligi ng tahanan" | Ama
+"Bukas-palad" | Matulungin, mapagbigay
+"Kapit-tuko" | Mahigpit ang hawak; ayaw bumitaw
+"Balat-sibuyas" | Maramdamin; madaling masaktan
+"Nagsusunog ng kilay" | Nag-aaral nang mabuti
+"Itaga sa bato" | Tandaan; pangakong hindi mababali
+"Mababaw ang luha" | Madaling umiyak
+"Makapal ang mukha" | Walang hiya
+"Kutong-lupa" | Batang malikot; munting tao
+"Taingang kawali" | Nagbibingi-bingihan
+"Butas ang bulsa" | Walang pera
+"Anak-pawis" | Manggagawa; mahirap
+"Pantay ang paa" | Patay na
+# Panitikang Pilipino
+Panitikan | Pagpapahayag ng damdamin, karanasan at kaisipan sa malikhaing paraan
+Tuluyan (prosa) | Akdang isinulat nang tuloy-tuloy, karaniwang pagpapahayag
+Patula | Akdang may sukat, tugma at taludtod
+Sukat | Bilang ng pantig sa bawat taludtod
+Tugma | Pagkakatulad ng tunog sa dulo ng taludtod
+Saknong | Grupo ng taludtod sa tula
+Kariktan | Malinaw at magagandang salita sa tula
+Talinghaga | Nakatagong kahulugan sa tula
+Karunungang-bayan | Salawikain, sawikain, bugtong, palaisipan, kasabihan
+Salawikain | Butil ng karunungan na nagbibigay-aral
+Bugtong | Palaisipang patula na may nakatagong sagot
+Bugtong: "Isang bayabas, pito ang butas" | Mukha (ulo)
+Bugtong: "Hindi hari, hindi pari, nagsusuot ng sari-sari" | Sampayan
+Epiko | Mahabang tulang pasalaysay tungkol sa kabayanihan
+Biag ni Lam-ang | Epiko ng mga Ilokano
+Hudhud | Epiko ng mga Ifugao (Hudhud ni Aliguyon); kinilala ng UNESCO
+Darangen | Epiko ng mga Maranao; kinilala ng UNESCO
+Hinilawod | Epiko ng mga Sulod ng Panay
+Ibalon | Epiko ng Bikol (Baltog, Handyong, Bantong)
+Labaw Donggon | Bayani sa epikong Hinilawod
+Tuwaang | Epiko ng mga Bagobo (Manobo)
+Indarapatra at Sulayman | Epiko ng Mindanao (Maguindanao)
+Alamat | Kuwento tungkol sa pinagmulan ng isang bagay o lugar
+Mito | Kuwento ng mga diyos at diyosa
+Bathala | Pinakamataas na diyos ng mga sinaunang Tagalog
+Pabula | Kuwentong hayop ang tauhan na may aral
+Parabula | Kuwentong hango sa Bibliya na may aral
+Korido | Tulang pasalaysay na may sukat na 8 pantig bawat taludtod
+Awit (anyo) | Tulang pasalaysay na may sukat na 12 pantig bawat taludtod
+Florante at Laura | Awit ni Francisco Balagtas (1838)
+Ibong Adarna | Korido; tatlong prinsipe (Pedro, Diego, Juan)
+Francisco Balagtas | Prinsipe ng Makatang Tagalog
+Pasyon | Salaysay ng buhay, pagpapakasakit at kamatayan ni Hesukristo; inaawit tuwing Mahal na Araw
+Senakulo | Dulang pagsasadula ng pasyon ni Kristo
+Komedya (moro-moro) | Dula tungkol sa labanan ng Kristiyano at Muslim
+Sarsuwela | Dulang may awit at sayaw, karaniwang tungkol sa pag-ibig at lipunan
+Duplo | Paligsahan sa pagtula sa lamay ng patay
+Balagtasan | Pagtatalo sa paraang patula; ipinangalan kay Balagtas (1924)
+Dung-aw | Panaghoy sa patay ng mga Ilokano
+Doctrina Christiana | Unang aklat na nalimbag sa Pilipinas (1593)
+Nuestra Señora del Rosario | Aklat ni Padre Blancas de San Jose (1602)
+Urbana at Feliza | Aklat ni Padre Modesto de Castro tungkol sa kagandahang-asal; Ama ng Klasikang Tuluyan
+Panahon ng Propaganda | Pagbuo ng akdang naglalayong magkaroon ng reporma (Rizal, del Pilar, Lopez Jaena)
+La Solidaridad | Pahayagan ng mga Propagandista (1889)
+Marcelo H. del Pilar | Plaridel; Dasalan at Tocsohan; Diariong Tagalog
+Graciano Lopez Jaena | Unang patnugot ng La Solidaridad; Fray Botod
+Kartilya ng Katipunan | Isinulat ni Emilio Jacinto
+Emilio Jacinto | Utak ng Katipunan; Liwanag at Dilim
+Andres Bonifacio | Pag-ibig sa Tinubuang Lupa
+Kalayaan | Pahayagan ng Katipunan
+Lope K. Santos | Banaag at Sikat; Ama ng Balarilang Tagalog
+Valeriano Hernandez Peña | Nena at Neneng
+Jose Corazon de Jesus | Huseng Batute; Hari ng Balagtasan
+Amado V. Hernandez | Mga Ibong Mandaragit; Makata ng Manggagawa
+Alejandro G. Abadilla | Ama ng Malayang Taludturan; "Ako ang Daigdig"
+Lualhati Bautista | Dekada '70; Bata, Bata, Pa'no Ka Ginawa?
+Edgardo M. Reyes | Sa mga Kuko ng Liwanag
+Severino Reyes | Lola Basyang; Walang Sugat (sarsuwela)
+Liwayway | Lingguhang magasin sa Tagalog, nagsimula noong 1922
+Gintong Panahon ng Panitikang Tagalog | Panahon ng Hapon (1942-1945)
+Haiku sa Panahon ng Hapon | Tulang may 5-7-5 na pantig
+Tanaga | Tulang may apat na taludtod, pitong pantig bawat isa
+Palanca Awards | Pinakaprestihiyosong gantimpalang pampanitikan sa bansa (mula 1950)
+# Pagbasa at pananaliksik
+Pagbasa | Proseso ng pagkilala, pag-unawa at pagbibigay-kahulugan sa nakasulat na simbolo
+Iskiming | Mabilisang pagbasa upang makuha ang pangkalahatang ideya
+Iskaning | Mabilisang pagbasa upang hanapin ang tiyak na impormasyon
+Tekstong impormatibo | Naglalayong magbigay ng impormasyon
+Tekstong deskriptibo | Naglalarawan gamit ang pandama
+Tekstong persuweysib | Naglalayong manghikayat
+Tekstong naratibo | Nagsasalaysay ng mga pangyayari
+Tekstong argumentatibo | Naglalahad ng posisyon na may ebidensya at katwiran
+Tekstong prosidyural | Nagbibigay ng hakbang sa paggawa ng isang bagay
+Ethos | Paraan ng panghihikayat batay sa kredibilidad ng nagsasalita
+Pathos | Paraan ng panghihikayat batay sa damdamin
+Logos | Paraan ng panghihikayat batay sa lohika
+Pananaliksik | Sistematikong paghahanap ng sagot sa isang tanong o suliranin
+Bibliograpiya | Listahan ng mga sangguniang ginamit
+Abstrak | Maikling buod ng pananaliksik
+Hipotesis | Pansamantalang sagot sa suliranin na susubukin
+Kongklusyon | Pangwakas na kaisipan batay sa resulta
+Rekomendasyon | Mungkahi batay sa natuklasan ng pag-aaral
+Plagiarismo | Pag-angkin sa akda o ideya ng iba nang walang pagkilala
+Talumpati | Pagpapahayag ng kaisipan sa harap ng madla
+Biglaang talumpati (impromptu) | Walang paghahanda
+Sulating pormal | Sinusunod ang tamang gramatika at istruktura
+Lakbay-sanaysay | Sanaysay tungkol sa paglalakbay
+Replektibong sanaysay | Sanaysay ng sariling karanasan at pagninilay
+Posisyong papel | Naglalahad ng paninindigan sa isang isyu
+Bionote | Maikling paglalarawan ng isang tao, karaniwang nasa ikatlong panauhan
+Katitikan ng pulong | Opisyal na tala ng mga napag-usapan sa pulong
+Agenda | Listahan ng mga paksang tatalakayin sa pulong

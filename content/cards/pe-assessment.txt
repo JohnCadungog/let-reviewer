@@ -1,0 +1,198 @@
+@ assess
+# Basic concepts of assessment
+Measurement | Process of quantifying the degree to which someone has a trait (assigning numbers)
+Assessment | Process of gathering and organizing information about learning
+Evaluation | Process of making judgments about the worth of learning based on assessment
+Test | Instrument or tool used to measure a sample of behavior
+Testing | Administering a test
+Assessment FOR learning | Formative; used to improve teaching and learning during instruction
+Assessment OF learning | Summative; used to certify and grade learning at the end
+Assessment AS learning | Learners monitor and reflect on their own learning (self-assessment)
+Diagnostic assessment | Identifies strengths and weaknesses before instruction
+Placement assessment | Determines the right level or class for a learner
+Formative assessment | Monitors progress during instruction; not for grading
+Summative assessment | Measures achievement at the end of a unit or term
+Norm-referenced test | Compares a learner's performance with others
+Criterion-referenced test | Compares performance with a set standard or criterion
+Ipsative assessment | Compares a learner's present performance with his or her own past performance
+Traditional assessment | Paper-and-pencil tests (multiple choice, true-false)
+Authentic assessment | Learners perform real-world tasks
+Performance-based assessment | Learners demonstrate skills by doing or making something
+Portfolio | Purposeful collection of learner work showing growth and achievement
+Working portfolio | Collection of ongoing work
+Showcase portfolio | Collection of the best work
+Documentation (growth) portfolio | Shows progress over time
+Speed test | Measures how fast items are answered; items are easy
+Power test | Measures level of ability; items increase in difficulty, ample time
+Standardized test | Uniform administration and scoring, with norms
+Teacher-made test | Prepared by the classroom teacher
+Objective test | Scoring is the same regardless of the scorer
+Subjective test | Scoring depends on the judgment of the scorer (essays)
+Verbal test | Uses words
+Non-verbal test | Uses pictures or symbols
+Achievement test | Measures what has been learned
+Aptitude test | Measures potential to learn
+Intelligence test | Measures general mental ability
+Personality test | Measures traits and characteristics
+Interest inventory | Measures preferences for activities or careers
+Sociometry | Measures social relationships in a group (sociogram)
+Sociogram star | Most chosen learner in a sociogram
+Sociogram isolate | Learner not chosen by anyone
+Anecdotal record | Brief factual description of a significant incident
+Checklist | List of behaviors marked as present or absent
+Rating scale | Rates degree of a behavior on a scale
+Observation | Watching learners to gather information
+Interview | Oral questioning to gather information
+Questionnaire | Set of written questions for gathering data
+Likert scale | Agreement scale (strongly agree to strongly disagree)
+Semantic differential | Scale between two bipolar adjectives (good—bad)
+# Principles of high-quality assessment
+Validity | Test measures what it intends to measure
+Reliability | Test gives consistent results
+Can a test be reliable but not valid? | Yes
+Can a test be valid but not reliable? | No; validity requires reliability
+Content validity | Items represent the content taught; ensured with a TOS
+Face validity | Test appears to measure what it should
+Criterion-related validity | Test scores relate to an outside criterion
+Concurrent validity | Test correlates with a criterion measured at the same time
+Predictive validity | Test predicts future performance
+Construct validity | Test measures a theoretical trait
+Convergent validity | Correlates highly with measures of the same construct
+Divergent (discriminant) validity | Correlates low with measures of different constructs
+Test-retest method | Same test given twice; measure of stability (Pearson r)
+Equivalent (parallel) forms | Two forms of a test; measure of equivalence
+Test-retest with equivalent forms | Measure of stability and equivalence
+Split-half method | Correlates two halves of one test; corrected with Spearman-Brown
+Spearman-Brown formula | Adjusts split-half reliability to full test length
+Kuder-Richardson (KR-20, KR-21) | Internal consistency for dichotomously scored items
+Cronbach's alpha | Internal consistency for items with several score points (Likert)
+Inter-rater reliability | Agreement among two or more scorers
+Factors lowering reliability | Too few items, ambiguous items, poor directions, guessing, scoring errors
+Longer tests tend to be | More reliable
+Practicality (usability) | Test is easy to administer, score and interpret, and economical
+Fairness | Test is free from bias; all have equal opportunity
+Positive consequences | Assessment motivates learners and improves teaching
+Ethics in assessment | Confidentiality, fairness, no misuse of results
+Table of Specifications (TOS) | Blueprint matching test items with objectives and content
+Number of items for a topic (TOS) | (Hours spent on topic / total hours) × total items
+TOS: 6 of 30 hours, 50-item test | 10 items
+Two-way TOS | Lists content and cognitive levels
+Constructive alignment in assessment | Assessment matches learning outcomes and teaching activities
+# Test construction
+Selected-response items | Learner chooses the answer (multiple choice, true-false, matching)
+Constructed-response items | Learner supplies the answer (completion, essay)
+Multiple choice parts | Stem, options; correct answer (key) and wrong options (distracters)
+Stem | The question or problem in a multiple choice item
+Distracter | Plausible wrong option
+Rule for distracters | All should be plausible and grammatically consistent with the stem
+"All of the above" | Avoid; learners who see two correct options can guess
+"None of the above" | Use sparingly, only when there is a clearly correct answer
+Negative stems | Avoid; if used, highlight NOT
+Position of correct answers | Vary randomly; avoid patterns
+Length of correct option | Avoid making it consistently longer than distracters
+True-false item weakness | 50% chance of guessing
+True-false: avoid | Specific determiners like always, never, all, none
+Matching type | Premises (column A) and responses (column B)
+Matching type rule | More responses than premises; keep items homogeneous
+Matching type ideal length | About 5 to 15 items
+Completion (fill-in-the-blank) rule | Blank near the end; only one correct answer
+Essay test strength | Measures higher-order thinking and organization
+Essay test weakness | Subjective, time-consuming to score, limited sampling of content
+Restricted-response essay | Limits content and form of the answer
+Extended-response essay | Gives freedom in organizing the answer
+Scoring essays | Use a rubric; score one question at a time for all learners; score anonymously
+Rubric | Scoring guide with criteria and levels of performance
+Analytic rubric | Scores each criterion separately
+Holistic rubric | Gives one overall score
+Developmental rubric | Shows growth over time
+Halo effect | Scorer's overall impression influences scoring
+Leniency error | Rating all learners too high
+Severity error | Rating all learners too low
+Central tendency error | Avoiding extreme ratings; rating everyone average
+Logical error | Assuming two traits are related when they are not
+Test directions | Should be clear and complete
+Item analysis | Examining responses to each item to improve the test
+Difficulty index (p) | Proportion of learners who answered correctly
+Difficulty index formula | p = (number correct) / (total number of examinees)
+p = 0.80 | Easy item
+p = 0.50 | Average difficulty
+p = 0.20 | Difficult item
+Range of difficulty index | 0 to 1.00
+Discrimination index (D) | Difference between upper and lower groups' proportion of correct answers
+Discrimination index formula | D = (Ru − Rl) / n, where n is the number in one group
+Upper and lower groups | Usually top 27% and bottom 27%
+D positive | More from the upper group got the item right; good
+D negative | More from the lower group got it right; reject or revise
+D = 0 | Item does not discriminate
+D of 0.40 and above | Very good item
+D of 0.30 to 0.39 | Reasonably good, may need improvement
+D of 0.20 to 0.29 | Marginal; revise
+D below 0.20 | Poor; reject or revise
+Upper 10 right, lower 4 right, 10 per group. D? | 0.60
+Upper 10 right, lower 4 right, 10 per group. p? | 0.70 (14/20)
+Distracter analysis | A good distracter attracts more from the lower group than the upper group
+Distracter chosen by no one | Not plausible; revise
+# Statistics in assessment
+Measures of central tendency | Mean, median, mode
+Measures of variability | Range, quartile deviation, standard deviation, variance
+Mean is best when | Data are interval or ratio and the distribution is symmetrical
+Median is best when | There are extreme scores (skewed distribution)
+Mode is best when | Data are nominal or you need the most typical value
+Mean is affected by | Extreme scores (outliers)
+Quartile deviation | Half the difference between Q3 and Q1; used with the median
+Standard deviation (small) | Scores are close to the mean; homogeneous group
+Standard deviation (large) | Scores are spread out; heterogeneous group
+Positively skewed distribution | Most scores are low; test was difficult
+Negatively skewed distribution | Most scores are high; test was easy
+Mesokurtic | Normal peakedness
+Leptokurtic | Tall, narrow peak; scores clustered
+Platykurtic | Flat; scores spread out
+Normal curve | Symmetric bell curve; mean, median and mode are equal
+Area within ±1 SD | About 68%
+Area within ±2 SD | About 95%
+Area within ±3 SD | About 99.7%
+z-score formula | z = (X − mean) / SD
+Mean 50, SD 10, score 70. z? | 2
+T-score formula | T = 10z + 50
+z = 1.5; T-score? | 65
+Stanine | Standard nine; scale of 1 to 9 with mean 5 and SD 2
+Stanine 5 | Average
+Percentile rank | Percent of scores below a given score
+Percentile rank of 85 | The score is higher than 85% of the scores
+Median is the | 50th percentile (Q2)
+Correlation coefficient range | −1.00 to +1.00
+r = +0.90 | Very high positive correlation
+r = 0 | No correlation
+r = −0.80 | High negative (inverse) correlation
+Pearson r | For interval or ratio data
+Spearman rho | Rank correlation for ordinal data
+t-test | Compares means of two groups
+ANOVA | Compares means of three or more groups
+Chi-square | Tests relationships between categorical variables
+# Grading and reporting (DepEd)
+DepEd grading components (K to 12) | Written Work, Performance Tasks, Quarterly Assessment
+Passing grade in DepEd | 75
+Lowest grade in the report card (transmuted) | 60
+Descriptor: 90 to 100 | Outstanding
+Descriptor: 85 to 89 | Very Satisfactory
+Descriptor: 80 to 84 | Satisfactory
+Descriptor: 75 to 79 | Fairly Satisfactory
+Descriptor: below 75 | Did Not Meet Expectations
+Core values in the report card | Maka-Diyos, Makatao, Makakalikasan, Makabansa
+Core values marking | AO (Always Observed), SO (Sometimes), RO (Rarely), NO (Not Observed)
+Weights for TLE in Grades 7 to 10 (DO 8 s. 2015) | Written Work 20%, Performance Tasks 60%, Quarterly Assessment 20%
+Weights for Languages, AP, EsP (Grades 1 to 10) | WW 30%, PT 50%, QA 20%
+Weights for Science and Math (Grades 1 to 10) | WW 40%, PT 40%, QA 20%
+Transmutation | Converting the initial grade to the final grade using a table
+Report card (SF9) | School Form 9; learner's progress report card
+SF10 | Learner's permanent academic record (formerly Form 137)
+Learner Information System (LIS) | DepEd online database of learners
+Remedial class | Given to learners who fail a learning area; final grade must reach 75
+Promotion in Grades 1 to 10 | Final grade of at least 75 in all learning areas
+Retention | Repeating a grade after failing three or more learning areas
+Feedback | Information given to learners about their performance to help them improve
+Effective feedback | Timely, specific, actionable, focused on the task
+Parent-teacher conference | Meeting to discuss a learner's progress
+Grading on the curve | Norm-referenced grading based on the class distribution
+Absolute grading | Criterion-referenced grading based on set standards
+Outcome-based assessment | Assessment aligned with intended learning outcomes

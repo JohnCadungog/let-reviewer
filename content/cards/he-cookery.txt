@@ -1,0 +1,217 @@
+@ tle-explore
+# Cookery: kitchen tools and equipment
+Chef's knife (French knife) | All-purpose knife for chopping, slicing and dicing; blade 8 to 14 inches
+Paring knife | Small knife for peeling and trimming fruits and vegetables
+Boning knife | Thin, flexible knife for removing bones from meat and poultry
+Serrated (bread) knife | Saw-like edge for slicing bread and cakes
+Cleaver | Heavy knife for chopping through bones
+Utility knife | Smaller version of a chef's knife, for light cutting
+Fillet knife | Flexible knife for filleting fish
+Tourné knife | Bird's beak knife for carving curved vegetable shapes
+Steel (honing steel) | Rod used to keep a knife's edge aligned between sharpenings
+Whetstone | Stone used to sharpen knives
+Peeler | Tool that removes thin skins of vegetables
+Zester | Removes thin strips of citrus peel
+Mandoline | Slicer for thin uniform slices and julienne
+Colander | Bowl with holes for draining pasta and vegetables
+Chinois | Fine-mesh conical strainer for sauces and stocks
+China cap | Perforated conical strainer, coarser than a chinois
+Sieve (sifter) | Fine mesh tool for removing lumps from flour
+Wire whisk | Beats air into eggs, cream and sauces
+Spatula (rubber) | Scrapes bowls clean
+Offset spatula | Bent spatula for spreading icing and turning food
+Tongs | Grip and lift hot foods
+Ladle | Long-handled cup for serving soups and sauces
+Skimmer | Flat perforated spoon for removing foam and scum
+Slotted spoon | Spoon with holes for lifting food from liquid
+Mortar and pestle | Crushes and grinds spices and herbs
+Grater | Shreds cheese, vegetables and citrus zest
+Kitchen shears | Scissors for cutting herbs, poultry and string
+Dredger | Container with holes for sprinkling flour or sugar
+Baster | Bulb tool for drawing up pan juices to moisten roasts
+Instant-read thermometer | Checks internal temperature of foods
+Stock pot | Large, tall pot for making stocks and soups
+Sauce pan | Pan with one long handle for sauces
+Sauté pan (sauteuse) | Shallow pan with sloping sides for quick cooking
+Braising pan (rondeau) | Wide, heavy, shallow pot for braising
+Double boiler | Two pots; heats food gently over simmering water (melting chocolate)
+Wok | Round-bottomed pan for stir-frying
+Bain-marie | Hot water bath to keep food warm or cook gently
+Salamander | Overhead broiler for browning and glazing
+Convection oven | Fan circulates hot air for even, faster cooking
+Combi oven | Combines convection and steam
+Tilting skillet (brat pan) | Large flat pan that tilts to pour out food
+Steam kettle | Jacketed kettle for cooking large amounts of liquid
+Food processor | Chops, slices, shreds and purées
+Stand mixer attachments | Paddle (mixing), whip (aerating), dough hook (kneading)
+Copper cookware | Best heat conductor; usually lined with tin or stainless steel
+Aluminum cookware | Good conductor, lightweight; reacts with acidic food if unlined
+Stainless steel cookware | Durable, non-reactive, poor conductor unless clad
+Cast iron cookware | Heavy, holds heat well; needs seasoning to prevent rust
+Non-stick cookware | Coated surface; use wooden or silicone utensils
+Color-coded chopping boards | Prevent cross-contamination
+Red chopping board | Raw meat
+Blue chopping board | Raw fish and seafood
+Yellow chopping board | Raw poultry
+Green chopping board | Fruits and vegetables
+Brown chopping board | Cooked meats
+White chopping board | Dairy and bakery products
+# Cookery: knife cuts
+Julienne (allumette) | Matchstick cut, about 3 mm × 3 mm × 5-6 cm
+Batonnet | Stick cut, about 6 mm × 6 mm × 5-6 cm
+Brunoise | Small dice, about 3 mm cubes; cut from julienne
+Fine brunoise | About 1.5 mm cubes
+Small dice | About 6 mm cubes
+Medium dice | About 12 mm cubes
+Large dice | About 20 mm cubes
+Paysanne | Thin square, round or triangular slices, about 12 mm × 12 mm × 3 mm
+Chiffonade | Leafy herbs or greens rolled and cut into thin ribbons
+Rondelle | Round slices from cylindrical vegetables
+Oblique (roll) cut | Diagonal cut, rolling the vegetable a quarter turn between cuts
+Tourné | Seven-sided football shape, about 5 cm long
+Mince | Very fine chop (garlic, onion)
+Chop | Cut into irregular pieces
+Mirepoix | Rough-cut onions, carrots and celery (2:1:1) used to flavor stocks
+Concassé | Peeled, seeded and diced tomatoes
+Claw grip | Holding food with fingertips curled under to protect them
+# Cookery: cooking methods
+Dry-heat cooking | Heat transferred without moisture (roasting, baking, grilling, sautéing, frying)
+Moist-heat cooking | Heat transferred through water or steam (boiling, simmering, poaching, steaming)
+Combination cooking | Uses dry and moist heat (braising, stewing)
+Boiling point of water | 100 °C at sea level; rapid large bubbles
+Simmering | Cooking in liquid at about 85 to 96 °C; small gentle bubbles
+Poaching | Cooking gently in liquid at about 71 to 82 °C; no bubbles breaking the surface
+Blanching | Brief cooking in boiling water followed by an ice bath
+Parboiling | Partial cooking in boiling water
+Shocking (refreshing) | Plunging cooked food into ice water to stop cooking
+Steaming | Cooking with steam from boiling water
+Braising | Searing then slow cooking, partly covered in liquid; for tough large cuts
+Stewing | Like braising but with smaller pieces fully covered in liquid
+Sautéing | Cooking quickly in a small amount of fat over high heat
+Stir-frying | Cooking small pieces quickly in a wok over very high heat, stirring constantly
+Pan-frying | Cooking in a moderate amount of fat, food partly covered
+Deep-frying | Cooking submerged in hot fat, usually 175 to 190 °C
+Roasting | Cooking meat uncovered in an oven with dry heat
+Baking | Dry-heat cooking in an oven, usually for breads, pastries and fish
+Grilling | Cooking over a heat source on a grate
+Broiling | Cooking under a heat source
+Searing | Browning the surface quickly at high heat
+Basting | Moistening food with fat or juices while cooking
+Sous vide | Cooking vacuum-sealed food in a precise low-temperature water bath
+Maillard reaction | Browning of proteins and sugars that creates flavor (searing, baking crust)
+Caramelization | Browning of sugar by heat
+Carryover cooking | Food continues cooking after removal from heat
+Al dente | Pasta or vegetables cooked firm to the bite
+Mise en place | "Everything in its place"; preparing ingredients and tools before cooking
+Brigade system | Kitchen organization by Auguste Escoffier
+Executive chef | Head of the kitchen
+Sous chef | Second in command in the kitchen
+Chef de partie (station chef) | In charge of a station
+Saucier | Sauce cook; also sautéed items
+Garde manger | Cold kitchen cook: salads, cold appetizers, charcuterie
+Pâtissier | Pastry chef
+Commis | Junior cook
+Entremetier | Vegetable, soup and egg cook
+Rôtisseur | Roast cook
+Poissonnier | Fish cook
+# Cookery: stocks, sauces and soups
+Stock | Flavored liquid from simmering bones, vegetables and aromatics
+White stock | Made from unroasted bones (chicken, veal)
+Brown stock | Made from roasted bones and mirepoix, often with tomato product
+Fish fumet | Stock from fish bones, often with white wine; cooks about 30 to 45 minutes
+Vegetable stock | Stock without meat or bones
+Bouquet garni | Herbs tied together (thyme, bay leaf, parsley stems)
+Sachet d'épices | Spices and herbs tied in cheesecloth
+Why start stock in cold water | Draws out more flavor and proteins; helps clarity
+Why stock should not be boiled hard | Boiling makes it cloudy
+Why salt is not added to stock | It will be reduced and used in other dishes
+Glace | Stock reduced to a syrupy glaze
+Roux | Equal parts by weight of fat and flour cooked together; thickens sauces
+White roux | Cooked briefly; for béchamel
+Blond roux | Cooked a little longer; for velouté
+Brown roux | Cooked until brown; for espagnole
+Slurry | Starch mixed with cold liquid to thicken
+Beurre manié | Kneaded butter and flour; thickens at the end
+Liaison | Egg yolks and cream used to thicken and enrich
+Mother sauces | Béchamel, velouté, espagnole, tomato, hollandaise
+Béchamel | Milk thickened with white roux
+Velouté | White stock thickened with blond roux
+Espagnole | Brown stock thickened with brown roux, with mirepoix and tomato
+Hollandaise | Emulsion of egg yolks and clarified butter, with lemon juice
+Tomato sauce (mother) | Tomatoes with aromatics, sometimes thickened with roux
+Mornay sauce | Béchamel with cheese
+Béarnaise sauce | Hollandaise with tarragon and shallot reduction
+Demi-glace | Equal parts espagnole and brown stock, reduced by half
+Mayonnaise | Cold emulsion of oil, egg yolks and acid
+Emulsion | Mixture of two liquids that normally do not mix (oil and water)
+Emulsifier in egg yolk | Lecithin
+Vinaigrette ratio | About 3 parts oil to 1 part vinegar
+Clear soups | Broth, bouillon, consommé
+Consommé | Clarified rich stock or broth
+Raft | Coagulated clarification mixture that floats on consommé
+Thick soups | Cream soups, purées, bisques, chowders
+Bisque | Thick soup from shellfish
+Chowder | Hearty soup usually with seafood, potatoes and milk
+Gazpacho | Cold Spanish tomato and vegetable soup
+Vichyssoise | Cold potato and leek soup
+Sinigang | Filipino sour soup (tamarind, kamias, guava)
+Tinola | Filipino chicken soup with ginger, green papaya and chili leaves
+Bulalo | Filipino beef shank and bone marrow soup
+# Cookery: meat, poultry, seafood, eggs and vegetables
+Primal cuts | Large cuts from the carcass
+Tender cuts | Come from muscles that move less (loin, rib); cook with dry heat
+Tough cuts | Come from muscles that work more (shank, chuck); cook with moist or combination heat
+Marbling | Fat streaks within lean meat; adds flavor and juiciness
+Collagen | Connective tissue that softens into gelatin with slow moist cooking
+Elastin | Connective tissue that does not soften; must be removed
+Doneness of beef: rare | Internal temperature about 52 °C (125 °F)
+Doneness of beef: medium | About 60 to 63 °C
+Safe internal temperature of poultry | 74 °C (165 °F)
+Safe internal temperature of ground meat | 71 °C (160 °F)
+Safe internal temperature of fish | 63 °C (145 °F)
+Resting meat | Letting meat stand after cooking so juices redistribute
+Fresh fish signs | Clear bulging eyes, red gills, firm flesh, mild sea smell
+Lean fish | Low fat (tilapia, lapu-lapu); good for poaching and steaming
+Fat fish | High fat (bangus, salmon, tuna); good for grilling and baking
+Crustaceans | Shellfish with jointed shells (shrimp, crab, lobster)
+Mollusks | Shellfish with soft bodies (clams, mussels, oysters, squid)
+Parts of an egg | Shell, membranes, air cell, albumen (white), yolk, chalazae
+Chalazae | Twisted cords that hold the yolk centered
+Fresh egg test | Sinks and lies flat in water; old egg floats
+Egg white coagulates at | About 62 to 65 °C
+Egg yolk coagulates at | About 65 to 70 °C
+Green ring on hard-boiled egg | Iron sulfide from overcooking; prevent by cooling quickly
+Poached egg tip | Add a little vinegar to help the white set
+Omelette (French) | Rolled egg dish, pale with no browning
+Frittata | Flat Italian omelette finished in the oven
+Quiche | Egg custard baked in a pastry shell
+Sunny side up | Fried egg not flipped
+Over easy | Fried egg flipped briefly; yolk still runny
+Chlorophyll | Green pigment; turns olive-drab with acid or overcooking
+Carotenoids | Yellow-orange pigments; stable in cooking
+Flavonoids (anthocyanins) | Red-purple pigments; stay red in acid, turn blue-green in alkali
+Baking soda on green vegetables | Keeps them green but destroys texture and vitamins
+Root vegetables | Carrots, radish, beets, turnips
+Tuber | Potato, cassava (kamoteng kahoy), sweet potato
+Starchy (mealy) potato | High starch; good for baking, mashing and frying
+Waxy potato | Low starch; holds shape in salads and boiling
+Legumes | Beans, peas and lentils; high in protein
+Grains | Rice, corn, wheat, oats
+Garnish | Decorative edible item that complements a dish
+Appetizer (hors d'oeuvre) | Small portion served before the meal to stimulate appetite
+Canapé | Bite-size open-faced sandwich: base, spread, topping, garnish
+Salad parts | Base, body, dressing, garnish
+Green salad base | Lettuce leaves
+Bound salad | Ingredients held together with thick dressing (potato salad)
+Composed salad | Arranged on a plate, not tossed
+Sandwich parts | Bread, spread, filling, garnish
+Club sandwich | Triple-decker sandwich, cut into quarters
+Open-faced sandwich | Single slice of bread with topping
+Spread purpose in a sandwich | Prevents bread from becoming soggy and adds flavor
+Adobo | Filipino dish of meat stewed in vinegar, soy sauce, garlic, bay leaf and pepper
+Kare-kare | Filipino oxtail stew with peanut sauce, served with bagoong
+Lechon | Whole roasted pig
+Pinakbet | Ilocano vegetable dish with bagoong
+Kinilaw | Raw fish "cooked" in vinegar or citrus
+Laing | Bicolano dish of taro leaves in coconut milk
+Dinuguan | Pork stew in pig's blood

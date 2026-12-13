@@ -1,0 +1,189 @@
+@ curr
+# K to 12 and MATATAG curriculum
+K to 12 curriculum features | Learner-centered, inclusive, research-based, culture-sensitive, contextualized, spiral progression
+Kindergarten in K to 12 | Mandatory and compulsory under RA 10157 and RA 10533
+Grade levels in K to 12 | Kindergarten, Grades 1 to 6, Junior High (7 to 10), Senior High (11 to 12)
+Mother tongue as medium (K to 12 original) | Kindergarten to Grade 3
+RA 12027 | 2024 law discontinuing mother tongue as the main medium of instruction; allows it in monolingual classes
+SHS core subjects | Common to all tracks (Oral Communication, General Mathematics, Earth and Life Science, etc.)
+SHS applied subjects | Common to tracks but contextualized (English for Academic Purposes, Practical Research)
+SHS specialized subjects | Specific to a track or strand
+Work immersion | Hands-on experience in a workplace required in SHS
+Academic track strands | ABM, HUMSS, STEM, GAS
+ABM | Accountancy, Business and Management
+HUMSS | Humanities and Social Sciences
+STEM | Science, Technology, Engineering and Mathematics
+GAS | General Academic Strand
+MATATAG curriculum learning areas in Grade 1 | Language, Reading and Literacy, Mathematics, Makabansa, GMRC
+MATATAG: number of learning areas reduced | From 7 to 5 in Grades 1 to 3 (decongested curriculum)
+Makabansa | MATATAG learning area integrating AP, MAPEH and values for early grades
+GMRC | Good Manners and Right Conduct (RA 11476)
+Values Education in MATATAG | Taught as a separate learning area from Grades 7 to 10
+Pilot of MATATAG | School year 2023-2024 in selected schools; phased rollout from SY 2024-2025
+Learning recovery | Programs addressing learning loss after the pandemic
+National Learning Camp | DepEd summer program for learning recovery and enrichment
+Catch-up Fridays | DepEd program dedicating Fridays to reading and values (DM 001 s. 2024)
+ARAL Program | Academic Recovery and Accessible Learning Program (RA 12028, 2024)
+Every Child a Reader Program | DepEd initiative for reading proficiency
+Phil-IRI | Philippine Informal Reading Inventory; classroom reading assessment
+Phil-IRI reading levels | Independent, instructional, frustration
+Independent reading level | Reads with little or no help (word recognition about 97-100%)
+Instructional reading level | Reads with teacher guidance
+Frustration reading level | Text too difficult even with help
+Reading readiness | Preparedness of a child to learn to read
+Phonological awareness | Ability to hear and manipulate sounds in spoken language
+Phonemic awareness | Awareness of individual phonemes in words
+Phonics | Relationship between letters and sounds
+Whole language approach | Reading taught through meaningful whole texts
+Balanced literacy | Combines phonics and whole language
+Five components of reading | Phonemic awareness, phonics, fluency, vocabulary, comprehension
+Reading fluency | Reading with accuracy, speed and expression
+Marungko approach | Filipino beginning reading method starting with letter sounds
+Fuller technique | Beginning reading method using syllables (used in Filipino)
+Language Experience Approach | Learners' own spoken words are written and used as reading material
+Big book | Large illustrated book for shared reading
+Shared reading | Teacher and learners read a text together
+Guided reading | Teacher supports small groups reading at their level
+Read-aloud | Teacher reads aloud to model fluent reading
+DEAR | Drop Everything And Read
+Sustained silent reading | Scheduled time for independent reading
+SQ3R | Survey, Question, Read, Recite, Review
+Schema theory in reading | Readers use prior knowledge to understand text
+Top-down reading model | Meaning comes from reader's knowledge first
+Bottom-up reading model | Meaning built from letters and words upward
+Interactive reading model | Combines top-down and bottom-up processes
+Cloze test | Reading test where learners fill in deleted words
+Writing process | Prewriting, drafting, revising, editing, publishing
+Process approach to writing | Focus on the stages of writing, not just the product
+Communicative Language Teaching | Language taught through real communication
+Grammar-Translation Method | Language taught through grammar rules and translation
+Audio-Lingual Method | Drills and repetition based on behaviorism
+Total Physical Response | James Asher; learners respond physically to commands
+Silent Way | Caleb Gattegno; teacher is mostly silent; uses colored rods
+Suggestopedia | Georgi Lozanov; relaxed atmosphere with music
+Natural Approach | Krashen and Terrell; comprehensible input
+Krashen's input hypothesis | Learners acquire language from input slightly above their level (i + 1)
+Affective filter | Anxiety blocks language acquisition (Krashen)
+Stephen Krashen | Acquisition vs learning distinction
+Noam Chomsky | Language Acquisition Device (LAD); universal grammar
+BICS | Basic Interpersonal Communicative Skills (Cummins); everyday language
+CALP | Cognitive Academic Language Proficiency (Cummins); academic language
+Teaching math: CPA approach | Concrete, Pictorial, Abstract
+Polya's problem-solving steps | Understand the problem, devise a plan, carry out the plan, look back
+Manipulatives | Physical objects used to teach math concepts
+Teaching science: inquiry levels | Confirmation, structured, guided, open inquiry
+Teaching social studies: expanding horizons | Start from self and family, then community, country, world
+Teaching MAPEH: integration | Music, Arts, PE and Health linked through themes
+Outcomes of TLE | Livelihood skills, entrepreneurship, work readiness
+@ learn
+# Facilitating learner-centered teaching
+Learner-centered psychological principles | APA's 14 principles in 4 domains (cognitive, motivational, developmental/social, individual differences)
+Metacognitive factor | Learners think about their thinking to improve learning
+Motivational factor | Intrinsic motivation is stimulated by novel, challenging, relevant tasks
+Developmental factor | Learning is most effective when development is considered
+Social factor | Learning is influenced by social interactions
+Individual differences factor | Learners have different strategies and capabilities
+Standards and assessment factor | Setting high challenging standards and assessing learners
+Learner-centered teaching | Learners are active participants; teacher is a facilitator
+Teacher as facilitator | Guides, supports and creates conditions for learning
+Active learning | Learners engage by doing and thinking about what they do
+Passive learning | Learners only receive information
+Engagement | Behavioral, emotional and cognitive involvement in learning
+Readiness to learn | Physical, mental, emotional preparedness
+Principle: learning is an active process | Learners must participate actively
+Principle: learning is social | Interaction supports learning
+Principle: learning is contextual | Learning connected to real life is more meaningful
+Principle: feedback aids learning | Timely feedback guides improvement
+Principle: practice makes learning permanent | Repetition with feedback strengthens skills
+Principle: emotions affect learning | Positive emotions enhance learning; anxiety hinders it
+Neuroplasticity | Brain's ability to change and form new connections
+Sleep and learning | Sleep consolidates memory
+Exercise and learning | Physical activity supports brain function
+Retrieval practice | Recalling information strengthens memory (testing effect)
+Interleaving | Mixing different topics or problem types in practice
+Desirable difficulties | Challenges that slow learning but improve retention
+Zone of proximal development application | Teach slightly beyond what learners can do alone, with support
+Cognitive apprenticeship | Modeling, coaching, scaffolding, fading
+Productive struggle | Letting learners wrestle with problems before help
+Thinking routines | Project Zero routines like See-Think-Wonder
+Questioning techniques: redirecting | Asking another learner to respond to a question
+Questioning techniques: probing | Follow-up questions to deepen answers
+Questioning techniques: prompting | Giving hints to help learners answer
+Bloom's 2 sigma problem | Tutored students performed two standard deviations better than in conventional classes
+Learning pyramid (retention claims) | Popular but not research-based; use with caution
+Mastery goal orientation | Focus on learning and improving
+Performance goal orientation | Focus on showing ability or outperforming others
+Self-regulated learning | Learners plan, monitor and evaluate their own learning (Zimmerman)
+Phases of self-regulated learning | Forethought, performance, self-reflection
+Culturally responsive teaching | Using learners' cultural backgrounds in instruction (Gloria Ladson-Billings, Geneva Gay)
+Trauma-informed teaching | Recognizing effects of trauma and creating safe environments
+Socio-emotional learning (SEL) | Self-awareness, self-management, social awareness, relationship skills, responsible decisions
+Psychological first aid | Basic support to people after a crisis
+Resilience | Ability to recover from difficulties
+@ assess
+# Assessment in practice: authentic and affective
+Performance task | Task where learners apply knowledge to create a product or performance
+Product-oriented assessment | Judges the quality of the output
+Process-oriented assessment | Judges the steps and skills used
+Task description | States what learners will do in a performance task
+Criteria | Qualities by which performance is judged
+Levels of performance | Descriptions of quality from low to high in a rubric
+Holistic rubric advantage | Quick scoring
+Analytic rubric advantage | Detailed feedback on each criterion
+Self-assessment benefit | Develops metacognition and ownership
+Peer assessment | Learners evaluate each other's work using criteria
+Affective assessment | Measures attitudes, values, interests and motivation
+Affective assessment tools | Self-report, rating scales, checklists, observation, journals
+Social desirability bias | Respondents answer in ways that look good
+Portfolio assessment steps | Set purpose, select contents, reflect, evaluate
+Reflection in portfolios | Learners explain why each piece was chosen and what it shows
+E-portfolio | Digital collection of learner work
+Grading vs marking | Marking gives feedback on tasks; grading summarizes achievement
+Assessment literacy | Teacher's understanding of good assessment practice
+High-stakes test | Test with major consequences (licensure, admission)
+Low-stakes test | Test with few consequences (practice quiz)
+Washback (backwash) | Effect of testing on teaching and learning
+Teaching to the test | Narrowing instruction to tested content
+Test anxiety | Worry that lowers test performance
+Accommodations in testing | Extra time, larger print, separate room for learners with needs
+Item bank | Collection of tested items for future use
+Computer adaptive testing | Item difficulty adjusts to the test-taker's answers
+Bloom's level of "solve a word problem using a formula" | Apply
+Bloom's level of "compare two theories" | Analyze
+Bloom's level of "design an experiment" | Create
+Bloom's level of "justify a decision" | Evaluate
+Bloom's level of "define a term" | Remember
+Bloom's level of "explain in own words" | Understand
+@ prof
+# Social dimensions and global education
+Social dimensions of education | How society and education influence each other
+Education and social mobility | Education helps people move up the social ladder
+Social stratification | Ranking of people into layers by wealth, power and prestige
+Meritocracy | System where rewards are based on ability and effort
+Cultural capital | Pierre Bourdieu; knowledge, skills and tastes that give social advantage
+Social capital | Networks and relationships that provide benefits
+Credentialism | Over-reliance on diplomas and degrees
+Education as a human right | Universal Declaration of Human Rights, Article 26
+Convention on the Rights of the Child | UN treaty (1989) ratified by the Philippines in 1990
+Child-friendly education | Rights-based, inclusive and protective
+Peace education | Teaching values and skills for non-violence
+Global citizenship education | Prepares learners to act for a just, sustainable world
+Education for sustainable development | Teaching for environmental, social and economic sustainability
+Environmental education law | RA 9512 (National Environmental Awareness and Education Act of 2008)
+Human rights education | Teaching about rights and responsibilities
+Gender-responsive education | Addresses the different needs of all genders
+Magna Carta of Women | RA 9710 (2009)
+Indigenous Peoples' Rights Act | RA 8371 (1997)
+Multigrade program | Serves small schools in remote areas
+Last Mile Schools program | DepEd program for schools in remote, underserved areas
+Teacher migration | Teachers leaving to work abroad
+Brain drain in education | Loss of skilled teachers to other countries or jobs
+Globalization and education | Increased mobility, standards comparison, global competencies
+Internationalization of education | Integrating international dimensions in education
+ASEAN integration and teachers | Mutual recognition and mobility of professionals
+SDG 4 target | Inclusive and equitable quality education and lifelong learning for all by 2030
+Lifelong learning | Learning throughout life in formal, non-formal and informal settings
+Formal education | Structured, graded school system
+Non-formal education | Organized learning outside the formal system (ALS)
+Informal education | Learning from daily life experiences
+Andragogy in teacher development | Teachers learn best with relevant, self-directed, experience-based training

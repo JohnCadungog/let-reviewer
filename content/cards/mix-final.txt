@@ -1,0 +1,160 @@
+@ self
+# The self in society and culture
+Self as socially constructed | The self is shaped by family, culture and society
+Culture and self | Culture shapes values, roles and identity
+Independent self-construal | Self defined by personal traits (common in Western cultures)
+Interdependent self-construal | Self defined by relationships (common in Asian cultures)
+Filipino family and the self | Self strongly tied to family obligations and loyalty
+Role (sociology) | Expected behavior attached to a status
+Status | Position in a social group
+Ascribed status | Status given at birth (sex, ethnicity)
+Achieved status | Status earned through effort (teacher, champion)
+Gender roles | Expected behaviors for men and women in a culture
+Gender stereotype | Oversimplified belief about a gender
+Identity formation | Developing a sense of who one is
+Self-presentation online | Choosing what to show on social media
+Social media and self-esteem | Comparison with others may lower self-esteem
+Cyberbullying effect on self | Can cause anxiety, depression and withdrawal
+Grit | Angela Duckworth; passion and perseverance for long-term goals
+Delay of gratification | Marshmallow study; resisting an immediate reward for a later one
+Locus of control | Julian Rotter; belief about whether outcomes are under one's control
+Internal locus of control | Believes one controls outcomes
+External locus of control | Believes outside forces control outcomes
+Self-regulation | Managing one's thoughts, emotions and behavior
+Spirituality vs religion | Spirituality is a personal search for meaning; religion is an organized belief system
+Bathala and anito | Pre-colonial Filipino belief in a supreme being and spirits
+Babaylan | Pre-colonial spiritual leader and healer, often a woman
+Finding meaning (Frankl) | Through work, love and attitude toward suffering
+@ art
+# Philippine arts and festivals
+Sinulog | Cebu festival honoring the Santo Niño
+Ati-Atihan | Kalibo, Aklan festival honoring the Santo Niño
+Dinagyang | Iloilo festival honoring the Santo Niño
+Panagbenga | Baguio flower festival
+MassKara | Bacolod festival of smiling masks
+Kadayawan | Davao festival of thanksgiving for harvest
+Pahiyas | Lucban, Quezon harvest festival with kiping decorations
+Moriones | Marinduque Holy Week festival with masked Roman soldiers
+Higantes festival | Angono, Rizal festival with giant papier-mâché figures
+Angono, Rizal | Art capital of the Philippines; home of Botong Francisco
+Paete, Laguna | Known for wood carving and papier-mâché
+Vigan's burnay | Traditional earthen jars
+Inabel | Ilocano handwoven textile
+Yakan weaving | Colorful geometric textile from Basilan
+Sarimanok | Mythical bird and symbol of the Maranao
+Torogan | Maranao royal house
+Bahay kubo | Traditional nipa hut
+Bahay na bato | Spanish-era house with stone lower floor and wooden upper floor
+Ivatan stone houses | Typhoon-resistant houses of Batanes
+Kalinga tattoo | Traditional tattooing; Apo Whang-Od
+Philippine indigenous music instruments | Kulintang, gangsa, kubing, kudyapi, tongatong
+Kubing | Bamboo jaw harp
+Tongatong | Bamboo stamping tubes
+Rondalla instruments | Bandurria, laud, octavina, guitar, bass
+Filipino komiks | Popular illustrated stories (Mars Ravelo's Darna)
+Philippine theater companies | PETA, Tanghalang Pilipino, Repertory Philippines
+@ prof
+# Ethics and professional situations: more
+Teacher grades a favored learner higher | Violates fairness; grades must be based on performance
+Teacher shares learners' personal problems with other parents | Violates confidentiality
+Teacher solicits contributions without approval | Not allowed; follow DepEd no-collection policy
+DepEd no-collection policy | No collection of fees from learners during enrollment and classes, except voluntary PTA contributions under rules
+Teacher uses class time for personal business | Neglect of duty
+Teacher receives a gift after grades are released | Small tokens of appreciation may be accepted if not given to influence decisions
+Teacher is asked to sell products to learners | Not allowed; no selling to learners
+Teacher criticizes the principal on social media | Unprofessional; use proper channels
+Teacher is late habitually | Violates professional responsibility; may face administrative action
+Teacher discovers a colleague abusing a child | Must report immediately under the Child Protection Policy
+Teacher's duty when there is a fire | Ensure learners' safe evacuation first
+Teacher's moral ascendancy | Respect earned through good conduct and competence
+Teacher's role in values formation | Model values and integrate them in lessons
+Respect for learners' religion | Avoid imposing one's beliefs
+Respect for learners' culture | Use culturally sensitive materials and language
+Equal treatment of learners | No discrimination based on gender, religion, ethnicity or status
+Professional dress for teachers | Follow CSC/DepEd dress code; neat and appropriate
+@ curr
+# More teaching approaches
+Collaborative approach | Learners work together to build knowledge
+Integrative approach | Links content across disciplines and to real life
+Reflective approach | Learners reflect on experiences to learn
+Constructivist approach | Learners construct meaning through activity and reflection
+Inquiry-based approach | Learning driven by questions
+Contextualized approach | Lessons linked to learners' local context
+Spiral approach | Revisiting concepts with increasing depth
+Mastery approach | Learners must master each step before proceeding
+Experiential learning in TLE | Learning through doing real tasks
+Station rotation in a cookery class | Groups rotate through prep, cooking, plating and sanitation
+Peer coaching in a sewing class | Skilled learners help classmates
+Show-and-tell | Learners present objects and explain them
+Problem-solving in TLE | Learners find solutions to practical problems (e.g., reducing food waste)
+Case method in TLE | Analyzing real business or safety cases
+Role play in F&B | Learners act as waiters and guests
+Simulation in housekeeping | Practicing room cleaning in a mock room
+@ assess
+# More rubric and grading cases
+Analytic rubric for a garment | Criteria such as measurements, seams, finishing, neatness, time
+Holistic rating for a speech | One overall score for the performance
+Checklist for handwashing steps | Lists each step as done or not done
+Rating scale for attitude in lab | Rates behaviors like cooperation from 1 to 5
+Performance task in cookery | Prepare and present a dish for a given scenario
+GRASPS example in cookery | Goal: plan a healthy menu; Role: nutritionist; Audience: parents; Situation: school fair; Product: menu and dish; Standards: rubric
+Fair grading practice | Grades reflect achievement, not behavior or attendance alone
+Late work policy | Clear, communicated in advance, consistent
+Make-up tests | Given to learners with valid absences
+Grade inflation | Giving higher grades than earned
+@ learn
+# Theories in the classroom: quick checks
+Using praise only after correct answers | Operant conditioning (positive reinforcement)
+Showing an exemplary output before a task | Modeling (social learning)
+Using puzzles that require "aha" moments | Insight learning (Gestalt)
+Building on learners' experiences | Constructivism
+Letting learners discuss in groups | Social constructivism (Vygotsky)
+Providing an outline before the lesson | Advance organizer (Ausubel)
+Using mnemonics like ROYGBIV | Memory aid (information processing)
+Repeated practice of knife cuts | Law of exercise (Thorndike)
+Ensuring learners are ready before a new skill | Law of readiness (Thorndike)
+Hands-on activities for 10-year-olds | Concrete operational stage needs concrete materials
+Debates for teenagers | Formal operational reasoning
+Varying tasks for different intelligences | Multiple intelligences (Gardner)
+Teaching from simple to complex | Gagné's hierarchy; scaffolding
+Relating lessons to learners' lives | Meaningful learning
+Learners setting their own goals | Self-regulated learning
+@ tle-common
+# More measurements and kitchen math
+Convert 2 cups to tablespoons | 32 tablespoons
+Convert 3 teaspoons to tablespoons | 1 tablespoon
+Convert 1.5 kg to grams | 1,500 g
+Convert 500 mL to liters | 0.5 L
+Convert 4 quarts to gallons | 1 gallon
+Convert 2 pounds to ounces | 32 ounces
+Convert 200 °C to Fahrenheit | 392 °F
+Convert 25 cm to inches (approx.) | About 9.8 inches
+Half of 3/4 cup | 3/8 cup (6 tablespoons)
+Double 2/3 cup | 1 1/3 cups
+Recipe uses 300 g flour for 12 cookies. For 30 cookies? | 750 g
+Recipe serves 4 with 2 eggs. For 10 servings? | 5 eggs
+Cost of 250 g at ₱120 per kg | ₱30
+Fabric at ₱150 per meter; 2.5 m needed | ₱375
+Labor cost: 3 hours at ₱80 per hour | ₱240
+Overhead | Indirect costs like electricity, water, rent
+Total cost formula | Materials + labor + overhead
+Pricing formula with markup | Total cost × (1 + markup rate)
+Portion cost | Cost of one serving
+Yield test | Determines usable amount after trimming and cooking
+@ tle-assess
+# Assessment tools for HE skills
+Observation checklist for table setting | Lists each cover item and placement
+Rating sheet for a garment fitting | Rates fit at shoulders, bust, waist, hips and length
+Scorecard for bread | Rates volume, crust color, crumb, flavor and texture
+Rubric for nail care service | Criteria: sanitation, filing shape, cuticle care, polish application, client care
+Rubric for housekeeping task | Criteria: sequence, cleanliness, use of chemicals, safety, time
+Rubric for caregiving task | Criteria: preparation, communication, safety, procedure, documentation
+Oral questioning example in cookery | "Why do you start stock in cold water?"
+Written test for underpinning knowledge | Multiple choice on food safety temperatures
+Portfolio evidence for dressmaking | Drafted patterns, photos of finished garments, self-reflections
+Feedback sandwich | Positive comment, area to improve, encouragement
+Peer assessment in TLE | Learners rate classmates' products using the rubric
+Self-assessment in TLE | Learners check their own work against criteria
+Assessment accommodations in TLE | Adjust time or tools for learners with special needs without lowering standards
+Critical aspects of competency | Evidence that must be shown to be judged competent
+Assessment context | Workplace or simulated workplace conditions

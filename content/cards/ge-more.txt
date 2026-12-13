@@ -1,0 +1,226 @@
+@ hist
+# Heroes, symbols and landmarks
+Andres Bonifacio | Supremo of the Katipunan; Father of the Philippine Revolution
+Emilio Aguinaldo | First President of the Philippine Republic
+Apolinario Mabini | Wrote El Verdadero Decálogo; adviser to Aguinaldo
+Melchora Aquino | Tandang Sora; Mother of the Katipunan
+Gregoria de Jesus | Lakambini of the Katipunan; wife of Bonifacio
+Gabriela Silang | Led the Ilocos revolt after her husband Diego's death
+Antonio Luna | General of the revolutionary army; founded La Independencia
+Gregorio del Pilar | Boy General; died at the Battle of Tirad Pass (1899)
+Macario Sakay | Continued resistance against the Americans; Tagalog Republic
+Juan Luna | Painter of the Spoliarium
+Teresa Magbanua | Visayan Joan of Arc
+Francisco Dagohoy | Led the longest revolt in Bohol
+Sultan Kudarat | Muslim ruler who resisted Spanish colonization
+Trece Martires | Thirteen martyrs of Cavite executed in 1896
+Quince Mártires | Fifteen martyrs of Bicol executed in 1897
+National symbols law | RA 8491, Flag and Heraldic Code
+Colors of the Philippine flag | Blue (peace, truth, justice), red (patriotism, valor), white (equality, fraternity)
+Eight rays of the sun | Eight provinces that first revolted against Spain
+Three stars of the flag | Luzon, Visayas, Mindanao
+Flag in a state of war | Red field on top
+National language | Filipino
+Sampaguita | National flower (Proclamation 652, 1934)
+Narra | National tree
+Philippine eagle | National bird
+Philippine pearl | National gem (South Sea pearl)
+Arnis | National martial art and sport (RA 9850)
+Kalayaan Islands | Philippine-claimed islands in the West Philippine Sea, part of Palawan
+Mt. Apo | Highest mountain in the Philippines
+Cagayan River | Longest river in the Philippines
+Laguna de Bay | Largest lake in the Philippines
+Tubbataha Reefs | UNESCO World Heritage marine park in the Sulu Sea
+Puerto Princesa Underground River | UNESCO site and New7Wonders of Nature
+Vigan | UNESCO-listed Spanish colonial town in Ilocos Sur
+Philippine presidents in order (first five) | Aguinaldo, Quezon, Laurel, Osmeña, Roxas
+President during the Japanese occupation | Jose P. Laurel
+Ramon Magsaysay | Champion of the masses; died in a plane crash in 1957
+Ferdinand Marcos | President 1965 to 1986; declared martial law
+Fidel V. Ramos | President 1992 to 1998; Philippines 2000 program
+Corazon Aquino | President 1986 to 1992
+Gloria Macapagal-Arroyo | Second woman president
+@ cw
+# Global issues and governance
+Global governance | Cooperation of states and organizations to manage global problems
+State | Has population, territory, government, sovereignty
+Nation | People sharing culture, history and identity
+Sovereignty | Supreme power of a state over its territory
+Nation-state | A state whose people share a common national identity
+International Monetary Fund (IMF) | Promotes global monetary cooperation and lends to countries in crisis
+World Bank | Gives loans and grants for development projects
+World Health Organization (WHO) | UN agency for international public health
+UNESCO | UN agency for education, science and culture
+UNICEF | UN agency for children
+International Labour Organization (ILO) | UN agency setting labor standards
+Universal Declaration of Human Rights | Adopted by the UN on December 10, 1948
+G7 | Group of seven major advanced economies
+G20 | Group of 20 major economies
+APEC | Asia-Pacific Economic Cooperation (founded 1989)
+BRICS | Brazil, Russia, India, China, South Africa (expanded in 2024)
+Free trade agreement | Removes trade barriers between partner countries
+Comparative advantage | David Ricardo; countries gain by specializing in what they produce at lower opportunity cost
+Absolute advantage | Adam Smith; ability to produce more efficiently than others
+Global economic crisis 2008 | Started with the US housing and banking collapse
+Outsourcing | Contracting work to outside companies, often abroad (BPO)
+BPO industry | Business process outsourcing; a major Philippine industry
+Remittances | Money sent home by migrant workers
+Brain drain | Emigration of skilled workers
+Food security | Access to sufficient, safe, nutritious food at all times
+Human trafficking | Recruitment and transport of persons for exploitation
+RA 9208 | Anti-Trafficking in Persons Act (amended by RA 10364 and RA 11862)
+Terrorism | Use of violence to achieve political goals
+Cosmopolitanism | Idea that all humans belong to one global community
+Global citizenship | Awareness of one's role in the wider world and acting responsibly
+Asian regionalism | Cooperation among Asian countries (ASEAN, APEC)
+Regionalism | Cooperation of countries in a geographic region
+Global media culture | Spread of media products worldwide (K-pop, Hollywood)
+Media imperialism | Domination of global media by powerful countries
+Global population (approx.) | About 8 billion people (reached in 2022)
+Urbanization | Growth of the share of people living in cities
+Megacity | City with more than 10 million people
+Sustainable development | Meeting present needs without compromising future generations (Brundtland Report, 1987)
+@ art
+# More art appreciation
+Functional art | Art with a practical use (pottery, furniture)
+Fine art | Art created mainly for aesthetic purposes
+Applied arts | Design applied to useful objects (fashion, industrial design)
+Subject of art | What the artwork depicts
+Content of art | Meaning or message of the artwork
+Form of art | How the work is organized using elements and principles
+Representational art | Shows recognizable objects
+Abstract art | Uses shapes and colors without realistic depiction
+Non-objective art | No recognizable subject at all
+Medium | Material used to create art (oil, watercolor, clay)
+Watercolor | Transparent paint thinned with water
+Oil paint | Slow-drying paint with pigment in oil
+Acrylic | Fast-drying water-based synthetic paint
+Pastel | Stick of powdered pigment and binder
+Relief sculpture | Figures projecting from a flat background
+Freestanding sculpture | Can be viewed from all sides
+Carving | Subtractive sculpture process
+Modeling | Additive sculpture process
+Casting | Pouring liquid material into a mold
+Architecture elements | Space, form, structure, function
+Gothic architecture | Pointed arches, flying buttresses, stained glass
+Baroque | Dramatic, ornate style of the 17th century
+Romanticism | Emotion, nature and imagination in 19th-century art
+Realism (art) | Depicts everyday life truthfully
+Pop art | Andy Warhol; uses popular culture images
+Dadaism | Anti-art movement; Marcel Duchamp's "Fountain"
+Expressionism | Distorts reality to express emotion (Edvard Munch, The Scream)
+Fauvism | Bold, wild colors (Henri Matisse)
+Pointillism | Painting with small dots of color (Georges Seurat)
+Perspective | Technique for showing depth on a flat surface
+Linear perspective | Parallel lines converge at a vanishing point
+Ang Kiukok | Filipino expressionist known for anguished figures
+Vicente Manansala | Transparent cubism; "Jeepneys"
+Hernando Ocampo | National Artist; abstract "Genesis"
+Carlos "Botong" Francisco | Revived mural painting in the Philippines
+Benedicto Cabrera (BenCab) | National Artist; "Sabel" series
+Leandro Locsin | National Artist for Architecture; Cultural Center of the Philippines
+Juan Nakpil | National Artist for Architecture
+Lino Brocka | National Artist for Film
+Nora Aunor | National Artist for Film and Broadcast Arts (2022)
+Nick Joaquin | National Artist for Literature
+F. Sionil Jose | National Artist for Literature; Rosales saga
+Ryan Cayabyab | National Artist for Music
+Alice Reyes | National Artist for Dance; founded Ballet Philippines
+Cultural Center of the Philippines | Main venue and agency for arts and culture
+NCCA | National Commission for Culture and the Arts (RA 7356)
+Philippine Madrigal Singers | World-renowned choir founded by Andrea Veneracion
+Rondalla | Ensemble of plucked string instruments (bandurria, octavina, guitar)
+Kulintang | Set of gongs of Mindanao
+Gangsa | Flat gongs of the Cordillera
+Kudyapi | Two-stringed boat lute of Mindanao
+Bandurria | 14-string Philippine plucked instrument
+@ eth
+# More ethics
+Moral agent | Person capable of acting with reference to right and wrong
+Human act | Act done with knowledge, freedom and voluntariness
+Act of man | Act done without knowledge or will (reflex, sleepwalking)
+Freedom | Capacity to choose and to be responsible for choices
+Conscience | Inner judgment of right and wrong
+Moral sense | Ability to judge right and wrong
+Values | Beliefs about what is important and desirable
+Virtue | Habit of doing good
+Vice | Habit of doing evil
+Cardinal virtues | Prudence, justice, fortitude, temperance
+Theological virtues | Faith, hope, charity
+Prudence | Practical wisdom in choosing the right means
+Justice (virtue) | Giving each one his or her due
+Fortitude | Courage in facing difficulties
+Temperance | Moderation in desires
+Golden Rule | Do unto others what you would want them to do unto you
+Silver Rule (Confucius) | Do not do to others what you do not want done to you
+Confucius' ren | Humaneness, benevolence
+Confucius' li | Propriety, proper conduct
+Filial piety | Respect and duty toward parents and ancestors
+Buddhist Eightfold Path | Right view, intention, speech, action, livelihood, effort, mindfulness, concentration
+Four Noble Truths | Life involves suffering; suffering has a cause; it can end; the path ends it
+Karma | Moral law of cause and effect
+Act utilitarianism | Judges each act by its consequences
+Rule utilitarianism | Follows rules that generally produce the greatest good
+Bentham's hedonic calculus | Measures pleasure by intensity, duration, certainty, nearness, and more
+Mill's higher pleasures | Intellectual pleasures are superior to bodily ones
+Hypothetical imperative | "If you want X, do Y"; conditional
+Good will (Kant) | The only thing good without qualification
+Autonomy (Kant) | Self-governance by reason
+Rights theory | Persons have rights that others must respect
+Human dignity | Inherent worth of every person
+Principle of double effect | An act with good and bad effects may be allowed if conditions are met
+Moral relativism | No universal moral truths
+Moral absolutism | Some actions are always right or wrong
+Universal values | Values shared across cultures (honesty, respect, compassion)
+Culture and morality | Culture shapes but does not fully determine morality
+Ethical dilemma of a teacher | E.g., a student offers a gift before grades are released
+Environmental ethics | Moral relationship of humans to the environment
+Anthropocentrism | Humans are the center of moral concern
+Biocentrism | All living things have moral worth
+Ecocentrism | Whole ecosystems have moral worth
+Business ethics | Moral principles in business conduct
+Corporate social responsibility | Businesses' duty to contribute to society
+Whistleblowing | Exposing wrongdoing in an organization
+Conflict of interest | Personal interest interferes with professional duty
+Integrity | Consistency of actions with moral principles
+Accountability | Being answerable for one's actions
+Seven steps of moral reasoning | Gather facts, identify issues, stakeholders, options, apply theories, decide, reflect
+@ self
+# More understanding the self
+Self-concept | How one perceives oneself
+Self-schema | Beliefs about oneself in specific areas
+Real self | Who one actually is (Rogers)
+Ideal self | Who one wants to be (Rogers)
+Congruence | Agreement between real and ideal self
+Possible selves | Ideas of who one might become or fear becoming (Markus and Nurius)
+Social comparison theory | Leon Festinger; evaluating oneself by comparing with others
+Self-serving bias | Attributing success to oneself and failure to outside factors
+Impression management | Controlling how others see us (Goffman)
+Erving Goffman | Dramaturgical approach; front stage and back stage
+Physical self | The body and its appearance
+Body image | How one sees and feels about one's body
+Sexual self | Sexual identity, orientation and behavior
+Gender identity | One's internal sense of gender
+Gender expression | How one shows gender externally
+Sexual orientation | Pattern of romantic or sexual attraction
+SOGIE | Sexual Orientation, Gender Identity and Expression
+Erogenous zones | Areas of the body sensitive to sexual stimulation
+Sexually transmitted infections prevention | Abstinence, mutual faithfulness, condom use, testing
+Material self (James) | Body, clothes, family, possessions
+Consumerism | Defining self through buying goods
+Religion and the self | Beliefs and rituals that give meaning to life
+Viktor Frankl | Logotherapy; finding meaning in life (Man's Search for Meaning)
+Political self | Sense of being a citizen and participant in government
+Filipino values: pakikipagkapwa-tao | Sense of shared identity and concern for others
+Digital self: online disinhibition | People act differently online than offline
+Learning self: metacognition | Awareness of one's learning processes
+Study strategies | Spaced practice, retrieval practice, interleaving
+Stress | Body's response to demands or threats
+Eustress | Positive stress that motivates
+Distress | Negative stress that harms
+Coping | Efforts to manage stress
+Problem-focused coping | Dealing directly with the cause of stress
+Emotion-focused coping | Managing feelings about stress
+Mindfulness | Paying attention to the present moment without judgment
+Self-care | Activities to maintain health and well-being
+Mental Health Act | RA 11036 (2018)

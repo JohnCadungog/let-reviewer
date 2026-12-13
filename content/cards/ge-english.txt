@@ -1,0 +1,289 @@
+@ eng
+# Grammar and usage
+Noun | Word that names a person, place, thing, idea or event
+Pronoun | Word that takes the place of a noun (he, she, it, they)
+Verb | Word that shows action or a state of being
+Adjective | Word that describes or modifies a noun or pronoun
+Adverb | Word that modifies a verb, an adjective or another adverb
+Preposition | Word that shows the relation of a noun to another word (in, on, at, under)
+Conjunction | Word that joins words, phrases or clauses (and, but, or, because)
+Interjection | Word that expresses sudden feeling (Wow! Ouch!)
+FANBOYS | The coordinating conjunctions: for, and, nor, but, or, yet, so
+Subordinating conjunction | Introduces a dependent clause (because, although, if, when, since)
+Subject-verb agreement rule | A singular subject takes a singular verb; a plural subject takes a plural verb
+"Each of the students ___ a book." (has / have) | has (each is singular)
+"Neither the teacher nor the students ___ ready." (is / are) | are (verb agrees with the nearer subject, students)
+"Either the students or the teacher ___ ready." (is / are) | is (verb agrees with the nearer subject, teacher)
+"The news ___ good." (is / are) | is (news is singular in form and meaning)
+"Mathematics ___ my favorite subject." (is / are) | is (subjects ending in -s like mathematics are singular)
+"The scissors ___ on the table." (is / are) | are (pair nouns like scissors, pants, glasses are plural)
+"A number of students ___ absent." (is / are) | are (a number of = many, plural)
+"The number of students ___ increasing." (is / are) | is (the number of = singular)
+Collective noun agreement | Singular verb when the group acts as one unit (The class is quiet); plural when members act separately
+"Everybody ___ here." (is / are) | is (indefinite pronouns ending in -body, -one, -thing are singular)
+"Ten pesos ___ enough." (is / are) | is (amounts of money, time and distance taken as one unit are singular)
+Simple sentence | One independent clause
+Compound sentence | Two or more independent clauses joined by a coordinating conjunction or semicolon
+Complex sentence | One independent clause and at least one dependent clause
+Compound-complex sentence | Two or more independent clauses and at least one dependent clause
+Independent clause | Has a subject and verb and can stand alone as a sentence
+Dependent clause | Has a subject and verb but cannot stand alone (because she left)
+Phrase | Group of words without a subject-verb pair
+Declarative sentence | Makes a statement; ends with a period
+Interrogative sentence | Asks a question
+Imperative sentence | Gives a command or request
+Exclamatory sentence | Expresses strong feeling; ends with an exclamation point
+Active voice | The subject does the action (The cat chased the mouse)
+Passive voice | The subject receives the action (The mouse was chased by the cat)
+Simple present tense | Habitual or general truths (She teaches every day)
+Present perfect tense | has/have + past participle; action that began in the past and is relevant now
+Past perfect tense | had + past participle; action completed before another past action
+Future perfect tense | will have + past participle; action completed before a future time
+Present progressive | am/is/are + -ing; action happening now
+Gerund | Verb + -ing used as a noun (Swimming is fun)
+Infinitive | to + base verb (to read)
+Participle | Verb form used as an adjective (the broken glass, the running water)
+Dangling modifier | A modifier with no clear word to modify ("Walking home, the rain fell")
+Misplaced modifier | A modifier placed away from the word it describes
+Parallelism | Using the same grammatical form for items in a series (reading, writing and swimming)
+Comma splice | Two independent clauses joined only by a comma (an error)
+Run-on (fused) sentence | Two independent clauses joined with no punctuation or conjunction
+Sentence fragment | An incomplete sentence missing a subject, a verb or a complete thought
+Who vs whom | Who is a subject (Who called?); whom is an object (To whom did you give it?)
+"Between you and ___" (I / me) | me (object of the preposition between)
+Its vs it's | Its = possessive; it's = it is / it has
+Affect vs effect | Affect is usually a verb (to influence); effect is usually a noun (result)
+Fewer vs less | Fewer for countable nouns; less for uncountable nouns
+Lie vs lay | Lie = to recline (no object); lay = to put something down (takes an object)
+Past tense of lie (recline) | lay (past participle: lain)
+Past tense of lay (put) | laid (past participle: laid)
+Comparative degree | Compares two (taller, more beautiful)
+Superlative degree | Compares three or more (tallest, most beautiful)
+Comparative of good | better (superlative: best)
+Comparative of bad | worse (superlative: worst)
+Article "an" | Used before a vowel sound (an hour, an umbrella)
+Article "a" | Used before a consonant sound (a university, a one-way street)
+Semicolon use | Joins two closely related independent clauses without a conjunction
+Colon use | Introduces a list, explanation or quotation after a complete clause
+Apostrophe for plural possessive | Add after the s (the students' books)
+Subjunctive mood | Expresses wishes or contrary-to-fact ideas (If I were you)
+Imperative mood | Expresses commands (Close the door)
+Indicative mood | States facts or asks questions
+Direct object | Receives the action of the verb (She wrote a letter)
+Indirect object | Tells to whom or for whom the action is done (She wrote me a letter)
+Linking verb | Connects the subject to a complement (is, seem, become, appear)
+Predicate nominative | Noun after a linking verb that renames the subject
+Appositive | Noun phrase that renames another noun beside it (my friend, a nurse, called)
+Transitive verb | Verb that takes a direct object
+Intransitive verb | Verb that does not take a direct object
+Modal verbs | can, could, may, might, must, shall, should, will, would
+Reported speech of "I am tired," she said | She said that she was tired (tense shifts back)
+# Figures of speech and literary devices
+Simile | Comparison using like or as (brave as a lion)
+Metaphor | Direct comparison without like or as (Time is a thief)
+Personification | Giving human qualities to non-human things (The wind whispered)
+Hyperbole | Deliberate exaggeration (I have told you a million times)
+Onomatopoeia | Word that imitates a sound (buzz, bang, sizzle)
+Alliteration | Repetition of initial consonant sounds (Peter Piper picked)
+Assonance | Repetition of vowel sounds within nearby words
+Consonance | Repetition of consonant sounds within or at the end of words
+Oxymoron | Two contradictory words together (deafening silence, bittersweet)
+Paradox | A statement that seems contradictory but reveals a truth (Less is more)
+Irony | Contrast between expectation and reality
+Verbal irony | Saying the opposite of what one means
+Situational irony | What happens is the opposite of what is expected
+Dramatic irony | The audience knows something the characters do not
+Apostrophe (figure of speech) | Addressing an absent person, abstract idea or object (O Death, where is thy sting?)
+Metonymy | Using a closely associated word for the thing (The Crown, Malacañang, the pen)
+Synecdoche | A part stands for the whole or the whole for a part (all hands on deck)
+Euphemism | Mild word replacing a harsh one (passed away for died)
+Litotes | Understatement using a negative (not bad = good)
+Antithesis | Contrasting ideas in parallel structure (To err is human, to forgive divine)
+Climax (figure) | Words or ideas arranged in increasing importance
+Anaphora | Repetition of a word at the beginning of successive clauses
+Allusion | Indirect reference to a well-known person, place, event or work
+Imagery | Language that appeals to the senses
+Symbolism | Object or action that stands for something beyond itself
+Foreshadowing | Hints of what will happen later in the story
+Flashback | Scene that interrupts to show earlier events
+Pun | Play on words with multiple meanings or similar sounds
+Rhetorical question | Question asked for effect, not for an answer
+Idiom | Expression whose meaning differs from its literal words (break a leg)
+"A piece of cake" | Idiom: very easy
+"Once in a blue moon" | Idiom: very rarely
+"Burn the midnight oil" | Idiom: work or study late into the night
+"Spill the beans" | Idiom: reveal a secret
+"Hit the nail on the head" | Idiom: be exactly right
+"Bite the bullet" | Idiom: face a difficult situation bravely
+"Cost an arm and a leg" | Idiom: very expensive
+"Under the weather" | Idiom: feeling sick
+# Literature and genres
+Epic | Long narrative poem about a hero's deeds (Iliad, Biag ni Lam-ang)
+Iliad and Odyssey | Greek epics attributed to Homer
+Aeneid | Latin epic by Virgil
+Mahabharata and Ramayana | Great epics of India
+Epic of Gilgamesh | Ancient Mesopotamian epic, among the oldest written stories
+Beowulf | Old English epic about a hero who kills Grendel
+The Divine Comedy | Dante Alighieri's poem through Hell, Purgatory and Paradise
+Don Quixote | Novel by Miguel de Cervantes, Spain
+Romeo and Juliet, Hamlet, Macbeth | Tragedies by William Shakespeare
+The Canterbury Tales | Geoffrey Chaucer; Father of English Literature
+Paradise Lost | Epic poem by John Milton
+Sonnet | 14-line lyric poem
+Shakespearean sonnet | Three quatrains and a couplet, rhyme abab cdcd efef gg
+Petrarchan (Italian) sonnet | An octave and a sestet
+Haiku | Japanese poem of 3 lines with 5-7-5 syllables
+Tanaga | Filipino poem of 4 lines, 7 syllables each, with rhyme
+Ode | Lyric poem of praise, serious in tone
+Elegy | Poem of mourning for the dead
+Ballad | Narrative poem often sung, with simple stanzas
+Free verse | Poetry without regular meter or rhyme
+Blank verse | Unrhymed iambic pentameter
+Iambic pentameter | Line of five iambs (unstressed-stressed pairs)
+Fable | Short story with animal characters that teaches a moral
+Parable | Short story with human characters that teaches a moral or spiritual lesson
+Legend | Traditional story about a historical or local figure or origin
+Myth | Traditional story of gods and the origin of the world
+Novel | Long fictional prose narrative
+Short story | Brief fiction read in one sitting, focused on one effect
+Exposition (plot) | Introduces characters and setting
+Rising action | Events that build conflict
+Climax (plot) | Turning point, the highest point of tension
+Falling action | Events after the climax leading to the resolution
+Denouement | Final resolution of the plot
+Protagonist | Main character of a story
+Antagonist | Character or force opposing the protagonist
+Round character | Complex character with many traits
+Flat character | Simple character with one or two traits
+Dynamic character | Character who changes during the story
+Static character | Character who does not change
+Point of view: first person | Narrator uses I; is a character in the story
+Third person omniscient | Narrator knows thoughts and feelings of all characters
+Theme | Central message or insight about life in a work
+Tone | Author's attitude toward the subject
+Mood | Feeling the work creates in the reader
+Man vs self | Internal conflict
+Man vs society | Character against the norms or laws of a group
+Man vs nature | Character against natural forces
+"Dead Stars" | Short story by Paz Marquez-Benitez (1925), early Filipino short story in English
+"The Day the Dancers Came" | Short story by Bienvenido Santos
+"May Day Eve" | Short story by Nick Joaquin
+"The Small Key" | Short story by Paz Latorena
+"How My Brother Leon Brought Home a Wife" | Short story by Manuel Arguilla
+"The Mats" | Short story by Francisco Arcellana
+Things Fall Apart | Novel by Chinua Achebe, Nigeria
+The Old Man and the Sea | Novella by Ernest Hemingway
+To Kill a Mockingbird | Novel by Harper Lee
+1984 and Animal Farm | Novels by George Orwell
+"The Necklace" | Short story by Guy de Maupassant
+"The Gift of the Magi" | Short story by O. Henry, known for twist endings
+"The Road Not Taken" | Poem by Robert Frost
+Gitanjali | Poetry collection by Rabindranath Tagore; Nobel Prize 1913
+# Communication and reading skills
+Purposive communication | Writing, speaking and presenting for different audiences and purposes
+Elements of communication | Sender, message, channel, receiver, feedback, noise, context
+Noise (communication) | Any barrier that distorts the message
+Linear model of communication | One-way: sender to receiver (Shannon-Weaver)
+Interactive model | Two-way with feedback (Schramm)
+Transactional model | Sender and receiver communicate at the same time; shared fields of experience
+Intrapersonal communication | Communication with oneself
+Interpersonal communication | Communication between two or a few people
+Public communication | One speaker addressing a large audience
+Verbal communication | Use of spoken or written words
+Nonverbal communication | Gestures, facial expression, posture, eye contact, space
+Kinesics | Study of body movement and gestures
+Proxemics | Study of the use of space in communication
+Haptics | Communication through touch
+Chronemics | Use of time in communication
+Paralanguage | Vocal cues like pitch, tone, volume and rate
+Formal register | Language used in official or academic settings
+Frozen register | Fixed language that never changes (pledges, prayers, laws)
+Consultative register | Language between professional and client (teacher and student)
+Casual register | Language among friends
+Intimate register | Private language among close family or partners
+Code-switching | Shifting between two languages in one conversation
+World Englishes | Varieties of English used around the world (Philippine English, Singapore English)
+Kachru's three circles | Inner circle (native), outer circle (second language, e.g. Philippines), expanding circle (foreign language)
+Skimming | Reading quickly to get the general idea
+Scanning | Reading quickly to find specific information
+Literal comprehension | Understanding what is directly stated
+Inferential comprehension | Reading between the lines; drawing conclusions
+Critical reading | Evaluating the truth, logic and value of a text
+Main idea | The most important point of a paragraph
+Topic sentence | Sentence that states the main idea of a paragraph
+Context clues | Hints in the surrounding text to find a word's meaning
+Denotation | Literal dictionary meaning of a word
+Connotation | Emotional or cultural meaning attached to a word
+Fact vs opinion | A fact can be verified; an opinion is a belief or judgment
+Narrative text | Tells a story or sequence of events
+Expository text | Explains or informs
+Persuasive (argumentative) text | Convinces the reader to accept a position
+Descriptive text | Paints a picture using sensory details
+Plagiarism | Using another's work or ideas without credit
+Paraphrase | Restating a text in your own words, keeping its meaning and length
+Summary | Short restatement of the main ideas only
+APA in-text citation | (Author, Year), e.g. (Santos, 2020)
+Ad hominem | Fallacy: attacking the person instead of the argument
+Bandwagon | Fallacy or propaganda: everyone is doing it, so should you
+Hasty generalization | Fallacy: conclusion from too few examples
+Red herring | Fallacy: introducing an irrelevant issue to distract
+Straw man | Fallacy: misrepresenting an argument to attack it easily
+Slippery slope | Fallacy: one step will lead to a chain of extreme results
+False dilemma | Fallacy: presenting only two options when more exist
+Testimonial | Propaganda: a celebrity endorses a product
+Glittering generalities | Propaganda: vague, positive words with no real meaning
+Plain folks | Propaganda: speaker presents self as an ordinary person
+Card stacking | Propaganda: showing only favorable facts
+# Vocabulary and word study
+Synonym | Word with the same or nearly the same meaning
+Antonym | Word with the opposite meaning
+Homonym | Words with the same spelling or sound but different meanings
+Homophone | Words that sound alike but differ in meaning and spelling (pair, pear)
+Homograph | Words spelled alike but differ in meaning (lead the team, lead pipe)
+Prefix | Affix added at the start of a word (un-, re-, pre-)
+Suffix | Affix added at the end of a word (-ness, -ful, -ly)
+Root word | Base part of a word that carries its main meaning
+Morpheme | Smallest unit of meaning in a language
+Phoneme | Smallest unit of sound in a language
+Syntax | Rules for arranging words into sentences
+Semantics | Study of meaning in language
+Pragmatics | Study of meaning in context and use
+Morphology | Study of word structure and formation
+Phonology | Study of the sound system of a language
+Prefix "bene-" | Good (benefit, benevolent)
+Prefix "mal-" | Bad (malpractice, malnutrition)
+Root "chron" | Time (chronology)
+Root "graph" | Write (biography)
+Root "spect" | See or look (inspect)
+Root "port" | Carry (transport)
+Root "dict" | Say (predict, dictionary)
+Ubiquitous | Present everywhere
+Ephemeral | Lasting a very short time
+Meticulous | Very careful about details
+Benevolent | Kind and generous
+Candid | Honest and direct
+Diligent | Hardworking and careful
+Lucid | Clear and easy to understand
+Pragmatic | Practical, focused on results
+Arduous | Very difficult and tiring
+Frugal | Careful with money; thrifty
+Gregarious | Fond of company; sociable
+Obsolete | No longer in use
+Ambiguous | Having more than one possible meaning
+Verbose | Using more words than needed
+Laconic | Using very few words
+Mitigate | Make less severe
+Exacerbate | Make worse
+Ameliorate | Make better
+Prudent | Wise and careful in planning
+Tenacious | Holding firmly; persistent
+Inevitable | Certain to happen
+Vindicate | Clear of blame
+Eloquent | Fluent and persuasive in speaking
+Indolent | Lazy
+Altruistic | Unselfishly concerned for others
+Antonym of "scarce" | Abundant
+Antonym of "humble" | Arrogant (proud)
+Antonym of "transparent" | Opaque
+Synonym of "abundant" | Plentiful
+Synonym of "reluctant" | Unwilling

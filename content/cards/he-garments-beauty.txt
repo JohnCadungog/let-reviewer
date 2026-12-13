@@ -1,0 +1,174 @@
+@ tle-explore
+# Dressmaking and tailoring: tools and materials
+Tape measure | Flexible measuring tool, usually 60 inches (150 cm)
+Meter stick / yardstick | Rigid ruler for measuring fabric and drawing straight lines
+L-square (tailor's square) | Draws right angles and straight lines in pattern drafting
+French curve | Draws curved lines like necklines and armholes
+Hip curve | Draws hip lines and side seams
+Tracing wheel | Transfers pattern markings to fabric with tracing paper
+Tailor's chalk | Marks fabric temporarily
+Dressmaker's shears | Bent-handled scissors for cutting fabric
+Pinking shears | Zigzag-edged shears that reduce fraying
+Thread clipper (snips) | Cuts threads
+Seam ripper | Removes stitches
+Pin cushion | Holds pins and needles
+Thimble | Protects the finger when hand sewing
+Needle threader | Helps thread a needle
+Bodkin | Draws elastic or tape through a casing
+Dress form | Model of the human torso for fitting
+Pressing ham | Firm cushion for pressing curved seams
+Sleeve board | Small ironing board for sleeves
+Interfacing | Fabric used to stiffen collars, cuffs and facings
+Notions | Small sewing items: buttons, zippers, hooks, snaps, elastic
+Fabric grain | Direction of threads in woven fabric
+Lengthwise grain (warp) | Threads parallel to the selvage; strongest, least stretch
+Crosswise grain (weft) | Threads perpendicular to the selvage
+Bias | Diagonal of the fabric at 45°; most stretch
+Selvage | Finished, non-fraying lengthwise edge of fabric
+Natural fibers | Cotton, linen, silk, wool, piña, abaca
+Synthetic fibers | Polyester, nylon, acrylic, spandex
+Cellulosic (plant) fibers | Cotton, linen, ramie, piña, abaca
+Protein (animal) fibers | Silk, wool
+Piña cloth | Fabric from pineapple leaf fibers; used for barong Tagalog
+Cotton | Absorbent, cool, wrinkles easily
+Linen | From flax; strong, cool, wrinkles easily
+Silk | From silkworm cocoons; lustrous and strong
+Wool | From sheep; warm, elastic, may shrink with heat and agitation
+Polyester | Strong, wrinkle-resistant, low absorbency
+Burn test: cotton | Burns quickly with paper-like smell, soft gray ash
+Burn test: wool/silk | Smells like burning hair; crushable black ash
+Burn test: polyester | Melts, black smoke, hard bead
+Plain weave | Simplest weave, over-under (muslin, percale)
+Twill weave | Diagonal lines (denim, gabardine)
+Satin weave | Long floats give a smooth, lustrous surface
+Knit fabric | Made by interlocking loops; stretchy
+Preshrinking | Washing fabric before cutting to prevent shrinkage later
+# Dressmaking: machine and construction
+Sewing machine types | Treadle (manual), electric, industrial, computerized
+Overlock (serger) machine | Trims, stitches and overcasts the seam edge at once
+Bobbin | Holds the lower thread
+Bobbin case | Holds the bobbin in the machine
+Presser foot | Holds fabric in place while sewing
+Feed dog | Teeth that move fabric under the presser foot
+Throat plate (needle plate) | Metal plate with a hole for the needle; has seam guides
+Tension regulator | Controls tightness of the upper thread
+Stitch regulator | Controls stitch length
+Balance wheel (hand wheel) | Raises and lowers the needle by hand
+Take-up lever | Pulls thread from the spool and tightens the stitch
+Spool pin | Holds the thread spool
+Bobbin winder | Winds thread onto the bobbin
+Treadle | Foot pedal that drives a manual machine
+Belt (treadle machine) | Connects the band wheel to the balance wheel
+Thread loops on fabric underside | Upper tension too loose
+Puckered seams | Tension too tight or stitch too long
+Skipped stitches | Bent or wrong needle, or wrong threading
+Broken needle | Pulling fabric, loose presser foot, or hitting pins
+Machine oiling | Done regularly; run stitches on scrap fabric afterwards to remove excess oil
+Needle size for heavy fabrics | Larger number (e.g., 16 or 18)
+Needle size for fine fabrics | Smaller number (e.g., 9 or 11)
+Basting stitch | Long temporary stitch
+Running stitch | Simple in-and-out stitch
+Backstitch | Strong hand stitch that looks like machine stitching
+Slip stitch | Nearly invisible stitch for hems
+Blanket stitch | Finishes edges; used in embroidery
+Whip stitch | Joins two edges with slanting stitches
+Catch stitch | Herringbone-like hem stitch with some stretch
+Plain seam | Most common seam; two fabrics sewn right sides together
+French seam | Seam within a seam; encloses raw edges; for sheer fabrics
+Flat-fell seam | Strong enclosed seam (jeans, shirts)
+Seam allowance (standard) | Usually 1.5 cm (5/8 inch)
+Dart | Folded wedge sewn to shape fabric to body curves
+Pleat | Fold of fabric pressed or stitched in place
+Gathers | Small folds made by drawing up fabric
+Tuck | Stitched fold for decoration or fit
+Facing | Fabric used to finish raw edges like necklines
+Hem | Finished bottom edge of a garment
+Notching curved seams | Cutting wedges on outward curves to reduce bulk
+Clipping curved seams | Snipping inward curves so seams lie flat
+Grading seams | Trimming seam allowances to different widths to reduce bulk
+Understitching | Stitching facing to seam allowance so it stays inside
+Staystitching | Line of stitches that prevents stretching of curved edges
+Topstitching | Visible decorative stitching on the right side
+Body measurements for a blouse | Bust, waist, shoulder width, back length, front length, armhole, sleeve length
+Bust measurement | Around the fullest part of the bust
+Waistline measurement | Around the smallest part of the waist
+Hip measurement | Around the fullest part of the hips
+Pattern drafting | Drawing a pattern from body measurements
+Flat pattern method | Changing a basic pattern (sloper) to create a design
+Sloper (basic block) | Basic pattern with no style details
+Draping | Shaping fabric directly on a dress form
+Pattern layout | Arranging pattern pieces on fabric before cutting
+Cutting order | Lay out, pin, cut along cutting line, transfer marks
+Ease | Extra allowance for movement and comfort
+Fitting | Adjusting a garment to the wearer's body
+Sewing kit safety | Keep pins in a cushion, never in the mouth
+Pressing vs ironing | Pressing lifts and lowers the iron; ironing glides it
+Barong Tagalog | Filipino men's formal shirt, often of piña or jusi
+Baro't saya | Traditional Filipino women's attire
+Terno | Filipino dress with butterfly sleeves
+# Beauty care and nail care
+Manicure | Care of the hands and fingernails
+Pedicure | Care of the feet and toenails
+Parts of the nail | Nail plate, nail bed, matrix, lunula, cuticle, eponychium, hyponychium, free edge
+Nail matrix | Where nail cells are produced; nail grows from it
+Lunula | Half-moon whitish area at the base of the nail
+Nail plate | Visible hard part of the nail, made of keratin
+Free edge | Part of the nail extending past the fingertip
+Hyponychium | Skin under the free edge
+Eponychium | Living skin at the base of the nail plate
+Nail growth rate (fingernail) | About 3 mm per month
+Nail shapes | Square, round, oval, squoval, pointed (almond)
+Most common professional nail shape | Oval
+Cuticle pusher | Pushes back the cuticle
+Cuticle nipper | Trims dead cuticle skin and hangnails
+Nail clipper | Shortens nails
+Nail file (emery board) | Shapes the nail
+Nail buffer | Smooths and shines nails
+Orangewood stick | Cleans under the nail and applies products
+Finger bowl | Holds warm soapy water for soaking fingers
+Foot spa basin | Soaking tub for pedicure
+Nail polish remover | Acetone or non-acetone solvent
+Base coat | Protects the nail and helps polish adhere
+Top coat | Seals and adds shine to polish
+Proper filing direction | From side to center in one direction
+Hand massage | Relaxes the hands and improves circulation
+Effleurage | Light stroking massage movement
+Petrissage | Kneading massage movement
+Tapotement | Tapping or percussion massage movement
+Paronychia | Infection of the skin around the nail
+Onychomycosis | Fungal infection of the nail
+Onychocryptosis | Ingrown nail
+Leukonychia | White spots on the nail
+Hangnail | Split cuticle around the nail
+Contagious nail conditions | Do not service; refer to a physician
+Disinfection | Kills most pathogens on non-living surfaces (implements)
+Sterilization (salon) | Destroys all microorganisms, including spores (autoclave)
+Sanitation | Cleaning to reduce microorganisms
+Autoclave | Uses pressurized steam to sterilize
+UV sanitizer | Cabinet that stores cleaned tools
+Ethyl alcohol concentration for disinfection | 70%
+Disposable items | Must be thrown away after one use (emery boards, cotton)
+Hair care: shampooing | Cleansing the scalp and hair
+Hair: cuticle, cortex, medulla | Three layers of the hair shaft
+Hair cortex | Contains melanin that gives hair its color
+pH of hair and skin | Slightly acidic, about 4.5 to 5.5
+Facial skin types | Normal, dry, oily, combination, sensitive
+Epidermis | Outer layer of the skin
+Dermis | Thick layer under the epidermis with blood vessels, glands, hair follicles
+Sebaceous glands | Produce oil (sebum)
+Sudoriferous glands | Sweat glands
+Makeup foundation purpose | Evens skin tone
+Concealer | Covers blemishes and dark circles
+Blush | Adds color to the cheeks
+Basic hair cutting tools | Shears, thinning shears, combs, clippers, razor
+Blunt cut | All hair cut at one length
+Layered cut | Hair cut at different lengths
+Graduated cut | Stacked layers, shorter at the nape
+Permanent waving | Chemically changes hair into curls
+Relaxing (rebonding) | Chemically straightens hair
+Hair color: temporary | Coats the hair; washes out after one shampoo
+Hair color: permanent | Penetrates the cortex; needs developer (hydrogen peroxide)
+Patch (predisposition) test | Test for allergy 24 to 48 hours before a chemical service
+Strand test | Test on a strand of hair before coloring or perming
+Client consultation | Discussing the client's needs before the service
+Salon safety | Proper ventilation, labeled chemicals, dry hands with electrical tools
