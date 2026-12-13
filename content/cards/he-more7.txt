@@ -1,0 +1,90 @@
+@ tle-explore
+# Exploratory HE: EPP and junior high topics
+EPP HE topics in Grade 4 | Personal care, home care, simple sewing, food preparation
+Personal hygiene for children | Bathing, brushing teeth, washing hands, clean clothes
+Caring for one's clothes | Proper folding, hanging, washing and mending
+Basic hand sewing for kids | Threading a needle, knotting, running stitch, sewing on buttons
+Sewing on a button | Use double thread; make a shank for thick fabrics
+Shank button | Button with a loop at the back
+Two-hole and four-hole buttons | Flat buttons sewn through holes
+Hook and eye | Closure used at waistbands and necklines
+Snap fastener | Two-part press closure
+Velcro | Hook-and-loop fastener
+Simple household repairs | Mending, replacing buttons, fixing hems
+Planning simple meals | Breakfast, lunch, dinner using available food
+Preparing a simple breakfast | Rice, egg, fruit or bread and milk
+Table setting for a family meal | Plate, spoon, fork, glass and napkin
+Washing dishes properly | Scrape, wash in soapy water, rinse, drain, dry
+Food budgeting for a family | Plan menus, list items, compare prices, buy in season
+In-season produce | Cheaper and more nutritious
+Home gardening for food | Growing vegetables in containers or small plots
+Backyard vegetables | Pechay, mustasa, kangkong, okra, eggplant, tomato
+Raising poultry at home | Native chickens or ducks for eggs and meat
+Retail store (sari-sari) | Small neighborhood store
+Simple bookkeeping for kids | Record income and expenses
+Grade 7-8 exploratory HE courses | Cookery, Bread and Pastry, Dressmaking, Beauty Care, Household Services, Caregiving, and others
+Grade 9-10 HE specialization | Learners take one specialization leading to an NC
+SHS HE strand subjects | Specialized subjects aligned with TESDA Training Regulations
+Hours for an NC II specialization in SHS | Based on nominal training hours in the TR (e.g., Cookery NC II is about 316 hours)
+Nominal duration | Required training hours set in the Training Regulations
+Cookery NC II core units | Clean kitchen areas, prepare appetizers, salads and dressings, sandwiches, meat, poultry, seafood, soups, sauces, desserts, package prepared foodstuffs
+Bread and Pastry NC II core units | Prepare and produce bakery products, pastry products, cakes, desserts; present desserts
+Food and Beverage Services NC II core units | Prepare the dining area, welcome guests, take orders, serve food and beverages, process payments, room service
+Dressmaking NC II core units | Draft and cut patterns, prepare and cut materials, sew garments, apply finishing touches
+Beauty/Nail Care NC II core units | Manicure, pedicure, hand spa, foot spa, nail care services
+Caregiving NC II core units | Develop the role of a caregiver, foster physical and social development of children, provide care to the elderly and people with special needs, respond to emergencies, clean living areas, prepare meals
+Housekeeping NC II core units | Provide housekeeping services, clean rooms, provide valet services, laundry service, clean public areas
+# Home Economics history and profession
+Home economics in the Philippines | Introduced in schools during the American period
+Domestic science | Early name for home economics
+Philippine Women's University | Early institution offering home economics
+Home economics teacher roles | Teaches life skills, nutrition, family life, livelihood
+Home economics philosophy | Improving the quality of individual and family life
+Home economics approach | Practical, interdisciplinary and family-centered
+Home economics and SDGs | Supports health, nutrition, sustainable consumption and gender equality
+Ethics for HE teachers | Safety, honesty in grading, care for learners, sustainability
+TLE teacher qualifications | Licensed teacher with BTLEd or related degree; NC preferred for TVL subjects
+TLE teacher professional development | Training, NC upgrading, industry immersion
+Industry immersion for teachers | Teachers train in workplaces to update skills
+# Sustainability and safety in HE
+Sustainable cooking | Use local, seasonal ingredients; reduce waste; save energy
+Nose-to-tail cooking | Using all parts of the animal to reduce waste
+Root-to-stem cooking | Using all parts of vegetables
+Energy-saving cooking | Cover pots, use the right burner size, batch cook
+Water saving in the kitchen | Use basins for washing, fix leaks
+Reusable containers | Reduce single-use plastic
+Plastic bag regulations | Many LGUs ban or limit single-use plastic
+Upcycling clothes | Turning old garments into new items
+Sustainable fashion | Buying less, choosing durable items, repairing clothes
+Fast fashion | Cheap, trendy clothing produced quickly; environmental impact
+Textile waste | Clothing thrown away; can be recycled or donated
+Eco-friendly cleaning agents | Vinegar, baking soda, calamansi
+Safe use of bleach | Dilute properly, ventilate, never mix with ammonia or acids
+Electrical safety in salons | Keep cords dry; unplug after use
+Chemical safety in beauty care | Read labels, wear gloves, ensure ventilation
+Burn prevention in kitchens | Turn pot handles inward, use dry pot holders
+Cut prevention | Use sharp knives, proper grip, cutting board on a damp towel
+Ergonomics in sewing | Proper chair height, good lighting, regular breaks
+Ergonomics in caregiving | Use lifting aids and proper body mechanics
+Workplace stress management | Breaks, teamwork, time management
+@ tle-method
+# CBT documents and records
+Trainee record book (TRB) | Record of trainee's completed tasks and competencies
+Progress chart purpose | Monitor each trainee's achievement of learning outcomes
+Training schedule | Timetable of training activities
+Facilities inventory | List of available tools and equipment for training
+Housekeeping schedule in a training center | Assigns cleaning tasks to trainees
+Daily time record | Record of attendance
+Trainee entry requirements | Educational, physical and other requirements in the TR
+Competency map | Matrix showing units of competency of a qualification
+Session plan parts | Sector, qualification, unit, module, learning outcomes, introduction, learning activities, assessment, resources, reflection
+Learning outcome in a session plan | What the trainee must achieve
+Learning activities matrix | Lists activities, resources and time for each learning outcome
+Flexible learning in CBT | Trainees progress when they are ready
+Competency-based curriculum (CBC) | Curriculum based on competency standards
+Module of instruction | Learning unit covering a unit of competency
+Trainer-to-trainee ratio | Number of trainees per trainer, as recommended in the TR
+Training needs of a trainee | Gap between current and required competencies
+Self-paced instruction in CBT | Trainees use CBLMs and proceed at their own rate
+Formative evaluation in CBT | Self-checks and practice tasks during training
+Summative evaluation in CBT | Institutional assessment after training

@@ -1,0 +1,139 @@
+@ tle-method
+# Planning and delivering TLE instruction
+Training delivery modes | Face-to-face, blended, distance, work-based
+Learner-centered TLE class | Learners practice skills with the teacher as facilitator
+Pre-assessment in CBT | Determines what the trainee already knows before training
+Learning outcome | What the learner should achieve after a learning activity
+Training methods in CBT | Demonstration, lecture, discussion, role play, simulation, practical exercise
+Training resources | Tools, equipment, materials, CBLMs, facilities
+Workshop layout | Arrangement of work areas for safety and efficiency
+Ratio of trainees to equipment | Should allow each trainee enough practice time
+Training session evaluation | Trainees and trainer assess the session's effectiveness
+Kirkpatrick's four levels of training evaluation | Reaction, learning, behavior, results
+Reaction level | Did trainees like the training?
+Learning level | Did trainees gain knowledge and skills?
+Behavior level | Do trainees apply learning on the job?
+Results level | Did training improve organizational outcomes?
+Motivation in skills training | Show relevance to jobs and livelihood
+Safety orientation | First lesson before using tools in a TLE laboratory
+Laboratory rules | Posted rules on safety, cleanliness and proper tool use
+Tool room management | Issuing, returning and recording tools
+Consumable supplies | Materials used up in training (flour, thread)
+Non-consumable supplies | Tools and equipment reused (pans, machines)
+Budget for TLE laboratory | Covers consumables, maintenance and replacement
+Industry linkage | Partnerships with businesses for training and immersion
+Memorandum of Agreement (MOA) | Written agreement between school and industry partner
+Job shadowing | Learner observes a worker on the job
+Career guidance in TLE | Helping learners choose a specialization and career
+Entrepreneurship integration in TLE | Learners create and sell products
+Contextualized TLE lessons | Using local products and industries (e.g., local delicacies)
+Teaching large TLE classes | Group rotation, peer coaching, stations
+Multimedia in skills training | Videos showing step-by-step procedures
+Trainer qualities | Competent, patient, organized, safety-conscious, good communicator
+Coaching steps | Observe, give feedback, demonstrate correction, let trainee practice again
+Feedback in skills training | Specific, immediate, focused on performance criteria
+@ tle-assess
+# More assessment in TLE
+Self-check answer key use | Trainee checks own answers to confirm understanding
+Written test in TLE | Measures underpinning knowledge
+Practical test in TLE | Measures skill performance
+Oral questioning in TLE | Checks knowledge behind a skill during or after demonstration
+Third-party report | Evidence from a supervisor or employer
+Evidence plan | Plan stating what evidence is needed and how it will be collected
+Assessment schedule | Plan for when and where assessment will be held
+Product quality criteria for a sewn item | Straight seams, accurate measurements, neatness, proper finishing
+Product quality criteria for baked goods | Appearance, volume, texture, taste, aroma
+Product quality criteria for a cooked dish | Taste, appearance, texture, temperature, portion, presentation
+Process criteria for cooking | Mise en place, correct techniques, sanitation, time management, safety
+Weighted rubric | Criteria given different weights based on importance
+Score on weighted rubric: taste 40% (4/5), appearance 30% (5/5), texture 30% (3/5) | 80% (0.32 + 0.30 + 0.18)
+Competency-based grading | Learner is rated competent or not yet competent per unit
+Reporting TLE grades | Same DepEd grading system with transmutation
+Assessment for TESDA NC II | Conducted by an accredited assessor in an accredited center
+Assessment fee | Paid for national assessment (may be subsidized for SHS learners)
+Validity of NC | National certificates are valid for 5 years
+@ tle-research
+# Research in TLE and HE
+Research title qualities | Clear, concise, specific, shows variables and respondents
+Significance of the study | Who will benefit from the study and how
+Scope and delimitation | Coverage and limits of the study
+Definition of terms | Conceptual and operational meanings of key terms
+Operational definition | How a term is used and measured in the study
+Research design | Overall plan for answering research questions
+Research instrument | Tool for collecting data (questionnaire, test, checklist)
+Reliability of an instrument | Consistency of results (Cronbach's alpha)
+Acceptable Cronbach's alpha | 0.70 and above
+Data gathering procedure | Steps in collecting data
+Statistical treatment | Statistical tools used to analyze data
+Respondents | People who answer the instrument
+Participants (qualitative) | People who share their experiences
+Thematic analysis | Identifying patterns or themes in qualitative data
+Triangulation | Using multiple data sources or methods to confirm findings
+Pre-test/post-test design | Measures learners before and after an intervention
+Control group (experiment) | Group that does not receive the treatment
+Experimental group | Group that receives the treatment
+Random assignment | Assigning participants to groups by chance
+Treatment | Intervention given to the experimental group
+Extraneous variable | Variable other than the independent variable that may affect results
+Food product research variables | Ingredient ratios, cooking time, packaging, storage conditions
+Sensory attributes | Appearance, aroma, taste, texture, general acceptability
+Panel of judges (sensory) | Trained or untrained evaluators
+Mean rating interpretation | e.g., 8.1-9.0 like extremely on a 9-point hedonic scale
+Ethics in sensory evaluation | Inform panelists of ingredients and allergens; get consent
+Innovation in HE research | New products, recipes, tools or teaching materials
+Instructional material development research | Develops and evaluates learning materials (e.g., CBLM, video)
+Evaluation of instructional materials | By experts and users for content, format, usefulness
+@ tle-common
+# More home economics concepts
+Home economics areas | Foods and nutrition, clothing and textiles, family life, home management, consumer education, housing
+Family and consumer sciences | Modern name for home economics in the US
+EPP | Edukasyong Pantahanan at Pangkabuhayan in Grades 4 to 6 (HE, Agriculture, ICT, IA)
+HE strand in SHS | Under the TVL track; leads to TESDA NC qualifications
+Examples of HE NC qualifications | Cookery NC II, Bread and Pastry Production NC II, Food and Beverage Services NC II, Dressmaking NC II, Beauty/Nail Care NC II, Hairdressing NC II, Caregiving NC II, Housekeeping NC II, Wellness Massage NC II, Tailoring NC II
+Bread and Pastry Production NC II | TESDA qualification for bakers
+Cookery NC II | TESDA qualification for cooks
+Food and Beverage Services NC II | TESDA qualification for waiters and food servers
+Dressmaking NC II | TESDA qualification for dressmakers
+Housing | Shelter that meets family needs for safety, privacy and comfort
+House plan symbols | Standard drawings for doors, windows, walls and fixtures
+Floor plan | Drawing showing room layout from above
+Scale in drawings | Ratio of drawing size to actual size (e.g., 1:100)
+Elevation | Drawing showing the outside walls of a building
+Interior space planning | Arranging furniture for function, traffic flow and comfort
+Traffic lanes | Clear paths for moving through rooms
+Furniture arrangement principle | Group furniture by function; leave walkways
+Household linens | Bed sheets, pillowcases, towels, tablecloths, napkins
+Thread count | Number of threads per square inch of fabric
+Color wheel | Arrangement of hues showing relationships among colors
+Tint | Hue plus white
+Shade | Hue plus black
+Tone | Hue plus gray
+Psychology of color: blue | Calm, cool
+Psychology of color: red | Exciting, stimulating appetite
+Psychology of color: green | Natural, restful
+Psychology of color: yellow | Cheerful, bright
+Accessorizing a room | Adding items like pictures, plants and pillows for personality
+Lighting types | General (ambient), task, accent
+Sustainable home practices | Energy efficiency, water conservation, waste segregation
+Personal development in HE | Grooming, etiquette, values, self-care
+Grooming | Keeping oneself neat and clean
+Good grooming habits | Daily bath, oral care, clean clothes, neat hair, trimmed nails
+Etiquette | Rules of polite behavior
+Social graces | Courteous behavior in social situations
+Dating etiquette | Respect, consent, punctuality, courtesy
+Consent | Freely given agreement
+Adolescent changes | Physical, emotional and social changes in puberty
+Menstruation hygiene | Change pads regularly, bathe daily
+Food habits of adolescents | Need more energy, protein, calcium and iron for growth
+Eating disorders | Anorexia nervosa, bulimia nervosa, binge eating
+Anorexia nervosa | Self-starvation due to fear of weight gain
+Bulimia nervosa | Binge eating followed by purging
+Food allergy | Immune reaction to a food (peanuts, shellfish, eggs)
+Lactose intolerance | Inability to digest milk sugar
+Celiac disease | Gluten intolerance damaging the small intestine
+Common allergens | Milk, eggs, peanuts, tree nuts, fish, shellfish, wheat, soy
+Vegetarian | Does not eat meat
+Vegan | Does not eat any animal products
+Lacto-ovo vegetarian | Eats dairy and eggs but no meat
+Halal food | Permissible under Islamic law; no pork or alcohol
+Kosher food | Prepared according to Jewish dietary laws

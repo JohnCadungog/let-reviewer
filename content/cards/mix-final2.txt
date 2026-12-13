@@ -1,0 +1,180 @@
+@ tle-explore
+# Board exam review: Home Economics quick facts
+Temperature for deep-frying most foods | About 175 to 190 °C
+Oil to use for deep-frying | Oil with a high smoke point
+Best cooking method for tough cuts | Braising or stewing
+Best cooking method for tender cuts | Grilling, roasting, sautéing
+Ratio of mirepoix | 2 parts onion : 1 part carrot : 1 part celery
+Ratio for white roux | Equal parts fat and flour by weight
+Purpose of blanching tomatoes | Loosen the skin for peeling
+Purpose of salting eggplant | Draws out moisture and bitterness
+Purpose of soaking dried beans | Shortens cooking time
+Purpose of marinating | Adds flavor and tenderizes
+Purpose of resting dough | Relaxes gluten for easier shaping
+Purpose of sifting flour | Removes lumps and adds air
+Purpose of greasing pans | Prevents sticking
+Purpose of preheating the oven | Ensures correct baking temperature from the start
+Purpose of egg wash | Adds shine and color
+Purpose of docking pie crusts | Prevents puffing and bubbles
+Purpose of scalding milk (traditional) | Inactivates proteins that weaken gluten in yeast doughs
+Purpose of creaming butter and sugar | Traps air for a light texture
+Purpose of folding egg whites | Keeps air in the batter
+Purpose of cooling bread on a rack | Prevents a soggy bottom
+Purpose of seam finishes | Prevents fraying
+Purpose of staystitching | Keeps curved edges from stretching
+Purpose of interfacing | Adds body and support
+Purpose of pressing seams | Gives a flat, professional finish
+Purpose of basting stitches | Temporarily hold fabric pieces
+Purpose of a seam ripper | Remove unwanted stitches
+Purpose of clipping curves | Lets inward curves lie flat
+Purpose of a patch test | Detects allergy before chemical services
+Purpose of soaking nails | Softens cuticles
+Purpose of buffing nails | Smooths ridges and adds shine
+Purpose of a base coat | Prevents staining and helps polish stick
+Purpose of a top coat | Protects polish and adds shine
+Purpose of repositioning bedridden clients | Prevents pressure ulcers
+Purpose of hand hygiene | Prevents spread of infection
+Purpose of mitered corners | Keep linens tight and neat
+Purpose of turndown service | Prepares the room for a guest's comfortable sleep
+Purpose of a par stock | Ensures enough supplies for operations
+Purpose of FIFO | Uses older stock first to reduce waste
+Purpose of HACCP | Prevents food safety hazards at critical points
+Purpose of a standardized recipe | Consistent quality, yield and cost
+Purpose of mise en place | Efficient, organized cooking
+Purpose of a garnish | Adds color and appeal
+Purpose of a side towel for waiters | Handling hot plates and wiping spills
+Purpose of an underliner | Catches spills and makes carrying easier
+@ tle-common
+# Board exam review: safety and nutrition quick facts
+Temperature danger zone in °F | 41 to 140 °F
+Freezer temperature | −18 °C (0 °F) or below
+Refrigerator temperature | 5 °C (41 °F) or below
+Minimum handwashing time | 20 seconds
+Best way to test meat doneness | Food thermometer
+Main cause of kitchen fires | Unattended cooking and grease
+Extinguisher for grease fires in commercial kitchens | Class K (wet chemical)
+Extinguisher for electrical fires | Class C rated (CO₂ or dry chemical)
+Most important personal hygiene practice | Handwashing
+First aid for minor cuts | Clean, apply pressure, cover with bandage
+Kitchen first aid for minor burns | Cool running water for 10 to 20 minutes
+Vitamin destroyed easily by heat and air | Vitamin C
+Mineral for strong bones | Calcium
+Mineral for blood formation | Iron
+Nutrient that provides the most energy per gram | Fat
+Main energy source of Filipinos | Rice (carbohydrates)
+Source of complete protein for vegetarians | Soy products (tofu, taho)
+Good source of vitamin A | Carrots, squash, malunggay, liver
+Good source of vitamin C | Calamansi, guava, papaya, mango
+Good source of iodine | Iodized salt and seafood
+Good source of fiber | Vegetables, fruits, whole grains, legumes
+Good source of omega-3 fats | Fatty fish like sardines, mackerel, salmon
+@ prof
+# Board exam review: Prof Ed quick facts
+Father of Modern Education | John Amos Comenius
+Father of Pedagogy (as commonly cited in LET reviewers) | Johann Heinrich Pestalozzi
+Father of Kindergarten | Friedrich Froebel
+Father of Progressive Education | John Dewey
+Father of Educational Psychology | Edward Thorndike
+Father of Behaviorism | John B. Watson
+Father of Psychoanalysis | Sigmund Freud
+Father of Intelligence Testing | Alfred Binet
+Father of Modern Psychology | Wilhelm Wundt
+Father of Humanistic Psychology | Abraham Maslow (with Carl Rogers)
+Father of Adult Education (andragogy) | Malcolm Knowles
+Father of Multiple Intelligences | Howard Gardner
+Father of the Taxonomy of Educational Objectives | Benjamin Bloom
+Father of Curriculum (modern) | Ralph Tyler (often cited)
+First General Superintendent of Public Instruction (American period) | Fred W. Atkinson (1900)
+Present DepEd agency head title | Secretary of Education
+CHED head title | Chairperson
+TESDA head title | Director General
+PRC Board for Professional Teachers composition | Chairperson, vice-chairperson and three members (5 in all)
+@ learn
+# Board exam review: who said it
+"Give me a dozen healthy infants..." | John B. Watson
+"I think, therefore I am" | René Descartes
+"Education is not preparation for life; education is life itself" | John Dewey
+"Learning by doing" | John Dewey
+"The child is the father of the man" | William Wordsworth (often quoted in child development)
+"Tabula rasa" | John Locke
+"Know thyself" | Socrates
+"The unexamined life is not worth living" | Socrates
+"Zone of proximal development" | Lev Vygotsky
+"Hierarchy of needs" | Abraham Maslow
+"Unconditional positive regard" | Carl Rogers
+"Banking education" | Paulo Freire
+"Cone of Experience" | Edgar Dale
+"Multiple intelligences" | Howard Gardner
+"Emotional intelligence" (popularized) | Daniel Goleman
+"Growth mindset" | Carol Dweck
+"Self-efficacy" | Albert Bandura
+"Law of effect" | Edward Thorndike
+"Discovery learning" | Jerome Bruner
+"Meaningful learning" | David Ausubel
+@ eng
+# Board exam review: English quick facts
+Father of English Literature | Geoffrey Chaucer
+Father of English Poetry | Geoffrey Chaucer
+Bard of Avon | William Shakespeare
+Number of plays attributed to Shakespeare | About 37 to 39
+Author of "Pride and Prejudice" | Jane Austen
+Author of "Oliver Twist" and "A Christmas Carol" | Charles Dickens
+Author of "The Raven" | Edgar Allan Poe
+Author of "Leaves of Grass" | Walt Whitman
+Author of "The Little Prince" | Antoine de Saint-Exupéry
+Author of "Les Misérables" | Victor Hugo
+Author of "War and Peace" | Leo Tolstoy
+Author of "One Hundred Years of Solitude" | Gabriel García Márquez
+Author of "The Prophet" | Kahlil Gibran
+Author of "Diary of a Young Girl" | Anne Frank
+Author of "Sa Mga Kuko ng Liwanag" | Edgardo M. Reyes
+Filipino poet "Doveglion" | Jose Garcia Villa
+Comma poems | Jose Garcia Villa's style using commas between words
+"The Woman Who Had Two Navels" | Novel by Nick Joaquin
+"Without Seeing the Dawn" | Novel by Stevan Javellana
+"His Native Soil" | Short story by Juan C. Laya
+"Footnote to Youth" | Short story by Jose Garcia Villa
+"The Wedding Dance" | Short story by Amador Daguio
+"Scent of Apples" | Short story by Bienvenido Santos
+America Is in the Heart | Novel by Carlos Bulosan
+@ sci
+# Board exam review: science quick facts
+Chemical symbol of potassium | K
+Chemical symbol of tungsten | W
+Lightest element | Hydrogen
+Hardest natural substance | Diamond
+Only metal liquid at room temperature | Mercury
+SI unit of force | Newton
+SI unit of energy | Joule
+SI unit of power | Watt
+SI unit of pressure | Pascal
+SI unit of frequency | Hertz
+SI unit of temperature | Kelvin
+Instrument for measuring earthquakes | Seismograph
+Instrument for measuring air pressure | Barometer
+Instrument for measuring humidity | Hygrometer
+Instrument for measuring wind speed | Anemometer
+Instrument for measuring electric current | Ammeter
+Study of fungi | Mycology
+Study of insects | Entomology
+Study of birds | Ornithology
+Study of fish | Ichthyology
+Study of tissues | Histology
+Study of heredity | Genetics
+Study of the universe | Cosmology
+Study of fossils | Paleontology
+Study of weather | Meteorology
+@ math
+# Board exam review: math quick facts
+Value of π to two decimal places | 3.14
+Fraction form of π commonly used | 22/7
+Number of sides of a nonagon | 9
+Number of sides of a decagon | 10
+Number of sides of a dodecagon | 12
+Number of faces of a cube | 6
+Number of edges of a cube | 12
+Number of vertices of a cube | 8
+Euler's formula for polyhedra | V − E + F = 2
+Square of 15 | 225
+Cube of 5 | 125
+Sum of the first n odd numbers | n²

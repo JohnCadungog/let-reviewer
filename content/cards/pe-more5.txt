@@ -1,0 +1,80 @@
+@ field
+# Inclusive classrooms and learner support
+Seating for a learner with low vision | Front, near the board, with good lighting
+Seating for a learner with hearing loss | Front, where the teacher's face is visible
+Supporting a learner with ADHD | Short tasks, clear routines, movement breaks, seat away from distractions
+Supporting a learner with dyslexia | Audio materials, extra time, multisensory phonics
+Supporting a learner with autism | Predictable routines, visual schedules, advance notice of changes
+Supporting a gifted learner | Enrichment, higher-level questions, independent projects
+Supporting an English language learner | Visuals, simplified language, peer support, mother tongue bridging
+Supporting a learner from an IP community | Respect culture, use local context, involve elders
+Supporting a learner affected by disaster | Psychosocial support, flexible requirements
+Supporting a learner who is bullied | Ensure safety, report to the Child Protection Committee, follow up
+Learner with frequent absences | Find the cause; coordinate with parents and guidance
+Learner who works after school | Flexible deadlines; consider alternative delivery
+Pregnant learner | Has the right to continue schooling; give support and flexibility
+Learner with chronic illness | Coordinate with parents and the school nurse
+Learner who uses a wheelchair | Ensure accessible rooms, ramps, wide aisles
+Teacher's role in referral | Observe, document, consult the guidance counselor, inform parents
+Individual inventory | Guidance record of a learner's background and needs
+Counseling vs guidance | Counseling is a professional helping relationship; guidance is broader support
+Homeroom period | Time for advisers to guide learners
+Learner's rights | Right to education, safety, dignity and participation
+Learner's responsibilities | Attend classes, respect others, follow school rules
+Teacher-parent communication | Regular, respectful and solution-focused
+Parent involvement levels | Parenting, communicating, volunteering, learning at home, decision-making, collaborating with community (Epstein)
+Joyce Epstein | Six types of parental involvement
+Community resources for learning | Local experts, businesses, museums, farms
+Service learning | Learning through community service with reflection
+Field trip planning | Objectives, parent consent, safety plan, debriefing
+DepEd rule on field trips | Must be voluntary and follow DepEd guidelines; learners not penalized for not joining
+@ learn
+# More special education terms
+Learners with Disabilities Act IRR | Implementing rules of RA 11650 (inclusion and services)
+Inclusive Learning Resource Center (ILRC) | Center under RA 11650 for learners with disabilities
+Child with special needs (CSN) | Learner who needs special education services
+Functional assessment | Identifies what a learner can and cannot do in daily tasks
+Assistive device examples | Hearing aids, magnifiers, wheelchairs, communication boards
+Augmentative and alternative communication (AAC) | Methods that help non-verbal learners communicate
+PECS | Picture Exchange Communication System
+Applied Behavior Analysis (ABA) | Behavior-based therapy often used with autism
+Occupational therapy | Develops fine motor and daily living skills
+Speech therapy | Improves speech and language
+Physical therapy | Improves movement and strength
+Orientation and mobility | Training for blind learners to move safely
+Total communication | Using sign language, speech, lip reading and gestures
+Lip reading (speechreading) | Understanding speech by watching the lips
+Echolalia | Repeating words or phrases spoken by others
+Stimming | Repetitive self-stimulating behaviors
+Hyperlexia | Early, advanced reading with weaker comprehension
+Savant skills | Exceptional ability in a narrow area
+Slow learner | Learns at a slower rate but with near-average intelligence
+Underachiever | Performs below his or her potential
+Emotional and behavioral disorders | Persistent behavior or emotional problems affecting learning
+Conduct disorder | Persistent aggressive or rule-breaking behavior
+Oppositional defiant disorder | Pattern of angry, defiant behavior toward authority
+Anxiety disorder in learners | Excessive worry interfering with school
+Depression in adolescents | Persistent sadness and loss of interest; refer for help
+Self-harm warning signs | Unexplained cuts, withdrawal; refer to guidance immediately
+@ prof
+# Teacher and school leadership
+School head roles | Instructional leader, administrator, community leader
+Principal (DepEd) | Head of a school
+School Planning Team | Prepares the School Improvement Plan
+Annual Implementation Plan (AIP) | Yearly plan derived from the SIP
+School Report Card (SRC) | Report to stakeholders on school performance
+Supreme Secondary Learner Government | Student government in secondary schools (now SSLG)
+Supreme Pupil Government | Student government in elementary schools (SPG)
+Faculty meeting | Regular meeting of teachers and school head
+In-service training (INSET) | Training for teachers during school breaks
+Mentoring program for new teachers | Teacher Induction Program (TIP)
+Teacher Induction Program | DepEd program orienting newly hired teachers
+National Educators Academy of the Philippines (NEAP) | DepEd's professional development arm
+Coaching and mentoring in RPMS | Supervisors coach teachers to improve performance
+Performance rating: outstanding | Highest RPMS rating
+Teacher evaluation instruments | COT, IPCRF, portfolio
+Career progression in DepEd | Teacher I-III, Master Teacher I-V, Head Teacher, Principal
+Professional organizations | Associations that promote teachers' growth (e.g., subject-area teacher associations)
+Teacher's professional portfolio | Evidence of teaching performance for RPMS
+Collegial supervision | Teachers observe and support one another
+Clinical supervision | Pre-observation conference, observation, post-observation conference

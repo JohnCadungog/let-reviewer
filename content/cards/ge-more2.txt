@@ -1,0 +1,207 @@
+@ eng
+# Error identification and correct usage
+"She don't like coffee." Correct form? | She doesn't like coffee.
+"He has went home." Correct form? | He has gone home.
+"Me and Ana went to class." Correct form? | Ana and I went to class.
+"The data shows..." in formal academic English | "The data show..." is traditional; "data" as singular is now widely accepted
+"Less people came today." Correct form? | Fewer people came today.
+"I could of passed." Correct form? | I could have passed.
+"Their going to the market." Correct form? | They're going to the market.
+"Your welcome." Correct form? | You're welcome.
+"Irregardless" | Nonstandard; use "regardless"
+"Discuss about the topic" | Redundant; use "discuss the topic"
+"Return back" | Redundant; use "return"
+"Revert back" | Redundant; use "revert"
+"Cope up with" | Philippine English; standard is "cope with"
+"Fall in line" (Philippine usage) | Standard: "line up" or "queue"
+"Open the light" (Philippine usage) | Standard: "turn on the light"
+"For a while" on the phone (Philippine usage) | Standard: "Please hold on" / "One moment"
+"Already" vs "all ready" | Already = by now; all ready = completely prepared
+"Accept" vs "except" | Accept = receive; except = excluding
+"Principal" vs "principle" | Principal = head of a school or main; principle = rule or belief
+"Stationary" vs "stationery" | Stationary = not moving; stationery = writing materials
+"Complement" vs "compliment" | Complement = completes; compliment = praise
+"Advice" vs "advise" | Advice = noun; advise = verb
+"Then" vs "than" | Then = time; than = comparison
+"Loose" vs "lose" | Loose = not tight; lose = misplace or fail to win
+"Emigrate" vs "immigrate" | Emigrate = leave a country; immigrate = enter a new country
+"Imply" vs "infer" | Speaker implies; listener infers
+"Farther" vs "further" | Farther = physical distance; further = degree or addition
+"Bring" vs "take" | Bring = toward the speaker; take = away from the speaker
+"Each" + verb | Singular verb (Each has)
+"One of the boys who ___ singing" | are (who refers to "boys")
+"Mathematics and science ___ my favorite subjects." | are (compound subject joined by and)
+"Bread and butter ___ my breakfast." | is (one unit)
+"The teacher, together with her students, ___ coming." | is (together with does not make the subject plural)
+"There ___ many reasons." | are
+"Physics ___ difficult." | is
+"The jury ___ divided in their opinions." | are (members acting individually)
+Pronoun-antecedent agreement | Pronoun agrees in number and gender with its antecedent
+"Everyone should bring ___ book." | his or her (or "their" in modern usage)
+Conditional type 1 | Real future: If it rains, I will stay home.
+Conditional type 2 | Unreal present: If I had money, I would buy it.
+Conditional type 3 | Unreal past: If I had studied, I would have passed.
+"If I ___ you, I would study." (was/were) | were
+"I wish I ___ taller." (am/were) | were
+Tag question: "She is a teacher, ___?" | isn't she?
+Tag question: "They didn't come, ___?" | did they?
+Tag question: "Let's go, ___?" | shall we?
+Capitalization rule | Capitalize proper nouns, first word of a sentence, titles before names
+Hyphen use | Compound adjectives before a noun (a well-known author)
+Ellipsis | Three dots showing omitted words
+Parentheses | Enclose extra information
+Quotation marks | Enclose direct quotations and titles of short works
+Italics | Titles of long works (books, films) and foreign words
+Abbreviation "e.g." | For example
+Abbreviation "i.e." | That is
+Abbreviation "et al." | And others
+Abbreviation "cf." | Compare
+Abbreviation "ibid." | In the same source as the previous citation
+Formal letter parts | Heading, inside address, salutation, body, complimentary close, signature
+Memorandum | Short internal business document
+Business letter style: full block | All lines start at the left margin
+Résumé vs curriculum vitae | Résumé is short and job-focused; CV is detailed academic record
+Cover letter | Letter introducing an applicant and résumé
+Minutes of the meeting | Official written record of a meeting
+Executive summary | Short overview of a long report
+Abstract (research) | Brief summary of a research paper
+Thesis statement | Sentence stating the main argument of an essay
+Coherence | Logical connection of ideas
+Cohesion | Use of linking devices to connect sentences
+Transitional words for contrast | However, nevertheless, on the other hand
+Transitional words for result | Therefore, thus, consequently
+Transitional words for addition | Moreover, furthermore, in addition
+Transitional words for example | For instance, for example, such as
+@ fil
+# Wastong gamit at pagsusuri
+"Kumain ka na ba ng almusal?" Anong uri ng pangungusap? | Patanong
+"Pakisara ang pinto." Anong uri ng pangungusap? | Pautos (pakiusap)
+"Naku! Nasunog ang bahay!" Anong uri ng pangungusap? | Padamdam
+Pangungusap na walang paksa | Hal. Umuulan. Mainit. (eksistensyal, temporal, penomenal)
+Pangungusap na eksistensyal | Nagsasaad ng pagkakaroon (May bisita.)
+Pangungusap na penomenal | Tumutukoy sa kalikasan (Umuulan.)
+Pangungusap na temporal | Tumutukoy sa panahon (Bukas na ang pista.)
+Pangungusap na pormulasyong panlipunan | Pagbati at magalang na pananalita (Magandang umaga po.)
+Pang-uring panlarawan | Naglalarawan ng katangian (maganda, matangkad)
+Pang-uring pamilang | Nagsasaad ng bilang (isa, una, kalahati)
+Kaantasan ng pang-uri: lantay | Walang paghahambing (maganda)
+Kaantasan ng pang-uri: pahambing | Naghahambing ng dalawa (mas maganda, kasingganda)
+Kaantasan ng pang-uri: pasukdol | Pinakamataas na antas (pinakamaganda)
+Pang-abay na pamanahon | Nagsasaad ng panahon (kahapon, bukas)
+Pang-abay na panlunan | Nagsasaad ng lugar (sa paaralan)
+Pang-abay na pamaraan | Nagsasaad ng paraan (mabilis, dahan-dahan)
+Panghalip panao | Ako, ikaw, siya, kami, tayo, kayo, sila
+Panghalip pamatlig | Ito, iyan, iyon, dito, diyan, doon
+Panghalip pananong | Sino, ano, saan, kailan, bakit, paano
+Panghalip panaklaw | Lahat, sinuman, anuman, bawat isa
+Kami vs tayo | Kami: hindi kasama ang kausap; tayo: kasama ang kausap
+Pangngalang pantangi | Tiyak na ngalan; malaking titik (Jose, Maynila)
+Pangngalang pambalana | Karaniwang ngalan (bata, lungsod)
+Pangngalang lansakan | Tumutukoy sa grupo (kawan, hukbo, tumpok)
+Kasarian ng pangngalan | Panlalaki, pambabae, di-tiyak, walang kasarian
+Pandiwang palipat | May tuwirang layon
+Pandiwang katawanin | Walang tuwirang layon; buo na ang diwa (Umiyak ang bata.)
+Pokus sa direksyon | Ang paksa ang tinutungo ng kilos (Pinuntahan niya ang palengke.)
+Pokus sa kalaanan (benepaktibo) | Ang paksa ang pinaglalaanan ng kilos
+Kohesyong gramatikal: anapora | Panghalip na tumutukoy sa naunang nabanggit
+Kohesyong gramatikal: katapora | Panghalip na nauna bago ang tinutukoy na pangngalan
+Ellipsis (Filipino) | Pagkakaltas ng salita na nauunawaan pa rin
+Pang-ugnay na nagsasaad ng sanhi | Dahil, sapagkat, kasi
+Pang-ugnay na nagsasaad ng bunga | Kaya, kung kaya, dahil dito
+Pang-ugnay na nagsasaad ng kondisyon | Kung, kapag, sakali
+Pang-ugnay na nagsasaad ng pagsalungat | Ngunit, subalit, datapwat, pero
+Wastong baybay: "kumpyuter" o "kompyuter" | Kompyuter (ayon sa KWF, may "o")
+Pagbaybay ng hiram na salita | Isulat ayon sa bigkas kung walang katumbas (hal. telebisyon); panatilihin ang orihinal kung siyentipiko o pantangi
+Gitling sa inuulit na salita | Hal. araw-araw, sari-sari
+Gitling sa panlaping ika- + numero | Hal. ika-5
+Gitling kapag ang panlapi ay sinusundan ng patinig | Hal. mag-aral, pag-asa
+"Pinto" o "pintuan" | Pinto: bagay na isinasara; pintuan: daanan o kinalalagyan ng pinto
+"Hagdan" o "hagdanan" | Hagdan: baitang; hagdanan: kinalalagyan ng hagdan
+"Sundin" o "sundan" | Sundin: sumunod sa utos; sundan: gayahin o habulin
+"May" o "mayroon" | May: sinusundan ng pangngalan, pandiwa o pang-uri; mayroon: sinusundan ng kataga o panghalip
+"Iwan" o "iwanan" | Iwan: huwag isama; iwanan: bigyan o lagyan ng isang bagay
+Salitang ugat ng "pinagsumikapan" | Sikap
+Salitang ugat ng "nakapagpabago" | Bago
+Kasingkahulugan ng "maalab" | Masidhi, mainit
+Kasingkahulugan ng "dalisay" | Malinis, puro
+Kasingkahulugan ng "gunita" | Alaala
+Kasingkahulugan ng "piging" | Handaan
+Kasingkahulugan ng "dusa" | Hirap, pagdurusa
+Kasalungat ng "masagana" | Salat
+Kasalungat ng "matayog" | Mababa
+Kasalungat ng "mapagkumbaba" | Mapagmataas
+@ sci
+# Health and the environment
+Communicable disease | Can spread from person to person (flu, TB)
+Non-communicable disease | Cannot spread (diabetes, heart disease, cancer)
+Pathogen | Disease-causing organism
+Virus | Non-living outside cells; causes flu, dengue, COVID-19
+Bacteria | Single-celled prokaryotes; some cause disease
+Fungi diseases | Athlete's foot, ringworm
+Antibody | Protein made by the immune system to fight antigens
+Active immunity | Body makes its own antibodies (infection or vaccine)
+Passive immunity | Antibodies received from another source (mother's milk)
+Herd immunity | Protection of a population when enough people are immune
+Epidemic | Sudden increase of a disease in a region
+Pandemic | Epidemic that spreads across countries and continents
+Endemic | Disease regularly found in an area
+COVID-19 cause | SARS-CoV-2 virus
+Hypertension risk factors | Salt, obesity, smoking, stress, inactivity
+Diabetes type 1 | Body produces little or no insulin
+Diabetes type 2 | Body does not use insulin well; linked to lifestyle
+Cholesterol: LDL | "Bad" cholesterol
+Cholesterol: HDL | "Good" cholesterol
+Carcinogen | Cancer-causing substance
+Smoking harms | Lung cancer, heart disease, emphysema
+Nicotine | Addictive substance in tobacco
+Sin Tax Law | RA 10351 (2012), higher taxes on tobacco and alcohol
+Dangerous Drugs Act | RA 9165 (2002)
+Stimulants | Drugs that speed up the nervous system (shabu, caffeine)
+Depressants | Drugs that slow down the nervous system (alcohol, sedatives)
+Hallucinogens | Drugs that alter perception (LSD)
+Eutrophication | Excess nutrients in water cause algal blooms and oxygen depletion
+Acid rain | Rain made acidic by sulfur and nitrogen oxides
+Deforestation effects | Erosion, floods, habitat loss, climate change
+Mangroves | Coastal trees that protect shores and serve as fish nurseries
+Coral reefs | Marine ecosystems built by coral polyps; high biodiversity
+Coral bleaching | Corals expel algae due to warm water stress
+Endangered Philippine species | Philippine eagle, tamaraw, Philippine tarsier, dugong
+Tamaraw | Dwarf buffalo found only in Mindoro
+Tarsier | Small primate found in Bohol and other islands
+Invasive species | Non-native species that harm ecosystems (golden apple snail)
+Carrying capacity | Maximum population an environment can support
+Ecological footprint | Measure of human demand on nature
+Carbon footprint | Total greenhouse gases caused by a person or activity
+Renewable energy share | Philippines promotes it under RA 9513 (Renewable Energy Act of 2008)
+Wildlife Act | RA 9147 (2001)
+NIPAS | National Integrated Protected Areas System (RA 7586, expanded by RA 11038)
+Fisheries Code | RA 8550, amended by RA 10654
+Mining Act | RA 7942 (1995)
+Climate Change Act | RA 9729 (2009)
+@ math
+# Mixed word problems
+A shirt costs ₱450 after a 10% discount. Original price? | ₱500
+₱5,000 is shared by A, B and C in ratio 1:2:2. C's share? | ₱2,000
+Average of 5 numbers is 20; four of them sum to 82. Fifth? | 18
+Ten workers finish a job in 6 days. How long for 15 workers? | 4 days
+A tank fills in 4 hours and drains in 6 hours. Both open, time to fill? | 12 hours
+Train A leaves at 60 km/h; B follows 1 hour later at 80 km/h. B catches A after? | 3 hours
+Mixture: 10 L of 20% salt solution plus 10 L of 40%. Result? | 30% salt solution
+A rectangle's length is twice its width; perimeter 36 cm. Area? | 72 cm² (12 × 6)
+Clock angle at 3:00 | 90°
+Clock angle at 6:00 | 180°
+Number of degrees in a full circle | 360°
+How many minutes in 2.5 hours? | 150 minutes
+If today is Monday, what day is 100 days from now? | Wednesday
+Leap year days | 366
+Sum of angles in a quadrilateral | 360°
+Square root of 0.81 | 0.9
+15% of 15% of 1,000 | 22.5
+Smallest positive integer divisible by 2, 3, 4, 5 and 6 | 60
+Next prime after 29 | 31
+Value of 2⁵ | 32
+Value of 10⁰ | 1
+Expected value | Sum of each outcome × its probability
+Simple interest: ₱20,000 at 6% for 6 months | ₱600
+Exchange rate: $50 at ₱56 per dollar | ₱2,800
+Unit price: 500 g for ₱90 vs 1 kg for ₱170. Better buy? | 1 kg for ₱170 (₱0.17/g vs ₱0.18/g)

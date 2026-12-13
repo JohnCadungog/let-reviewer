@@ -1,0 +1,194 @@
+@ tle-explore
+# Caregiving
+Caregiver | Person who gives care and assistance to children, the elderly, the sick or persons with disabilities
+Caregiving NC II | TESDA qualification for caregivers
+Vital signs | Temperature, pulse, respiration, blood pressure (plus pain and oxygen saturation)
+Normal adult body temperature (oral) | About 36.5 to 37.5 °C
+Normal adult pulse rate | 60 to 100 beats per minute
+Normal adult respiratory rate | 12 to 20 breaths per minute
+Normal adult blood pressure | About 120/80 mmHg
+Normal infant pulse rate | About 100 to 160 beats per minute
+Common pulse site | Radial artery (wrist)
+Pulse site used for infants | Apical (over the heart) or brachial
+Pulse site in CPR for adults | Carotid artery (neck)
+Hypertension | Persistent blood pressure of 140/90 mmHg or higher (WHO and DOH cut-off)
+Fever | Body temperature above about 37.5 to 38 °C
+Hypothermia | Body temperature below 35 °C
+Sphygmomanometer | Device for measuring blood pressure
+Stethoscope | Device for listening to heart, lung and bowel sounds
+Pulse oximeter | Measures oxygen saturation of the blood
+Normal oxygen saturation (SpO₂) | About 95 to 100%
+Tachycardia | Fast heart rate (over 100 bpm in adults)
+Bradycardia | Slow heart rate (under 60 bpm in adults)
+Dyspnea | Difficulty breathing
+Apnea | Absence of breathing
+Activities of Daily Living (ADL) | Bathing, dressing, eating, toileting, transferring, continence
+Instrumental ADL | Cooking, shopping, managing money, medication, housework
+Bed bath | Bathing a client who cannot leave the bed
+Order of a bed bath | Clean to dirty: eyes, face, arms, chest, abdomen, legs, back, perineal area
+Wiping the eyes | From inner corner to outer corner, separate part of the cloth for each eye
+Perineal care direction | Front to back
+Pressure ulcer (bed sore) | Skin damage from prolonged pressure
+Preventing bed sores | Reposition the client at least every 2 hours
+Fowler's position | Sitting position with head of bed raised 45 to 60°
+Semi-Fowler's position | Head raised about 30 to 45°
+Supine position | Lying flat on the back
+Prone position | Lying on the stomach
+Lateral position | Lying on the side
+Sims' position | Semi-prone on the left side with right knee bent; for enemas
+Trendelenburg position | Head lower than feet
+Body mechanics | Proper use of the body to prevent injury when lifting
+Proper lifting | Bend the knees, keep back straight, hold the load close
+Base of support | Feet apart, shoulder-width, for stability
+Occupied bed making | Making a bed with the client in it
+Unoccupied bed making | Making an empty bed
+Mitered corner | Neat, square corner when making a bed
+Hand hygiene | Most important way to prevent infection
+Duration of handwashing | At least 20 seconds with soap
+Medical asepsis | Clean technique; reduces pathogens
+Surgical asepsis | Sterile technique; eliminates all microorganisms
+Personal protective equipment (PPE) | Gloves, gowns, masks, goggles, face shields
+Chain of infection | Infectious agent, reservoir, portal of exit, mode of transmission, portal of entry, susceptible host
+Standard precautions | Treat all blood and body fluids as potentially infectious
+Rights of medication administration | Right client, drug, dose, route, time, and documentation
+Oral route | Medicine given by mouth
+Sublingual route | Medicine placed under the tongue
+Dysphagia | Difficulty swallowing
+Aspiration | Food or fluid entering the airway
+Feeding a client | Sit the client upright; small bites; check swallowing
+Nasogastric (NG) tube | Tube from nose to stomach for feeding
+Intake and output (I&O) | Measuring fluids taken in and eliminated
+Incontinence | Inability to control urine or bowels
+Dementia | Decline in memory and thinking affecting daily life
+Alzheimer's disease | Most common cause of dementia
+Sundowning | Increased confusion in dementia patients late in the day
+Stroke (CVA) | Loss of blood flow to part of the brain
+FAST for stroke | Face drooping, Arm weakness, Speech difficulty, Time to call for help
+Hemiplegia | Paralysis of one side of the body
+Arthritis | Joint inflammation
+Osteoporosis | Brittle, porous bones
+Diabetes mellitus | High blood sugar from insulin problems
+Hypoglycemia signs | Sweating, shaking, confusion, hunger; give fast sugar if conscious
+Growth milestones: rolls over | About 4 to 6 months
+Growth milestones: sits without support | About 6 to 8 months
+Growth milestones: walks | About 12 months
+Infant feeding: exclusive breastfeeding | First 6 months of life
+Complementary feeding begins | At 6 months, with continued breastfeeding up to 2 years or beyond
+Burping a baby | Releases swallowed air after feeding
+Bathing an infant: water temperature | Warm, about 37 to 38 °C; test with the elbow
+Sudden Infant Death Syndrome prevention | Put babies to sleep on their backs
+Expanded Program on Immunization (EPI) | DOH program for routine vaccines
+BCG vaccine | Protects against tuberculosis; given at birth
+First aid | Immediate care given to an injured or sick person
+Goals of first aid | Preserve life, prevent worsening, promote recovery
+Adult CPR compression rate | 100 to 120 compressions per minute
+Adult CPR compression depth | At least 5 cm (2 inches), not more than 6 cm
+Compression-to-ventilation ratio (adult, 1 rescuer) | 30 : 2
+CAB sequence in CPR | Compressions, Airway, Breathing
+Heimlich maneuver | Abdominal thrusts to relieve choking
+Universal sign of choking | Hands clutching the throat
+First aid for burns | Cool under running water for at least 10 to 20 minutes; do not apply butter or toothpaste
+First aid for nosebleed | Sit up, lean forward, pinch the soft part of the nose
+First aid for bleeding | Apply direct pressure; elevate if possible
+RICE for sprains | Rest, Ice, Compression, Elevation
+Fracture first aid | Immobilize with a splint; do not straighten the bone
+Shock signs | Pale, cold, clammy skin; rapid weak pulse
+Fainting first aid | Lay the person flat and raise the legs
+Poisoning first aid | Call poison control; do not induce vomiting unless told to
+Elder abuse | Physical, emotional, financial abuse or neglect of an older person
+Senior Citizens Act | RA 9994 (Expanded Senior Citizens Act of 2010)
+Client rights | Dignity, privacy, confidentiality, informed choices
+# Housekeeping
+Housekeeping | Keeping rooms and public areas clean, orderly and comfortable
+Housekeeping NC II | TESDA qualification for hotel and residential housekeeping
+Executive housekeeper | Head of the housekeeping department
+Room attendant | Cleans and services guest rooms
+Linen room | Stores, issues and controls linen
+Public area attendant | Cleans lobbies, corridors and public restrooms
+Housekeeping cart (trolley) | Carries supplies, linen and amenities
+Guest amenities | Soap, shampoo, toothbrush and other items for guests
+Order of room cleaning | Check-out, then VIP and requested rooms, then occupied rooms (varies by policy)
+Room status: VC | Vacant clean
+Room status: VD | Vacant dirty
+Room status: OC | Occupied clean
+Room status: OD | Occupied dirty
+Room status: OOO | Out of order
+Room status: DND | Do not disturb
+Room status: SO | Sleep out (guest registered but did not sleep in the room)
+Single room | Room for one person
+Twin room | Two single beds
+Double room | One double bed
+Suite | Living room plus one or more bedrooms
+Turndown service | Evening service preparing the bed for sleeping
+Knocking procedure | Knock, announce "Housekeeping" three times, wait before entering
+Cleaning direction | Top to bottom, dry to wet, clean to dirty
+Bathroom cleaning order | Usually toilet is cleaned last or with separate color-coded cloths
+Color-coded cleaning cloths | Prevent cross-contamination between areas
+Detergent | Removes dirt and grease
+Disinfectant | Kills germs on surfaces
+Sanitizer | Reduces germs to safe levels
+Abrasive cleaner | Removes stubborn stains by scrubbing; can scratch surfaces
+Acid cleaner | Removes hard water stains and rust (toilet bowl cleaner)
+Degreaser | Alkaline cleaner that removes grease
+Polish | Protects and adds shine
+Never mix | Bleach and ammonia (toxic gas)
+Safety Data Sheet (SDS) | Information on a chemical's hazards and safe handling
+Vacuum cleaner | Removes dust and dirt from carpets and floors
+Floor polisher | Machine that cleans and shines floors
+Wet floor sign | Warns people of slippery floors
+Laundry process | Sorting, pre-treating, washing, rinsing, drying, ironing, folding
+Sorting laundry | By color, fabric type and degree of soil
+Bleach for whites | Chlorine bleach
+Bleach for colored fabrics | Oxygen (color-safe) bleach
+Fabric softener | Reduces static and makes fabrics soft
+Care label | Gives washing, drying and ironing instructions
+Care symbol: tub | Washing instructions
+Care symbol: triangle | Bleaching instructions
+Care symbol: square | Drying instructions
+Care symbol: iron | Ironing instructions
+Care symbol: circle | Professional (dry) cleaning
+Crossed-out symbol | Do not do this process
+Lost and found | Procedure for recording and keeping items left by guests
+Par stock | Standard quantity of linen or supplies needed for operations
+Linen par level | Often 3 to 5 sets per bed (in use, in laundry, in storage)
+Bed making order | Mattress pad, bottom sheet, top sheet, blanket, bedspread, pillows
+# Handicraft and household services
+Handicraft | Articles made by hand using simple tools
+Basketry | Weaving baskets from rattan, bamboo, buri or nito
+Rattan | Climbing palm used for furniture and baskets
+Buri | Palm used for mats, hats and bags
+Abaca | Manila hemp; strong fiber for rope and cloth
+Nito | Fern vine used in fine baskets
+Banig | Woven mat from buri, pandan or tikog
+Macramé | Decorative knotting of cords
+Crochet | Making fabric from yarn using a hooked needle
+Knitting | Making fabric from yarn using two needles
+Embroidery | Decorating fabric with needle and thread
+Cross-stitch | Embroidery using X-shaped stitches
+Decoupage | Decorating objects with glued paper cutouts and varnish
+Papier-mâché | Craft using paper pieces and paste molded into forms
+Paper quilling | Rolling strips of paper into decorative designs
+Batik | Fabric dyeing using wax resist
+Tie-dye | Fabric dyeing by tying sections to resist dye
+Recycled crafts | Making useful items from waste materials
+Product design elements | Function, durability, aesthetics, cost
+Household services | Domestic work: cleaning, laundry, cooking, childcare
+Kasambahay Law | RA 10361 (Domestic Workers Act, 2013)
+Kasambahay rights | Minimum wage, rest days, SSS, PhilHealth, Pag-IBIG, 13th month pay
+Weekly rest for kasambahay | At least 24 consecutive hours
+Daily rest for kasambahay | At least 8 hours
+Housekeeping in the home | Daily, weekly and seasonal cleaning
+Daily cleaning tasks | Making beds, washing dishes, sweeping
+Weekly cleaning tasks | Changing bed linens, cleaning the bathroom thoroughly
+Seasonal cleaning | General cleaning of the whole house, often before holidays
+Dishwashing order | Glassware, flatware, dishes, then pots and pans
+Three-compartment sink | Wash, rinse, sanitize
+Garden tools | Spade, rake, hoe, trowel, pruning shears
+Interior design elements | Line, form, color, texture, space, light, pattern
+Principles of interior design | Balance, rhythm, emphasis, proportion, harmony
+Color scheme: monochromatic | Tints and shades of one hue
+Color scheme: analogous | Colors next to each other on the color wheel
+Color scheme: complementary | Colors opposite each other on the color wheel
+Color scheme: triadic | Three colors equally spaced on the color wheel
+Flower arrangement styles | Line, mass, line-mass, ikebana
+Ikebana | Japanese art of flower arrangement

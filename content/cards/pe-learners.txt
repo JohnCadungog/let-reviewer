@@ -1,0 +1,271 @@
+@ learn
+# Principles of development
+Growth | Quantitative increase in size (height, weight)
+Development | Qualitative change in function and skills
+Maturation | Changes due to genetic unfolding over time
+Learning (definition) | Relatively permanent change in behavior due to experience
+Cephalocaudal principle | Development proceeds from head to toe
+Proximodistal principle | Development proceeds from the center of the body outward
+Development is continuous | It goes on throughout life
+Development is cumulative | Earlier experiences affect later development
+Individual differences | Each person develops at his or her own rate
+Nature vs nurture | Heredity vs environment as influences on development
+Critical period | Fixed time when certain experiences must happen for normal development
+Sensitive period | Optimal (not fixed) time for certain learning
+Stages of the life span | Prenatal, infancy, early childhood, middle childhood, adolescence, adulthood, old age
+Germinal stage | First 2 weeks after conception
+Embryonic stage | Weeks 3 to 8; organs form
+Fetal stage | Week 9 to birth
+Teratogen | Agent that causes birth defects (alcohol, drugs, rubella)
+Fetal alcohol syndrome | Defects caused by mother's alcohol use during pregnancy
+Down syndrome | Trisomy 21; extra copy of chromosome 21
+Gross motor skills | Use of large muscles (walking, running)
+Fine motor skills | Use of small muscles (writing, buttoning)
+Puberty | Period of rapid physical and sexual maturation
+Adolescent egocentrism | David Elkind: imaginary audience and personal fable
+Imaginary audience | Belief that everyone is watching and judging you
+Personal fable | Belief that you are unique and invulnerable
+Storm and stress | G. Stanley Hall's view of adolescence; Father of Adolescent Psychology
+G. Stanley Hall | Father of Child Study Movement and Adolescent Psychology
+Robert Havighurst | Developmental tasks for each life stage
+Urie Bronfenbrenner | Ecological systems theory
+Microsystem | Immediate environment: family, school, peers
+Mesosystem | Connections between microsystems (parent-teacher relations)
+Exosystem | Settings that indirectly affect the child (parent's workplace)
+Macrosystem | Culture, values, laws
+Chronosystem | Changes over time (life transitions, historical events)
+Diana Baumrind | Parenting styles
+Authoritative parenting | Warm with firm, reasonable limits; best outcomes
+Authoritarian parenting | Strict, demands obedience, little warmth
+Permissive parenting | Warm but few rules
+Neglectful (uninvolved) parenting | Low warmth and low control
+Attachment theory | John Bowlby; emotional bond between infant and caregiver
+Mary Ainsworth | Strange Situation; secure, avoidant, ambivalent attachment
+Secure attachment | Infant uses caregiver as a safe base to explore
+Harry Harlow | Monkey experiments; contact comfort matters more than food
+Temperament | Inborn behavioral style (easy, difficult, slow-to-warm-up)
+# Piaget and Vygotsky
+Jean Piaget | Cognitive development theory; four stages
+Schema | Mental framework for organizing knowledge
+Assimilation | Fitting new information into existing schemas
+Accommodation | Changing schemas to fit new information
+Equilibration | Balancing assimilation and accommodation
+Sensorimotor stage | Birth to 2 years; learns through senses and actions
+Object permanence | Knowing objects exist even when out of sight; develops in the sensorimotor stage
+Preoperational stage | 2 to 7 years; symbolic thinking, egocentrism
+Egocentrism (Piaget) | Inability to see things from another's point of view
+Centration | Focusing on one aspect of a situation and ignoring others
+Animism | Believing that inanimate objects are alive
+Irreversibility | Cannot mentally reverse an action
+Concrete operational stage | 7 to 11 years; logical thinking about concrete objects
+Conservation | Quantity stays the same despite change in shape; mastered in the concrete stage
+Seriation | Arranging objects in order by size or other property
+Classification | Grouping objects by shared characteristics
+Formal operational stage | 11 years and up; abstract and hypothetical reasoning
+Hypothetico-deductive reasoning | Forming and testing hypotheses; formal operations
+Lev Vygotsky | Sociocultural theory of cognitive development
+Zone of proximal development (ZPD) | Gap between what a learner can do alone and with help
+Scaffolding | Temporary support given to a learner, removed as competence grows (term by Wood, Bruner and Ross)
+More knowledgeable other (MKO) | Anyone with higher skill who helps the learner
+Private speech | Talking to oneself to guide thinking (Vygotsky)
+Language and thought (Vygotsky) | Language drives cognitive development
+Social interaction in learning | Vygotsky: learning happens first socially, then individually
+Jerome Bruner | Discovery learning; spiral curriculum
+Bruner's modes of representation | Enactive (action), iconic (images), symbolic (words, symbols)
+Spiral curriculum | Revisiting topics at increasing levels of complexity
+Discovery learning | Learners find concepts on their own through exploration
+# Erikson, Freud, Kohlberg and others
+Erik Erikson | Psychosocial theory; eight stages
+Trust vs mistrust | Erikson stage 1; infancy
+Autonomy vs shame and doubt | Erikson stage 2; toddlerhood (1 to 3)
+Initiative vs guilt | Erikson stage 3; preschool (3 to 6)
+Industry vs inferiority | Erikson stage 4; school age (6 to 12)
+Identity vs role confusion | Erikson stage 5; adolescence
+Intimacy vs isolation | Erikson stage 6; young adulthood
+Generativity vs stagnation | Erikson stage 7; middle adulthood
+Integrity vs despair | Erikson stage 8; old age
+James Marcia | Identity statuses: diffusion, foreclosure, moratorium, achievement
+Identity foreclosure | Commitment without exploration (accepting parents' choices)
+Identity moratorium | Exploring without commitment yet
+Sigmund Freud | Psychoanalytic theory; psychosexual stages
+Freud's psychosexual stages | Oral, anal, phallic, latency, genital
+Id | Pleasure principle; instinctive drives
+Ego | Reality principle; mediates between id and superego
+Superego | Conscience; moral standards
+Defense mechanism | Unconscious strategy to reduce anxiety
+Repression | Pushing painful thoughts into the unconscious
+Projection | Attributing one's own unacceptable feelings to others
+Rationalization | Giving logical but false excuses for behavior
+Displacement | Redirecting emotions to a safer target
+Regression | Returning to behavior of an earlier stage
+Sublimation | Channeling unacceptable impulses into acceptable activities
+Denial | Refusing to accept reality
+Reaction formation | Acting the opposite of one's true feelings
+Lawrence Kohlberg | Theory of moral development: 3 levels, 6 stages
+Preconventional level | Morality based on punishment and reward
+Stage 1 Kohlberg | Obedience and punishment orientation
+Stage 2 Kohlberg | Instrumental exchange; "you scratch my back"
+Conventional level | Morality based on social approval and rules
+Stage 3 Kohlberg | Good boy-good girl orientation
+Stage 4 Kohlberg | Law and order orientation
+Postconventional level | Morality based on universal principles
+Stage 5 Kohlberg | Social contract orientation
+Stage 6 Kohlberg | Universal ethical principles
+Heinz dilemma | Kohlberg's moral dilemma about stealing a drug to save a wife
+Carol Gilligan | Ethics of care; critiqued Kohlberg's male-based research
+Abraham Maslow | Hierarchy of needs; humanistic psychology
+Deficiency needs (Maslow) | Physiological, safety, belonging, esteem
+Growth need (Maslow) | Self-actualization
+Implication of Maslow for teachers | Basic needs (food, safety) must be met before learners can focus
+Carl Rogers | Client-centered therapy; learner-centered education; unconditional positive regard
+Howard Gardner | Theory of multiple intelligences
+Gardner's intelligences | Linguistic, logical-mathematical, spatial, bodily-kinesthetic, musical, interpersonal, intrapersonal, naturalist (plus existential)
+Bodily-kinesthetic intelligence | Learns through movement and hands-on work
+Interpersonal intelligence | Understands and works well with others
+Intrapersonal intelligence | Understands oneself
+Naturalist intelligence | Recognizes and classifies things in nature
+Robert Sternberg | Triarchic theory: analytical, creative, practical intelligence
+Charles Spearman | General intelligence (g factor)
+Daniel Goleman | Emotional intelligence
+Alfred Binet | Developed the first practical intelligence test
+IQ formula (classic) | Mental age / chronological age × 100
+Mental age 12, chronological age 10; IQ? | 120
+Average IQ range | 90 to 109 (about 100)
+# Behaviorist learning theories
+Behaviorism | Learning is a change in observable behavior caused by stimuli
+Ivan Pavlov | Classical conditioning (dogs salivating at a bell)
+Classical conditioning | Learning by association of two stimuli
+Unconditioned stimulus | Naturally triggers a response (food)
+Conditioned stimulus | Neutral stimulus that comes to trigger a response (bell)
+Extinction | Conditioned response fades when no longer reinforced or paired
+Spontaneous recovery | Return of an extinguished response after a rest
+Stimulus generalization | Responding to stimuli similar to the conditioned stimulus
+Stimulus discrimination | Responding only to the specific conditioned stimulus
+John B. Watson | Father of Behaviorism; Little Albert experiment
+Edward Thorndike | Connectionism; trial-and-error learning; puzzle box with cats
+Law of effect | Responses followed by satisfaction are strengthened
+Law of exercise | Practice strengthens connections
+Law of readiness | Learning happens best when the learner is ready
+B.F. Skinner | Operant conditioning; Skinner box
+Operant conditioning | Behavior is shaped by its consequences
+Positive reinforcement | Adding something pleasant to increase behavior (praise)
+Negative reinforcement | Removing something unpleasant to increase behavior
+Positive punishment | Adding something unpleasant to decrease behavior
+Negative punishment | Removing something pleasant to decrease behavior (no recess)
+Is negative reinforcement a punishment? | No. It increases behavior by removing an unpleasant stimulus
+Shaping | Reinforcing successive approximations of a target behavior
+Continuous reinforcement | Reinforcing every correct response; best for new learning
+Fixed ratio schedule | Reinforcement after a set number of responses
+Variable ratio schedule | Reinforcement after an unpredictable number of responses; most resistant to extinction
+Fixed interval schedule | Reinforcement after a set amount of time
+Variable interval schedule | Reinforcement after varying time
+Premack principle | Use a preferred activity to reinforce a less preferred one ("Grandma's rule")
+Token economy | Tokens earned for good behavior, exchanged for rewards
+Programmed instruction | Skinner; small steps with immediate feedback
+Edwin Guthrie | Contiguity theory: one-trial learning
+Clark Hull | Drive reduction theory
+# Social, cognitive and constructivist theories
+Albert Bandura | Social learning (social cognitive) theory
+Observational learning | Learning by watching others (modeling)
+Bobo doll experiment | Bandura; children imitated aggressive models
+Steps of observational learning | Attention, retention, reproduction, motivation
+Self-efficacy | Belief in one's ability to succeed (Bandura)
+Reciprocal determinism | Person, behavior and environment influence each other
+Vicarious reinforcement | Learning from seeing others rewarded
+Gestalt psychology | The whole is greater than the sum of its parts (Wertheimer, Köhler, Koffka)
+Insight learning | Sudden understanding of a problem (Köhler's chimps)
+Law of Prägnanz | We perceive things in the simplest form possible
+Kurt Lewin | Field theory; life space
+Edward Tolman | Purposive behaviorism; latent learning; cognitive maps
+Latent learning | Learning that is not shown until needed
+David Ausubel | Meaningful verbal learning; advance organizers
+Advance organizer | Introductory material that links new learning to prior knowledge
+Robert Gagné | Conditions of learning; nine events of instruction; hierarchy of learning
+Gagné's first event of instruction | Gain attention
+Information processing theory | The mind works like a computer: input, storage, retrieval
+Sensory memory | Holds information very briefly
+Short-term (working) memory capacity | About 7 ± 2 items (George Miller)
+Chunking | Grouping information into units to remember more
+Long-term memory | Relatively permanent storage
+Episodic memory | Memory of personal events
+Semantic memory | Memory of facts and concepts
+Procedural memory | Memory of how to do things
+Rehearsal | Repeating information to keep it in memory
+Elaboration | Connecting new information to prior knowledge
+Mnemonics | Memory aids (acronyms, rhymes)
+Proactive interference | Old learning disrupts new learning
+Retroactive interference | New learning disrupts recall of old learning
+Hermann Ebbinghaus | Forgetting curve; spacing effect
+Spacing effect | Spaced practice is better than cramming
+Serial position effect | Better recall of first (primacy) and last (recency) items
+Metacognition | Thinking about one's own thinking (John Flavell)
+Cognitive load theory | John Sweller; working memory is limited, so reduce extraneous load
+Constructivism | Learners actively build knowledge from experience
+Social constructivism | Knowledge is built through social interaction (Vygotsky)
+Situated learning | Lave and Wenger; learning in authentic contexts; communities of practice
+Experiential learning cycle | David Kolb: concrete experience, reflective observation, abstract conceptualization, active experimentation
+Transfer of learning | Applying learning in new situations
+Positive transfer | Prior learning helps new learning
+Negative transfer | Prior learning hinders new learning
+Intrinsic motivation | Doing something for its own sake
+Extrinsic motivation | Doing something for an external reward
+Overjustification effect | Extrinsic rewards can reduce intrinsic motivation
+Attribution theory | Bernard Weiner; how people explain success and failure
+Weiner's attributions | Locus (internal/external), stability, controllability
+Learned helplessness | Martin Seligman; belief that effort does not matter after repeated failure
+Growth mindset | Carol Dweck; abilities can be developed through effort
+Fixed mindset | Belief that abilities are fixed
+Achievement motivation | David McClelland; need for achievement
+Self-determination theory | Deci and Ryan; needs for autonomy, competence, relatedness
+Expectancy-value theory | Motivation = expectation of success × value of the task
+Flow | Csikszentmihalyi; deep absorption when challenge matches skill
+Yerkes-Dodson law | Moderate arousal leads to best performance
+Learning styles (VAK) | Visual, auditory, kinesthetic
+Kolb's learning styles | Diverging, assimilating, converging, accommodating
+Field-dependent learner | Sees the whole; prefers social, structured learning
+Field-independent learner | Analytical; prefers working alone
+Brain-based learning | Teaching aligned with how the brain learns (emotion, novelty, rest)
+Left hemisphere | Associated with language and logic
+Right hemisphere | Associated with spatial and holistic processing
+# Special and inclusive education
+Inclusive education | Learners with disabilities learn alongside peers in regular classes with support
+Mainstreaming | Placing learners with special needs in regular classes for part of the day
+Least restrictive environment | Educating the child in a setting as close to the regular class as possible
+Individualized Education Plan (IEP) | Written plan of goals and services for a learner with special needs
+Learner with exceptionality | Learner who differs from the norm and needs special services (gifted or with disability)
+Salamanca Statement | 1994 UNESCO statement on inclusive education
+UN Convention on the Rights of Persons with Disabilities | 2006 treaty; includes the right to inclusive education
+Magna Carta for Persons with Disability | RA 7277 (1992)
+Learning disability | Difficulty in a specific academic skill despite normal intelligence
+Dyslexia | Learning disability in reading
+Dysgraphia | Learning disability in writing
+Dyscalculia | Learning disability in mathematics
+Dyspraxia | Difficulty with motor coordination and planning
+ADHD | Attention-Deficit/Hyperactivity Disorder: inattention, hyperactivity, impulsivity
+Autism spectrum disorder | Difficulties in social communication and restricted, repetitive behaviors
+Intellectual disability | Significant limits in intellectual functioning and adaptive behavior, onset before 18
+Mild intellectual disability IQ range | About 50-55 to 70
+Visual impairment | Includes low vision and blindness
+Braille | Raised-dot writing system for the blind (Louis Braille)
+Hearing impairment | Includes deaf and hard of hearing
+Filipino Sign Language | National sign language of the Filipino deaf (RA 11106, 2018)
+Speech and language disorder | Problems in articulation, fluency or voice
+Stuttering | Fluency disorder
+Cerebral palsy | Disorder of movement and posture from brain damage
+Gifted learner | Shows high performance capability in intellectual, creative or other areas
+Twice exceptional | Gifted learner who also has a disability
+Acceleration | Moving a gifted learner through the curriculum faster
+Enrichment | Adding depth and breadth to learning for gifted learners
+Differentiated instruction | Carol Ann Tomlinson; varying content, process, product and environment
+Universal Design for Learning (UDL) | Multiple means of engagement, representation, and action and expression
+Accommodation (SPED) | Change in how a learner learns or is assessed, without changing the standard (more time)
+Modification (SPED) | Change in what the learner is expected to learn
+Early intervention | Services given to young children with delays to lessen effects
+Child Find | Identifying children who may need special education services
+Shadow teacher | Aide who supports a learner with special needs in class
+SPED Center | DepEd school or program for learners with special needs
+Self-contained class | Special class for learners with disabilities only
+Resource room | Room where learners get specialized help part of the day
+Mental retardation (old term) | Now called intellectual disability
+Behavior modification | Systematic use of reinforcement to change behavior
+Task analysis | Breaking a skill into small sequential steps

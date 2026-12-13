@@ -1,0 +1,198 @@
+@ prof
+# Teaching profession situations
+A parent offers you a gift before grades are released. What does the Code say? | Politely decline; a teacher shall not accept favors or gifts that create obligations or influence decisions
+A colleague is spreading false rumors about you. Best action? | Talk to the colleague privately; if unresolved, go through proper channels
+You disagree with a school policy. Proper step? | Raise it through proper channels, starting with the school head
+A learner confides abuse at home. What should the teacher do? | Report to the school's Child Protection Committee/authorities per DO 40 s. 2012; keep it confidential
+Teacher campaigning for a candidate during class | Not allowed; teachers must not use their position to campaign
+Teacher posting learners' grades publicly with names | Violates privacy (Data Privacy Act); avoid
+Teacher using social media to criticize learners | Unprofessional; violates the Code of Ethics
+Teacher is asked to tutor own students for a fee | Should decline; conflict of interest
+A teacher's primary duty to learners | To help them learn and develop to their full potential
+Teacher as role model | Must live by the values he or she teaches, inside and outside school
+Professionalism | Competence, ethics, commitment and continuous learning
+Continuing professional development | Lifelong learning to keep skills current (RA 10912)
+Teacher burnout | Physical and emotional exhaustion from chronic work stress
+Teacher's right to organize | Teachers may form unions or associations (RA 4670, Constitution)
+Teacher's academic freedom (basic ed) | Limited compared with higher education; follows the curriculum
+Teacher's right to privacy | Personal life is private unless it affects professional conduct
+Who is a "professional teacher" | Licensed by PRC and registered with the Board for Professional Teachers
+Teacher qualification for SHS specialized subjects | May hire non-LET passers who must pass the LET within 5 years (RA 10533)
+Teacher leadership | Teachers influencing colleagues and school improvement beyond their class
+Servant leadership | Leader serves others first (Robert Greenleaf)
+Transformational leadership | Leader inspires followers to exceed expectations
+Instructional leadership | School head focuses on improving teaching and learning
+Distributed leadership | Leadership shared among many people in a school
+Teacher's contract of employment (private school) | Governed by the Labor Code and the Manual of Regulations for Private Schools
+Probationary period in private schools | Generally 3 consecutive school years of satisfactory service (basic ed)
+Teacher's salary standardization | RA 6758 and Salary Standardization Laws (SSL)
+Teacher I salary grade | Salary Grade 11
+Chalk allowance (teaching supplies allowance) | Annual cash allowance for public school teachers' supplies
+Teachers' Day in the Philippines | October 5 (World Teachers' Day); National Teachers' Month September 5 to October 5
+National Teachers' Day law | RA 10743 (2016)
+GSIS | Government Service Insurance System; public teachers' social insurance
+Magna Carta: teacher's right during investigation | Right to be represented and to have a counsel
+Magna Carta: teacher's transfer | Must not be without the teacher's consent except for cause
+Magna Carta: free medical exam | Compulsory free medical examination before and during employment
+Teacher's salary under Magna Carta | Should compare favorably with other occupations requiring equal preparation
+Indigenous Knowledge Systems and Practices (IKSPs) | Traditional knowledge respected in IP education
+Gender-fair language | Use inclusive terms (chairperson, police officer)
+Teacher's community involvement | Participate in community activities and help local development
+Teacher's role in disaster preparedness | Conduct drills, prepare learners, follow DRRM plans
+School DRRM team | School Disaster Risk Reduction and Management team
+Safe Schools | Schools that protect learners from hazards and violence
+@ curr
+# Teaching strategies in practice
+Best strategy to develop higher-order thinking | Problem-based or inquiry-based learning with open questions
+Teacher asks "Why do you think so?" | Probing question to deepen thinking
+Learners share answers in pairs before the class | Think-Pair-Share
+Learner teaches classmates a part of a topic | Jigsaw or peer teaching
+Teacher writes learners' ideas without judging | Brainstorming
+Teacher shows how to make a hemline, then learners try | Demonstration method followed by return demonstration
+Teacher starts with examples, learners derive the rule | Inductive method
+Teacher states the rule, then gives examples | Deductive method
+Learners create a product over several weeks | Project-based learning
+Learners explore, then teacher explains, then they apply | 5E/inquiry cycle
+Use of a song to introduce a topic | Motivation or engagement activity
+Teacher pauses after asking a question | Wait time to allow thinking
+Teacher moves around while learners work | Monitoring; proximity
+Teacher gives different tasks based on readiness | Differentiated instruction (tiered tasks)
+Learners rotate through activity corners | Learning stations
+Learners decide what to study and how | Learner-centered, self-directed learning
+Teacher gives immediate praise for correct answers | Positive reinforcement
+Teacher begins with what learners already know | Activating prior knowledge (schema)
+Using real objects in a lesson | Realia; concrete experience
+Using a story to teach values | Narrative or values clarification approach
+Values clarification | Helps learners examine and choose their own values (Raths, Harmin, Simon)
+Values integration | Teaching values within subject lessons
+Moral dilemma discussion | Learners reason through moral problems (Kohlberg's approach)
+Questioning: Bloom's highest level | Questions that ask learners to create or design
+Socratic seminar | Learner-led discussion of a text using open-ended questions
+Fishbowl discussion | Inner circle discusses while outer circle observes
+Debate | Structured argument between opposing sides
+Panel discussion | Several experts or learners discuss a topic before an audience
+Symposium | Several speakers present different aspects of a topic
+Forum | Open discussion with audience participation after presentations
+Interactive lecture | Lecture with questions and short activities
+Mind mapping | Visual diagram radiating from a central idea (Tony Buzan)
+Storyboarding | Planning a sequence with sketches
+Gallery walk | Learners move around to view and comment on posted works
+Concept attainment | Learners identify a concept from examples and non-examples (Bruner)
+Advance organizer model | Ausubel's strategy of presenting an overview first
+Cooperative learning: STAD | Student Teams-Achievement Divisions (Robert Slavin)
+Cooperative learning: TGT | Teams-Games-Tournaments
+Group investigation | Groups plan and carry out an inquiry on a subtopic
+Learning contract | Agreement on what a learner will learn and how
+Self-paced module | Learners progress at their own rate
+Remediation | Re-teaching for learners who did not master the lesson
+Enrichment activity | Extra challenge for learners who mastered the lesson
+Homework purpose | Practice, preparation, extension of learning
+Assignment guideline | Clear, relevant, reasonable in length, checked and returned
+Multigrade teaching | One teacher handles two or more grade levels in one class
+Large class strategies | Group work, routines, peer tutors, visual aids
+Lesson exemplar | Sample lesson plan provided by DepEd
+Learning activity sheet (LAS) | Worksheet used for independent learning
+Integration of ICT | Using technology to enhance lessons
+Blended learning models | Station rotation, flipped classroom, flex, enriched virtual
+Rotation model | Learners rotate between online and face-to-face activities
+Flex model | Mostly online with teacher support on site
+@ learn
+# Learner development scenarios
+A 5-year-old says the moon follows him | Preoperational thinking (animism/egocentrism)
+A child thinks a tall thin glass has more juice than a short wide one | Lacks conservation; preoperational stage
+A 9-year-old can sort objects by size and type | Concrete operational stage (seriation, classification)
+A teenager reasons about "what if" situations | Formal operational stage
+A teen feels everyone is watching her pimple | Imaginary audience
+A teen believes accidents only happen to others | Personal fable
+A toddler insists on dressing himself | Autonomy vs shame and doubt
+A Grade 3 pupil wants to be good at projects | Industry vs inferiority
+A senior high student is unsure of career goals | Identity vs role confusion
+A child behaves well to avoid punishment | Kohlberg's preconventional stage 1
+A student follows rules because "it is the law" | Kohlberg's stage 4
+A child imitates a classmate praised by the teacher | Vicarious reinforcement (Bandura)
+A child learns to fear dogs after being bitten | Classical conditioning
+A learner works harder after getting stars | Positive reinforcement (operant conditioning)
+Teacher removes extra homework when learners finish work | Negative reinforcement
+Teacher takes away recess for misbehavior | Negative punishment (response cost)
+Teacher helps a learner with hints, then removes them | Scaffolding
+A learner suddenly sees the solution to a puzzle | Insight learning (Gestalt)
+A learner groups a phone number into 3-3-4 digits | Chunking
+A learner forgets old password after learning a new one | Retroactive interference
+A learner believes she can do well in math | High self-efficacy
+A learner says "I failed because the test was unfair" | External attribution
+A learner who keeps failing stops trying | Learned helplessness
+A learner says "I can improve with practice" | Growth mindset
+A hungry learner cannot focus on the lesson | Maslow: physiological needs unmet
+A learner prefers to work alone and analyze details | Field-independent style
+A learner remembers best through charts and pictures | Visual learner
+A learner learns by moving and doing | Kinesthetic learner
+A learner sings to memorize | Musical intelligence
+A learner keeps a reflective journal | Intrapersonal intelligence
+A learner leads group work well | Interpersonal intelligence
+A child who cannot sit still and interrupts often | Possible ADHD; refer for assessment
+A child reverses letters and reads slowly despite normal intelligence | Possible dyslexia
+A learner avoids eye contact and repeats routines rigidly | Possible autism spectrum; refer for assessment
+A learner far ahead of classmates in math | Gifted; provide enrichment or acceleration
+@ assess
+# Assessment scenarios
+Teacher wants to know learners' prior knowledge | Diagnostic assessment (pre-test)
+Teacher gives a short quiz to check today's lesson | Formative assessment
+Teacher gives a quarterly exam | Summative assessment
+Learners rate their own work using a checklist | Self-assessment (assessment as learning)
+Teacher ranks learners for honors | Norm-referenced interpretation
+Teacher passes all who got 75% correct | Criterion-referenced interpretation
+Test items did not match objectives | Low content validity
+Learners got very different scores when retested | Low reliability
+Most learners got high scores | Negatively skewed distribution; test may be easy
+Most learners got low scores | Positively skewed distribution; test may be difficult
+Scores cluster closely around the mean | Small standard deviation; homogeneous class
+Item answered correctly by 90% | Very easy item (p = 0.90)
+Item answered correctly by more low scorers than high scorers | Negative discrimination; revise or discard
+Best tool to assess cooking a dish | Rubric with criteria (performance assessment)
+Best tool to rate steps in operating a sewing machine | Checklist
+Best way to assess attitudes | Rating scale or self-report questionnaire
+Best way to show growth over a semester | Portfolio
+Best way to assess oral communication | Performance task with a rubric
+Learner A's z-score is +1.0, B's is −0.5 | A performed above the mean; B below the mean
+Learner at the 60th percentile | Scored higher than 60% of the group
+Two classes have the same mean but class A has a bigger SD | Class A is more varied (heterogeneous)
+Which measure for income data with extremes | Median
+Teacher scores essays while knowing names and past grades | Risk of halo effect; score anonymously
+Teacher gives all learners 85 on a project | Possible leniency or central tendency error
+@ field
+# Classroom routines and practice teaching tips
+First thing to do in a new class | Learn names and establish routines and rules
+Best way to set classroom rules | Involve learners; keep them few and positively stated
+Handling a learner who keeps talking | Use nonverbal cues, proximity, then a private talk
+Handling a learner who cries in class | Show care; talk privately; refer if needed
+When a learner asks a question you cannot answer | Admit it honestly and find out the answer together
+Late learner arriving during discussion | Let them in quietly; address the lateness privately later
+Cheating during a test | Handle calmly and privately; follow school policy
+Fight between two learners | Stop it safely, separate them, report and document
+Learner with no lunch money often sleepy | Check needs; coordinate with guidance or feeding program
+Parent complains about a grade | Listen calmly, show evidence, explain criteria
+Teacher's voice in class | Clear, audible, varied in pitch and pace
+Writing on the board | Legible, organized, large enough for the back row
+Giving instructions | Short, clear, one step at a time; check understanding
+Transition between activities | Quick and orderly with signals and routines
+Use of learners' names | Builds rapport and helps management
+Ending a lesson | Summarize, check understanding, give assignment if needed
+Time management in a lesson | Plan time for each part and keep pace
+Pre-service teacher's dress code | Neat, modest, professional
+Pre-service teacher's attendance | Punctual and complete; inform the cooperating teacher of absences
+Accepting feedback from the cooperating teacher | Listen openly and apply suggestions
+Lesson plan approval | Submit to the cooperating teacher days before teaching
+Observing a class: focus areas | Learners, teacher, environment, strategies, materials, assessment
+Classroom observation types | Structured (with a checklist) and unstructured (open notes)
+Reflection guide question | What went well, what did not, what will I do differently?
+Bulletin board | Display board for learning materials, announcements and learner work
+Bulletin board principles | Clear theme, balance, readable lettering, updated regularly
+Learning environment | Physical, social and emotional conditions for learning
+Safe learning environment | Free from bullying, hazards and humiliation
+Positive classroom climate | Mutual respect, encouragement, high expectations
+Class record | Teacher's record of learners' scores and grades
+School Form 1 (SF1) | School register (list of enrolled learners)
+School Form 2 (SF2) | Daily attendance report of learners
+Opening of classes (DepEd) | Set yearly by DepEd order on the school calendar
+Homeroom guidance | Program where advisers guide learners' personal and social development
+Class adviser | Teacher in charge of a section's records and welfare

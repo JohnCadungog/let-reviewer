@@ -1,0 +1,93 @@
+@ assess
+# Computations and interpretation drills
+Scores 70, 80, 90. Mean? | 80
+Scores 10, 12, 15, 15, 18. Mode? | 15
+Scores 10, 12, 15, 15, 18. Median? | 15
+Scores 10, 12, 15, 15, 18. Range? | 8
+Highest score 48, lowest 20. Range? | 28
+Q1 = 20, Q3 = 36. Quartile deviation? | 8
+Mean 75, SD 5. Score of 85 has z = ? | 2
+Mean 75, SD 5. Score of 70 has z = ? | −1
+z = −1; T-score? | 40
+z = 0; T-score? | 50
+50 examinees, 40 correct. p? | 0.80 (easy)
+50 examinees, 15 correct. p? | 0.30 (difficult)
+Upper group 15 of 20 correct, lower 5 of 20. D? | 0.50
+Upper 8 of 20, lower 12 of 20. D? | −0.20 (revise or reject)
+Ideal difficulty for most classroom items | Around 0.30 to 0.70 (average)
+Item with p = 0.50 and D = 0.45 | Good item; retain
+Item with p = 0.95 and D = 0.05 | Too easy, does not discriminate; revise
+Item with p = 0.10 and D = −0.10 | Too difficult and discriminates negatively; reject
+Learner scored 45/60. Percentage? | 75%
+Raw score 30/40 on a quiz. Percentage? | 75%
+Grade components: WW 85, PT 90, QA 80 with 30-50-20 weights | Initial grade 86.5 (25.5 + 45 + 16), then transmuted
+Correlation of 0.30 | Low positive correlation
+Correlation of −0.95 | Very high negative correlation
+Reliability coefficient 0.90 | Very high reliability
+Reliability coefficient 0.50 | Low reliability; improve the test
+Number of items per objective in a 40-item test, 4 equal objectives | 10 items each
+TOS: 10 of 40 hours, 60-item test | 15 items
+TOS: 50% of items at remembering for a 40-item test | 20 items
+Stanine 9 | Highest; very superior
+Stanine 1 | Lowest; very poor
+Percentile 50 | Median performance
+Learner at 98th percentile | Scored higher than 98% of the group
+Mean > median > mode | Positively skewed distribution
+Mode > median > mean | Negatively skewed distribution
+@ curr
+# Lesson planning drills
+Objective: "Students will appreciate poetry." Problem? | Not measurable; use observable verbs
+Objective: "Bake a sponge cake following the recipe with 90% accuracy." Degree part | With 90% accuracy
+Objective: "Given a recipe, students will compute the conversion factor." Condition part | Given a recipe
+Objective part "students" | Audience
+Objective part "compute the conversion factor" | Behavior
+Lesson part that connects to previous learning | Review or elicit
+Lesson part that checks if objectives were met | Evaluation or assessment
+Lesson part that extends learning at home | Assignment or extension
+Abstraction stage of 4As | Learners form the concept or generalization
+Application stage of 4As | Learners use the concept in a new situation
+Elicit stage of 7Es | Access prior knowledge
+Extend stage of 7Es | Apply learning to new or real-life situations
+Engage stage | Captures interest and raises questions
+Explore stage | Learners investigate through hands-on activities
+Explain stage | Learners and teacher clarify concepts
+Elaborate stage | Learners deepen understanding through application
+Evaluate stage | Assessing learners' understanding
+Integration across subjects in a cookery lesson | Math in measurements, science in heat and chemistry, English in following recipes
+Values integration in a TLE lesson | Cleanliness, cooperation, resourcefulness, honesty
+Contextualizing a baking lesson | Use local ingredients like ube or malunggay
+Daily Lesson Log parts | Objectives, content, learning resources, procedures, remarks, reflection
+Reflection part of DLL | Records how many learners mastered the lesson and what worked
+Curriculum Guide code | Code identifying each learning competency (e.g., TLE_HECK9-12...)
+Budget of work | Distribution of competencies across the school year
+Unpacking competencies | Breaking down broad competencies into smaller objectives
+Most essential competencies | Core competencies learners need to proceed
+@ prof
+# More laws and policies
+RA 10650 | Open Distance Learning Act (2014)
+RA 11036 | Mental Health Act (2018)
+RA 11223 | Universal Health Care Act (2019)
+RA 10533 Section on SHS teachers | Allows hiring of graduates and professionals to teach in SHS
+RA 11861 | Expanded Solo Parents Welfare Act (2022)
+RA 9258 | Guidance and Counseling Act of 2004
+RA 10868 | Centenarians Act (2016)
+RA 7079 | Campus Journalism Act of 1991
+RA 7686 | Dual Training System Act of 1994
+RA 8545 | Expanded GASTPE (assistance to private education)
+GASTPE | Government Assistance to Students and Teachers in Private Education
+ESC | Education Service Contracting under GASTPE for private JHS
+SHS Voucher Program | Financial aid for SHS learners in private schools
+RA 11230 | Tulong Trabaho Act (2019) for free technical-vocational training
+DO 21 s. 2019 | Policy guidelines on the K to 12 Basic Education Program
+DO 31 s. 2020 | Interim assessment guidelines during COVID-19
+DO 12 s. 2020 | Basic Education Learning Continuity Plan
+DO 13 s. 2017 | Policy and guidelines on healthy food and beverage choices in schools
+DO 32 s. 2017 | Gender-responsive basic education policy
+DO 49 s. 2006 | Revised rules of procedure on administrative cases in DepEd
+Revised Implementing Rules of RA 7836 | Define LET requirements and teacher registration
+LET examination parts for secondary | General Education 20%, Professional Education 40%, Specialization 40%
+LET examination parts for elementary | General Education 40%, Professional Education 60%
+Number of LET retakes after failing 3 times | Must take a refresher course before retaking
+Professional ID renewal | Every 3 years with CPD compliance
+Oath of professionals | Required before practicing the profession
+Roll of professionals | PRC registry of licensed professionals

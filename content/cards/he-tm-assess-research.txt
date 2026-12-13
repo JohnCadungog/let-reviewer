@@ -1,0 +1,181 @@
+@ tle-method
+# Competency-based training (CBT)
+TESDA | Technical Education and Skills Development Authority (RA 7796, 1994)
+Competency | Knowledge, skills and attitudes needed to perform work to the required standard
+Competency-Based Training (CBT) | Training focused on what learners can do in the workplace, at their own pace
+Features of CBT | Learner-centered, self-paced, performance-based, criterion-referenced, flexible entry and exit
+Training Regulations (TR) | TESDA document stating the competencies, training standards and assessment for a qualification
+Parts of Training Regulations | Section 1 qualification definition, 2 competency standards, 3 training standards, 4 assessment and certification
+Competency standards | Industry-defined standards of performance
+Unit of competency | Component of a qualification describing a distinct work activity
+Elements | Building blocks of a unit of competency; outcomes that make up the unit
+Performance criteria | Evaluative statements of what is to be assessed and the required level of performance
+Range of variables | Describes the contexts and conditions where performance criteria apply
+Evidence guide | Describes the evidence needed to show competence
+Underpinning knowledge | Knowledge needed to perform the task
+Underpinning skills | Skills needed to perform the task
+Basic competencies | Non-technical skills common to all qualifications (communication, teamwork, OHS)
+Common competencies | Skills common to several qualifications within a sector
+Core competencies | Specific skills of a particular qualification
+National Certificate (NC) | Certificate given to those who pass a full qualification assessment
+Certificate of Competency (COC) | Certificate for passing a single unit or cluster of units
+NC I | Performs routine tasks under supervision
+NC II | Performs a range of tasks with some independence
+NC III | Performs complex tasks with broad knowledge; may supervise
+NC IV | Performs highly complex tasks; supervises others
+Trainers Methodology Level I (TM I) | TESDA qualification to plan, deliver and assess competency-based training
+TM I core units | Plan training sessions, facilitate learning sessions, supervise work-based learning, conduct competency assessment, maintain training facilities, utilize electronic media
+Requirement for a TESDA trainer | NC in the qualification taught plus TM I (National TVET Trainer Certificate)
+National TVET Trainer Certificate (NTTC) | Certificate for TESDA trainers
+Training needs analysis (TNA) | Identifies the gap between required and current competencies
+Characteristics of target group | Learner profile: age, education, experience, language, learning style
+Session plan | Detailed plan for delivering a training session
+Competency-Based Learning Material (CBLM) | Self-paced learning material for CBT
+Parts of a CBLM | Information sheet, task sheet, job sheet, operation sheet, self-check, answer key, performance criteria checklist
+Information sheet | Gives the knowledge needed for a learning outcome
+Self-check | Short test after an information sheet
+Task sheet | Gives step-by-step instructions to perform a task
+Job sheet | Guides the trainee in doing a complete job
+Operation sheet | Gives steps to operate a tool or equipment
+Performance criteria checklist | Used to check if the trainee performed to standard
+Progress chart | Shows each trainee's progress through competencies
+Achievement chart | Shows competencies achieved by trainees
+Training plan | Schedule of training activities for a group or trainee
+Recognition of Prior Learning (RPL) | Credit given for competencies already acquired
+Learning resource center | Area with CBLMs, references and computers for self-paced learning
+Practical work area | Area simulating the workplace for skills practice
+Institutional assessment | Assessment done by the trainer during training
+Dual Training System (DTS) | Training combining school and workplace (RA 7686)
+Apprenticeship | Training in a company under a contract; up to 6 months
+Learnership | Practical training in a company for a short period
+Work immersion | SHS requirement giving workplace experience (DepEd)
+Supervised work-based learning | Learning in the workplace monitored by the trainer
+Training Activity Matrix | Schedule showing trainees, tasks, facilities and dates
+Facilities maintenance | Keeping tools, equipment and workplace in working condition
+Kolb's cycle in CBT | Experience, reflect, conceptualize, apply
+Andragogy | Malcolm Knowles; principles of adult learning
+Andragogy principles | Adults are self-directed, use experience, are problem-centered, and ready to learn when needed
+Pedagogy vs andragogy | Teaching children vs teaching adults
+Demonstration method in TLE | Show the skill step by step, then learners practice
+Steps of a skill demonstration | Prepare, explain, demonstrate, learner practices, feedback
+Return demonstration | Learner performs the skill after the teacher's demonstration
+Coaching | One-on-one guidance to improve performance
+Four-step job instruction | Prepare the learner, present the operation, try out performance, follow up
+Laboratory method | Learning by experimenting and practicing in a workshop or lab
+Project method | Learners plan and complete a useful product
+Steps of the project method | Purposing, planning, executing, evaluating
+Learning by doing | Dewey's principle; central to TLE
+Teaching exploratory courses | Grades 7 and 8 TLE exploratory: learners sample several specializations
+TLE in Grades 7 and 8 | Exploratory courses (4 mini-courses per year)
+TLE in Grades 9 and 10 | Specialization leading toward NC
+TLE areas | Home Economics, Industrial Arts, Agri-Fishery Arts, ICT
+EPP | Edukasyong Pantahanan at Pangkabuhayan (Grades 4 to 6)
+TVL track in SHS | Technical-Vocational-Livelihood strand leading to NC
+BTLEd | Bachelor of Technology and Livelihood Education
+BTVTEd | Bachelor of Technical-Vocational Teacher Education
+CMO 78 s. 2017 | CHED policies, standards and guidelines for BTLEd
+TLE exploratory course outcome | Learners discover interests and aptitudes for career choice
+@ tle-assess
+# Competency assessment in TLE
+Competency assessment | Process of collecting evidence and judging whether competence has been achieved
+Principles of assessment (TESDA) | Valid, reliable, flexible, fair
+Rules of evidence | Valid, sufficient, authentic, current
+Valid evidence | Covers the competency being assessed
+Sufficient evidence | Enough to judge competence
+Authentic evidence | Truly the candidate's own work
+Current evidence | Reflects present skills
+Competent (C) | Candidate met all performance criteria
+Not Yet Competent (NYC) | Candidate has not yet met the standard; may be reassessed
+Assessment methods in CBT | Demonstration, written test, oral questioning, portfolio, interview, observation
+Demonstration with oral questioning | Common TESDA assessment method for practical skills
+Competency Assessment Tool (CAT) | Set of instruments used to assess a qualification
+Self-assessment guide (SAG) | Candidate checks own readiness for assessment
+Accredited assessor | TESDA-certified person who conducts national assessments
+Assessment center | TESDA-accredited venue for national assessments
+Institutional assessment vs national assessment | Institutional is by the trainer; national is by an accredited assessor for certification
+Rubric in TLE | Scoring guide with criteria for performance tasks
+Product assessment | Judging the quality of an output
+Process assessment | Judging how a task is done (steps, safety, use of tools)
+Analytic scoring of a dish | Separate scores for taste, appearance, texture, presentation
+Checklist for a skill | Lists steps marked as done or not done
+Performance criteria checklist use | To confirm each criterion of a task is met
+Portfolio in TLE | Collection of work samples, certificates and photos as evidence
+Feedback after assessment | Tells the candidate the result and areas for improvement
+Reassessment | Second chance for candidates judged Not Yet Competent
+Appeal in assessment | Candidate's right to question an assessment decision
+TLE grading weight for Performance Tasks (Grades 7-10) | 60%
+TLE grading weight for Written Work (Grades 7-10) | 20%
+TLE grading weight for Quarterly Assessment (Grades 7-10) | 20%
+Authentic assessment in TLE | Learners produce real products or services
+Sensory evaluation | Judging food using sight, smell, taste, touch and hearing
+Hedonic scale | Rating scale of liking (like extremely to dislike extremely), often 9 points
+Triangle test | Sensory test: which of three samples is different
+Ranking test | Panelists rank samples in order of preference
+Paired comparison test | Panelists compare two samples
+Sensory panel | Group of people who judge food samples
+Validity in performance assessment | Task matches the competency being assessed
+Reliability in performance assessment | Different assessors give the same judgment
+@ tle-research
+# Research in TLE
+Research | Systematic process of collecting and analyzing data to answer a question
+Quantitative research | Uses numbers and statistics
+Qualitative research | Uses words, observations and meanings
+Mixed methods | Combines quantitative and qualitative approaches
+Descriptive research | Describes characteristics of a population or phenomenon
+Correlational research | Examines relationships between variables without manipulation
+Experimental research | Manipulates a variable to test cause and effect, with random assignment
+Quasi-experimental research | Experiment without random assignment
+Developmental research (R&D) | Develops and validates products, materials or processes
+Action research | Teacher-led research to solve a classroom problem
+Case study | In-depth study of one person, group or event
+Phenomenology | Studies lived experiences of people
+Ethnography | Studies a culture or group through immersion
+Grounded theory | Builds a theory from data
+Research problem | The issue or question the study addresses
+Statement of the problem | Lists the general and specific research questions
+Null hypothesis (H₀) | States no significant difference or relationship
+Alternative hypothesis (H₁) | States there is a significant difference or relationship
+Independent variable | The variable manipulated or presumed cause
+Dependent variable | The variable measured or presumed effect
+Conceptual framework | Diagram or explanation of variables and their relationships
+Theoretical framework | Theory that supports the study
+IPO model | Input-Process-Output framework
+Review of related literature | Summary of previous studies and readings on the topic
+Population | Whole group of interest
+Sample | Part of the population studied
+Slovin's formula | n = N / (1 + Ne²)
+Slovin's formula: N = 400, e = 0.05 | 200
+Simple random sampling | Every member has an equal chance of selection
+Stratified random sampling | Population divided into strata, then random sampling from each
+Systematic sampling | Every kth member is selected
+Cluster sampling | Groups (clusters) are randomly selected
+Purposive sampling | Selection based on specific criteria set by the researcher
+Convenience sampling | Selecting those easily available
+Snowball sampling | Participants refer other participants
+Survey questionnaire | Set of questions to gather data from respondents
+Pilot testing | Trying out an instrument before the actual study
+Validation of instrument | Experts check content and face validity
+Weighted mean | Mean where each value is multiplied by its frequency or weight
+Likert scale interpretation | e.g., 4.21 to 5.00 Strongly Agree on a 5-point scale
+Frequency and percentage | Simple statistics for profiles of respondents
+t-test for independent samples | Compares means of two separate groups
+Paired t-test | Compares pre-test and post-test means of the same group
+ANOVA | Compares means of three or more groups
+Chi-square test | Tests association between categorical variables
+Pearson r | Tests linear relationship between two interval or ratio variables
+p-value less than 0.05 | Reject the null hypothesis; result is significant at the 5% level
+Level of significance commonly used | 0.05
+Informed consent | Participants agree to join after being told the purpose and risks
+Confidentiality | Keeping participants' information private
+Anonymity | Participants' identities are unknown even to the researcher
+Plagiarism | Using others' work without credit
+APA style | Citation style used in education research
+Chapter 1 of a thesis | Introduction, background, statement of the problem, significance, scope
+Chapter 2 of a thesis | Review of related literature and studies
+Chapter 3 of a thesis | Research methodology
+Chapter 4 of a thesis | Presentation, analysis and interpretation of data
+Chapter 5 of a thesis | Summary, conclusions and recommendations
+Product development research in HE | Develop and test a new food or product using sensory evaluation and acceptability
+Acceptability study | Measures how much respondents like a product (e.g., 9-point hedonic scale)
+Shelf-life study | Determines how long a product stays safe and acceptable
+Feasibility study | Determines if a business or project is viable

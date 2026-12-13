@@ -1,0 +1,134 @@
+@ tle-explore
+# Cookery: appetizers, salads, sandwiches and desserts
+Hors d'oeuvre service | Served before a meal, often with drinks
+Cold appetizers | Canapés, cocktails, relishes, salads
+Hot appetizers | Tempura, spring rolls, croquettes
+Relish tray | Raw vegetables, pickles and olives
+Cocktail (appetizer) | Seafood or fruit served chilled with a tangy sauce
+Dip | Thick sauce for dipping chips or vegetables
+Bruschetta | Toasted bread topped with tomatoes, garlic and basil
+Crudités | Raw vegetable sticks served with dip
+Antipasto | Italian assortment of cold meats, cheeses and vegetables
+Amuse-bouche | Bite-sized complimentary appetizer from the chef
+Salad greens | Iceberg, romaine, lollo rosso, arugula, pechay
+Washing greens | Wash in cold water, drain well, dry
+Tossed salad | Greens mixed with dressing just before serving
+Fruit salad | Fruits mixed, often with cream or syrup
+Molded (gelatin) salad | Set in a mold with gelatin
+Caesar salad | Romaine, croutons, Parmesan and Caesar dressing
+Waldorf salad | Apples, celery, walnuts and mayonnaise
+Coleslaw | Shredded cabbage salad with dressing
+Emulsified dressing | Stable mixture like mayonnaise
+Temporary emulsion | Vinaigrette that separates on standing
+Sandwich types | Hot, cold, open-faced, closed, finger, club, wrap
+Finger sandwich | Small, decorative tea sandwich
+Wrap | Filling rolled in a flatbread or tortilla
+Panini | Grilled Italian sandwich
+Monte Cristo | Ham and cheese sandwich dipped in egg and fried
+Submarine sandwich | Long roll with meats, cheese and vegetables
+Sandwich production line | Arrange ingredients in order for efficient assembly
+Sandwich storage | Wrap tightly and refrigerate cold sandwiches
+Dessert types | Fruits, custards, cakes, pies, frozen desserts, puddings
+Pudding | Soft, creamy dessert thickened with starch or eggs
+Bread pudding | Bread soaked in custard and baked
+Crème brûlée | Custard with a caramelized sugar crust
+Panna cotta | Italian cream dessert set with gelatin
+Tiramisu | Italian dessert of coffee-soaked ladyfingers and mascarpone
+Fruit compote | Fruit cooked in syrup
+Poached pears | Pears gently cooked in syrup or wine
+Cassava cake | Filipino baked dessert of grated cassava and coconut milk
+Ube halaya | Purple yam jam
+Buko pandan | Young coconut and pandan gelatin dessert
+Mango float | Layered graham crackers, cream and mangoes
+Plating desserts | Use sauces, contrasting textures and fresh garnish
+# Bread and pastry: Filipino breads and pastries
+Pan de sal dough type | Lean yeast dough
+Hopia | Flaky pastry filled with mung bean or ube
+Ensaymada topping | Butter, sugar and grated cheese
+Pandecoco filling | Sweetened grated coconut
+Pianono | Rolled sponge cake with filling
+Silvanas | Frozen cookie of cashew meringue and buttercream
+Sans rival | Layered cashew meringue cake with buttercream
+Brazo de Mercedes | Meringue roll with custard filling
+Mamon | Light Filipino sponge cake
+Otap | Crispy, flaky oval cookie from Cebu
+Barquillos | Thin rolled wafer cookies
+Polvoron | Powdered milk, toasted flour, sugar and butter candy
+Egg pie | Custard pie with a brown top
+Empanada | Pastry turnover filled with meat or vegetables
+Puto Calasiao | Small steamed rice cakes from Pangasinan
+Pastel de Camiguin | Soft bun filled with yema
+Pan de regla | Bread with a red filling made from bread scraps
+Kababayan | Muffin-like Filipino bread
+Mongo bread | Bread filled with sweet mung bean paste
+Cheese bread (Filipino) | Soft bread rolled in sugar with cheese
+# Garments and textiles: more
+Fiber | Smallest unit of a textile
+Yarn | Fibers twisted together
+Fabric construction | Weaving, knitting, felting, bonding
+Felt | Non-woven fabric made by matting fibers
+Textile finishing | Treatments like shrink-resistance, water repellency, dyeing
+Sanforized | Preshrunk fabric finish
+Mercerized cotton | Treated for strength and luster
+Dyeing methods | Stock (fiber), yarn, piece, garment dyeing
+Printing on fabric | Block, screen, roller, digital printing
+Hand embroidery stitches | Satin, stem, chain, French knot, lazy daisy
+Satin stitch | Closely laid straight stitches filling a shape
+Chain stitch | Linked loops forming a chain
+French knot | Small raised knot stitch
+Lazy daisy stitch | Single chain stitch forming petals
+Smocking | Decorative gathering with embroidery
+Applique | Fabric shapes sewn onto another fabric
+Quilting | Sewing layers together with padding
+Hand-sewing needle types | Sharps (general), betweens (quilting), crewel (embroidery)
+Thread types | Cotton, polyester, silk, nylon
+Matching thread color | Slightly darker than the fabric
+Pressing during sewing | Press each seam before crossing it with another seam
+Hand-sewing project basics | Pot holder, apron, pillowcase
+Apron parts | Bib, waistband, ties, pocket
+Fabric for aprons | Durable, washable cotton or cotton blend
+# Beauty and wellness: more
+Nail art | Decorating nails with designs
+Gel polish | Polish cured under UV or LED light
+Acrylic nails | Artificial nails made from liquid and powder
+French manicure | Natural pink base with white tips
+Paraffin wax treatment | Warm wax softens hands and feet
+Foot callus | Thickened skin from pressure
+Pumice stone | Removes calluses
+Toenail shape | Cut straight across to prevent ingrown nails
+Diabetic client pedicure | Extra care; avoid cuts; refer if there are wounds
+Hair types | Straight, wavy, curly, coily
+Hair texture | Fine, medium, coarse
+Hair porosity | Ability to absorb moisture
+Dandruff | Flaking of the scalp
+Scalp massage benefit | Improves circulation and relaxation
+Blow-drying | Styling hair with a dryer and brush
+Curling iron | Heated tool for curls
+Flat iron | Heated tool for straightening
+Hair treatment (conditioning) | Restores moisture and protein to hair
+Hair braiding styles | Three-strand, French, fishtail, Dutch
+Updo | Hair styled up off the neck
+Shampoo pH | Slightly acidic shampoos are gentler on hair
+Barbering | Cutting and grooming men's hair and beards
+Salon reception | Greets clients, books appointments, handles payments
+Salon business | Combines services and retail of beauty products
+# Housekeeping and laundry: more
+Pressing equipment | Steam iron, flatwork ironer, garment press
+Flatwork ironer | Machine for ironing sheets and tablecloths
+Laundry chemicals | Detergent, bleach, softener, sour (neutralizer), starch
+Laundry sour | Neutralizes alkali residue after washing
+Water hardness | Minerals that reduce detergent effectiveness
+Water softener | Removes minerals from hard water
+Linen inventory | Counting linen regularly to control losses
+Uniform room | Issues and maintains staff uniforms
+Guest laundry service | Washing and pressing of guests' clothes
+Valet service | Pressing and dry cleaning for guests
+Lost and found logbook | Records date, item, location and finder
+Key control | Tracking of room keys to ensure security
+Master key | Opens all rooms in a section or building
+Pest control in hotels | Regular inspection and treatment by licensed providers
+Green housekeeping | Eco-friendly cleaning products and practices
+Towel reuse program | Guests choose to reuse towels to save water
+Room amenities placement | Neat, consistent according to hotel standard
+Bathroom cleaning tools | Toilet brush, scrub pad, squeegee, gloves
+Squeegee use | Removes water from glass and tiles

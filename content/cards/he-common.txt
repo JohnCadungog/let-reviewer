@@ -1,0 +1,302 @@
+@ tle-common
+# Occupational safety and health
+Occupational Safety and Health (OSH) | Protecting workers from hazards in the workplace
+RA 11058 | Act Strengthening Compliance with Occupational Safety and Health Standards (2018)
+Hazard | Anything with the potential to cause harm
+Risk | Likelihood that a hazard will cause harm, and how severe
+Physical hazards | Noise, heat, radiation, vibration, slippery floors
+Chemical hazards | Cleaning agents, fumes, pesticides
+Biological hazards | Bacteria, viruses, fungi, molds, insects
+Ergonomic hazards | Poor posture, repetitive motion, heavy lifting
+Psychosocial hazards | Stress, workplace violence, bullying
+Mechanical hazards | Moving machine parts, sharp edges
+Electrical hazards | Exposed wires, overloaded outlets, wet hands on appliances
+Hierarchy of hazard controls | Elimination, substitution, engineering controls, administrative controls, PPE
+Most effective hazard control | Elimination
+Least effective hazard control | Personal protective equipment
+Engineering control | Changing the workplace or equipment (machine guards, exhaust fans)
+Administrative control | Changing how people work (training, rotation, signs)
+PPE in the kitchen | Apron, hairnet, gloves, closed non-slip shoes, oven mitts
+Risk assessment steps | Identify hazards, assess risks, control risks, monitor and review
+Accident | Unplanned event that causes injury or damage
+Incident (near miss) | Event that could have caused injury but did not
+Safety signs: red | Prohibition, fire equipment, danger
+Safety signs: yellow | Warning, caution
+Safety signs: blue | Mandatory action (wear PPE)
+Safety signs: green | Safe condition, first aid, emergency exit
+Fire triangle | Heat, fuel, oxygen
+Class A fire | Ordinary combustibles: wood, paper, cloth
+Class B fire | Flammable liquids: oil, gasoline, paint
+Class C fire | Electrical equipment (energized)
+Class D fire | Combustible metals
+Class K fire | Cooking oils and fats in commercial kitchens
+Water extinguisher | For Class A only; never on grease or electrical fires
+Grease fire response | Turn off heat, cover with a lid; never use water
+PASS (fire extinguisher) | Pull, Aim, Squeeze, Sweep
+Aim extinguisher at | The base of the fire
+RACE (fire response) | Rescue, Alarm, Contain, Extinguish or Evacuate
+Electric shock first response | Turn off the power before touching the victim
+Knife safety | Cut away from the body; never catch a falling knife; carry with tip down
+Knife in the sink | Never leave knives in dishwater
+Slips prevention | Wipe spills immediately and use wet floor signs
+Lifting safety | Bend knees, keep back straight, lift with legs
+Material Safety Data Sheet (MSDS/SDS) | Document giving hazard and safe handling information for chemicals
+Chemical storage | Store away from food, in labeled original containers, below food storage
+5S | Sort, Set in order, Shine, Standardize, Sustain
+5S in Filipino (Japanese terms) | Seiri, Seiton, Seiso, Seiketsu, Shitsuke
+Good housekeeping | Keeping the workplace clean and orderly to prevent accidents
+First aid kit | Box of supplies for treating minor injuries
+Emergency exit | Must be clearly marked and unobstructed
+Fire drill | Practice evacuation in case of fire
+Earthquake drill response | Duck, cover and hold
+# Tools, equipment and maintenance
+Proper storage of tools | Clean, dry, in designated places
+Preventive maintenance | Regular care to prevent breakdowns
+Corrective maintenance | Repair after a breakdown
+Maintenance schedule | Planned timetable of inspection and care
+Inventory | List of tools, equipment and supplies on hand
+Inventory form | Records item, quantity, condition and location
+Borrower's slip | Record of tools borrowed and returned
+Requisition slip | Form requesting materials or supplies
+Job order | Written instruction for a specific task
+Tools vs equipment | Tools are hand-held implements; equipment are larger machines or devices
+Utensils | Hand-held implements used in food preparation
+Measuring cups (dry) | For flour, sugar; filled and leveled off
+Measuring cups (liquid) | Clear with spout; read at eye level
+Measuring spoons | For small amounts of ingredients
+Weighing scale | Most accurate way to measure dry ingredients
+Measuring flour | Sift, spoon lightly into cup, level with a spatula; do not pack
+Measuring brown sugar | Pack firmly into the cup
+Measuring shortening | Pack into the cup and level
+Reading liquid measure | At eye level, at the bottom of the meniscus
+Calibrating a thermometer | Ice-point method: 0 °C in ice water
+Cleaning vs sanitizing | Cleaning removes dirt; sanitizing reduces microorganisms to safe levels
+Sanitizing with chlorine | About 50 to 100 ppm for food contact surfaces
+Sanitizing with hot water | At least 77 °C (171 °F) for 30 seconds
+Air drying | Preferred way to dry sanitized equipment
+Oiling cast iron | Prevents rust
+Electrical appliance care | Unplug before cleaning; do not immerse motor base in water
+Cleaning the refrigerator | Defrost regularly; clean with baking soda solution
+Stove (LPG) safety | Check for leaks with soapy water, not a flame
+LPG leak smell | Odorant (mercaptan) added to detect leaks
+# Measurements and calculations
+Metric system | Uses meters, liters, grams and powers of ten
+English system | Uses inches, feet, pounds, ounces
+1 kilogram | 1,000 grams
+1 kilogram in pounds | About 2.2 pounds
+1 ounce | About 28 grams
+1 cup | 16 tablespoons (about 240 mL)
+1 tablespoon | 3 teaspoons
+1 teaspoon | About 5 mL
+1 fluid ounce | 2 tablespoons (about 30 mL)
+1 pint | 2 cups
+1 quart | 2 pints (4 cups)
+1 gallon | 4 quarts (16 cups)
+1 inch | 2.54 cm
+1 yard | 36 inches (about 0.91 m)
+1 meter | About 39.37 inches
+Fahrenheit to Celsius | C = (F − 32) × 5/9
+350 °F in Celsius | About 177 °C (commonly 175-180 °C)
+Recipe yield | Number of servings or amount a recipe makes
+Conversion factor | New yield / old yield
+Recipe for 8 servings scaled to 24 | Conversion factor 3
+Recipe for 20 servings scaled to 5 | Conversion factor 0.25
+Food cost per serving | Total recipe cost / number of servings
+As purchased (AP) | Weight or cost of food before trimming
+Edible portion (EP) | Weight after trimming and preparation
+Yield percentage | (EP weight / AP weight) × 100
+AP 2 kg, EP 1.5 kg; yield %? | 75%
+Selling price from food cost % | Selling price = food cost / desired food cost %
+Food cost ₱30, desired food cost 30%; selling price? | ₱100
+Markup on cost | Amount added to cost to get the selling price
+Profit | Sales minus total costs
+Break-even point | Sales level where total revenue equals total costs
+Fabric needed for 4 aprons at 0.75 m each | 3 meters
+Area of a tablecloth 1.5 m by 2 m | 3 square meters
+Percentage of discount: ₱400 item at 15% off | ₱60 discount, sale price ₱340
+# Food safety and sanitation
+Food safety | Handling, preparing and storing food to prevent foodborne illness
+Foodborne illness | Disease carried or transmitted to people by food
+Types of food hazards | Biological, chemical, physical
+Physical hazard examples | Glass, hair, metal, bones, jewelry
+Chemical hazard examples | Cleaning agents, pesticides, toxic metals
+Biological hazard examples | Bacteria, viruses, parasites, fungi
+Temperature danger zone | 5 to 60 °C (41 to 140 °F); bacteria grow fastest
+Two-hour rule | Do not leave perishable food in the danger zone for more than 2 hours (4 hours total, then discard)
+Cooling cooked food (two-stage) | From 57 °C to 21 °C within 2 hours, then to 5 °C within 4 more hours
+Reheating leftovers | To 74 °C (165 °F) within 2 hours
+Hot holding temperature | 60 °C (140 °F) or above
+Cold holding temperature | 5 °C (41 °F) or below
+FIFO | First In, First Out; use older stock first
+FAT TOM | Conditions for bacterial growth: Food, Acidity, Temperature, Time, Oxygen, Moisture
+Cross-contamination | Transfer of harmful microorganisms from one food or surface to another
+Storing raw meat in the refrigerator | On the bottom shelf, below cooked and ready-to-eat foods
+Thawing safely | In the refrigerator, under cold running water, in the microwave, or as part of cooking
+Never thaw food | At room temperature on the counter
+Salmonella sources | Raw poultry and eggs
+E. coli O157:H7 source | Undercooked ground beef, contaminated produce
+Staphylococcus aureus source | Food handlers' skin, nose and cuts
+Clostridium perfringens | Cooked food held at wrong temperatures (large pots of stew)
+Bacillus cereus | Cooked rice held at room temperature
+Hepatitis A | Virus spread by food handlers who do not wash hands
+Norovirus | Highly contagious virus; common cause of foodborne illness
+Ciguatera | Toxin in some tropical reef fish
+Red tide | Harmful algal bloom; causes paralytic shellfish poisoning
+Personal hygiene for food handlers | Clean uniform, hair restraint, short clean nails, no jewelry, frequent handwashing
+Handwashing steps | Wet, apply soap, scrub at least 20 seconds, rinse, dry with a clean towel
+Food handler with diarrhea or vomiting | Must not work with food
+Cut on the hand | Cover with a bandage and a glove
+HACCP | Hazard Analysis and Critical Control Point
+HACCP principles | 7: hazard analysis, critical control points, critical limits, monitoring, corrective actions, verification, record keeping
+Critical control point (CCP) | Step where control is essential to prevent a hazard (cooking, cooling)
+Good Manufacturing Practices (GMP) | Basic practices for safe food production
+Pest control | Prevent entry, deny food and shelter, work with licensed pest control operators
+Signs of rodents | Droppings, gnaw marks, nests
+Code on Sanitation of the Philippines | PD 856
+Food Safety Act of the Philippines | RA 10611 (2013)
+Health certificate | Required for food handlers in the Philippines
+# Nutrition
+Nutrition | Science of food and how the body uses it
+Nutrients | Carbohydrates, proteins, fats, vitamins, minerals, water
+Macronutrients | Needed in large amounts: carbohydrates, proteins, fats
+Micronutrients | Needed in small amounts: vitamins and minerals
+Calories per gram of carbohydrate | 4 kcal
+Calories per gram of protein | 4 kcal
+Calories per gram of fat | 9 kcal
+Calories per gram of alcohol | 7 kcal
+Main function of carbohydrates | Main source of energy
+Main function of proteins | Build and repair tissues
+Main function of fats | Concentrated energy; carry fat-soluble vitamins; insulation
+Amino acids | Building blocks of proteins
+Essential amino acids | Cannot be made by the body; must come from food (9 for adults)
+Complete protein | Contains all essential amino acids (meat, fish, eggs, milk, soy)
+Incomplete protein | Lacks one or more essential amino acids (most plant proteins)
+Complementary proteins | Combining plant proteins to get all essential amino acids (rice and beans)
+Saturated fat | Solid at room temperature; mostly animal fats
+Unsaturated fat | Liquid at room temperature; plant and fish oils
+Trans fat | Formed by partial hydrogenation; raises bad cholesterol
+Fiber | Indigestible carbohydrate; aids digestion
+Fat-soluble vitamins | A, D, E, K
+Water-soluble vitamins | B complex and C
+Vitamin A function | Vision, skin, immunity
+Vitamin D function | Absorption of calcium for bones; made in skin with sunlight
+Vitamin E function | Antioxidant
+Vitamin K function | Blood clotting
+Vitamin C function | Collagen formation, immunity, iron absorption
+Vitamin B1 (thiamine) | Energy metabolism; deficiency causes beriberi
+Vitamin B2 (riboflavin) | Deficiency causes cracks at the mouth corners (cheilosis)
+Vitamin B3 (niacin) | Deficiency causes pellagra (dermatitis, diarrhea, dementia)
+Folic acid (folate) | Prevents neural tube defects in babies
+Vitamin B12 | Red blood cell formation; found in animal foods
+Calcium | Bones and teeth; milk, dilis, malunggay
+Iron | Hemoglobin; liver, red meat, green leafy vegetables
+Iodine | Thyroid function; iodized salt, seafood
+Zinc | Growth, immunity, wound healing
+Sodium | Fluid balance; too much raises blood pressure
+Potassium | Muscle and nerve function; bananas, potatoes
+Malunggay | Moringa; rich in vitamins A and C, calcium and iron
+Pinggang Pinoy | Filipino food guide plate by FNRI
+Pinggang Pinoy proportions | Half fruits and vegetables, about a third rice (energy), remainder fish/meat/protein
+Go foods | Energy-giving: rice, bread, root crops
+Grow foods | Body-building: meat, fish, eggs, milk, legumes
+Glow foods | Body-regulating: fruits and vegetables
+FNRI | Food and Nutrition Research Institute (DOST)
+Nutritional Guidelines for Filipinos | 10 guidelines from FNRI for healthy eating
+Body Mass Index (BMI) | Weight (kg) / height (m)²
+BMI 18.5 to 24.9 | Normal
+BMI below 18.5 | Underweight
+BMI 25 to 29.9 | Overweight
+BMI 30 and above | Obese
+BMI for 60 kg, 1.6 m | About 23.4 (normal)
+Kwashiorkor | Severe protein deficiency; swollen belly (edema)
+Marasmus | Severe calorie and protein deficiency; wasting
+Stunting | Low height for age; chronic undernutrition
+Wasting | Low weight for height; acute undernutrition
+Nutrition Month | July in the Philippines
+RA 11037 | Masustansyang Pagkain para sa Batang Pilipino Act (school feeding program)
+RA 8172 | ASIN Law (salt iodization)
+Meal planning factors | Nutritional needs, budget, time, skills, food preferences, family size
+Balanced meal | Includes foods from all food groups in proper proportions
+Recommended Energy and Nutrient Intakes (RENI) | Philippine nutrient standards, now Philippine Dietary Reference Intakes (PDRI)
+Therapeutic diet | Diet modified for a medical condition
+Clear liquid diet | Broth, clear juices, gelatin
+Soft diet | Easy-to-chew, easily digested foods
+Low-sodium diet | For hypertension and heart disease
+Diabetic diet | Controlled carbohydrates
+# Home management, family and consumer education
+Home economics | Study of managing the home and family resources for well-being
+Ellen Swallow Richards | Founder of home economics; first woman admitted to MIT
+Lake Placid Conference | 1899-1908 meetings that named and shaped home economics
+Home management | Planning, organizing, implementing and evaluating the use of family resources
+Steps in management | Planning, organizing, implementing (controlling), evaluating
+Human resources | Time, energy, knowledge, skills, attitudes
+Material (non-human) resources | Money, property, tools, community facilities
+Budget | Plan for spending and saving income
+50/30/20 rule | 50% needs, 30% wants, 20% savings
+Needs vs wants | Needs are essential for survival; wants are desirable but not essential
+Fixed expenses | Same amount every period (rent, tuition)
+Variable expenses | Change from period to period (food, electricity)
+Emergency fund | Savings for unexpected expenses, ideally 3 to 6 months of expenses
+Family | Basic unit of society
+Nuclear family | Parents and their children
+Extended family | Includes grandparents, aunts, uncles and cousins
+Single-parent family | One parent raising children
+Blended family | Family formed when parents remarry, with children from previous relationships
+Family life cycle | Beginning, childbearing, preschool, school age, teenage, launching, middle age, aging
+Family Code of the Philippines | Executive Order 209 (1987)
+Minimum age for marriage in the Philippines | 18 years
+Parental consent needed for marriage | Ages 18 to 21
+Parental advice needed for marriage | Ages 21 to 25
+Responsible parenthood | Planning the number and spacing of children according to capacity
+RA 10354 | Responsible Parenthood and Reproductive Health Act of 2012
+Consumer | Person who buys and uses goods and services
+Consumer Act of the Philippines | RA 7394 (1992)
+Eight basic consumer rights | Basic needs, safety, information, choice, representation, redress, consumer education, healthy environment
+Consumer responsibilities | Critical awareness, action, social concern, environmental awareness, solidarity
+Right to redress | Right to be compensated for faulty goods or services
+DTI | Department of Trade and Industry; handles consumer complaints on goods
+Impulse buying | Unplanned purchase driven by emotion
+Comparison shopping | Comparing prices and quality before buying
+Unit pricing | Price per unit of weight or volume, for comparing value
+Warranty | Written guarantee to repair or replace a defective product
+Price tag requirement | Consumer Act (RA 7394) requires price tags on consumer products for sale
+Food labeling | Read labels for nutrition facts, ingredients and expiry dates
+# Entrepreneurship
+Entrepreneur | Person who starts and manages a business and takes risks
+Entrepreneurship | Process of creating a business to make profit
+Personal entrepreneurial competencies (PECs) | Characteristics of successful entrepreneurs (opportunity seeking, persistence, risk-taking, goal setting, etc.)
+Business plan | Written document describing the business, market, operations and finances
+SWOT analysis | Strengths, Weaknesses, Opportunities, Threats
+Strengths and weaknesses | Internal factors
+Opportunities and threats | External factors
+Marketing mix (4Ps) | Product, Price, Place, Promotion
+7Ps of service marketing | Product, price, place, promotion, people, process, physical evidence
+Target market | Specific group of customers a business aims to serve
+Market segmentation | Dividing the market by geographic, demographic, psychographic or behavioral factors
+Unique selling proposition (USP) | What makes a product different from competitors
+Sole proprietorship | Business owned by one person; registered with DTI
+Partnership | Business owned by two or more; registered with SEC
+Corporation | Legal entity separate from its owners; registered with SEC
+Cooperative | Member-owned business; registered with CDA
+Barangay Micro Business Enterprise (BMBE) | Small business with total assets of not more than ₱3 million (RA 9178)
+Capital | Money and assets used to start and run a business
+Fixed cost | Does not change with production (rent, salaries)
+Variable cost | Changes with production (raw materials)
+Break-even formula (units) | Fixed costs / (selling price per unit − variable cost per unit)
+Fixed cost ₱10,000, price ₱50, variable cost ₱30; break-even units? | 500 units
+Gross profit | Sales minus cost of goods sold
+Net profit | Gross profit minus operating expenses
+Return on investment (ROI) | (Net profit / investment) × 100
+Cash flow | Movement of money in and out of a business
+Bookkeeping | Recording daily business transactions
+Assets | Things a business owns
+Liabilities | Things a business owes
+Equity (owner's capital) | Assets minus liabilities
+Accounting equation | Assets = Liabilities + Owner's Equity
+Mayor's permit | Required permit from the city or municipality to operate a business
+BIR registration | Registers a business for taxation
+Product life cycle | Introduction, growth, maturity, decline
+Pricing strategy: cost-plus | Add a markup to the cost
+Pricing strategy: penetration | Low price to gain market share
+Pricing strategy: skimming | High price at first, then lowered
+Customer service | Assistance and advice given to customers

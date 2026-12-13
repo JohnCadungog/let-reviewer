@@ -1,0 +1,130 @@
+@ tle-explore
+# Cookery situations and troubleshooting
+Sauce is lumpy | Strain it or blend; whisk starch into liquid gradually next time
+Sauce too thin | Reduce it, or add a slurry or roux
+Sauce too salty | Dilute with unsalted stock or add more base ingredients
+Soup too greasy | Skim fat from the surface or chill and remove solidified fat
+Stock is cloudy | It was boiled or stirred; simmer gently and skim
+Fried food is greasy | Oil temperature too low
+Fried food burnt outside, raw inside | Oil temperature too high
+Meat is tough after braising | Not cooked long enough to soften collagen
+Steak is tough | Overcooked or sliced with the grain
+Vegetables turned olive green | Overcooked or cooked covered with acid
+Rice is mushy | Too much water or overcooked
+Rice is hard | Too little water or undercooked
+Pasta is sticky | Not enough water or not stirred early in cooking
+Omelette is brown and tough | Heat too high
+Mayonnaise separated | Oil added too fast; rescue by whisking into a new yolk
+Cake is dry | Overbaked or too much flour
+Custard has bubbles/holes | Baked too hot; use a water bath
+Bread dough does not rise | Dead yeast, cold place or too much salt
+Overcrowding the pan | Food steams instead of browns
+Seasoning to taste | Adjust salt and acid at the end of cooking
+Holding food for service | Keep hot food at 60 °C or above, cold food at 5 °C or below
+Plate presentation fails | Messy rim, poor color contrast, too much food
+Cooking for large groups | Use standardized recipes and batch cooking
+Kitchen station organization | Mise en place grouped by recipe and station
+Kitchen communication: "Heard" or "Oui, chef" | Acknowledges the order
+Kitchen term "86" | Item is no longer available
+Kitchen term "on the fly" | Needed immediately
+Kitchen term "behind" | Warning that someone is passing behind you
+Kitchen term "fire" | Start cooking the order
+Kitchen ticket (KOT) | Kitchen order ticket from the server
+# Food and beverage service situations
+Guest finds a hair in the food | Apologize sincerely, remove the dish, replace it promptly, inform the supervisor
+Guest is waiting too long | Acknowledge, apologize, give an update, offer bread or water
+Spilled drink on a guest | Apologize, offer a clean napkin, inform supervisor, offer dry cleaning
+Guest asks about ingredients for an allergy | Check with the kitchen; never guess
+Guest is drunk and wants more alcohol | Politely refuse service and inform the supervisor
+Guest wants to split the bill | Prepare separate checks as requested
+Wrong order served | Apologize and replace quickly
+Presenting the bill | Place in a folder, face down, beside the host or person who asked
+Clearing table timing | When all guests have finished the course
+Crumbing down | Removing crumbs before dessert
+Water service | Refill glasses without lifting them from the table
+Order of service at a table | Ladies first, then gentlemen, host last
+Suggestive selling example | "Would you like a dessert with your coffee?"
+Mise en place for waiters | Polished cutlery, folded napkins, condiments filled
+Side station | Service station with supplies near the dining area
+Cruet set | Salt, pepper, oil and vinegar holders
+Doily | Decorative paper or cloth placed under items
+Underliner | Plate placed under a bowl or cup
+Show plate removal | Removed before the main course is served (varies)
+Banquet service timing | All guests at a table are served at the same time
+Room service | Delivering food and drinks to hotel rooms
+Tray service | Food served on trays (hospitals, airlines)
+Counter service | Guests order and eat at a counter
+Cafeteria service line order | Trays, cold items, hot items, beverages, cashier
+# Food processing and preservation drills
+Best preservation for high-acid fruits in jars | Water-bath canning
+Best preservation for corned beef in cans | Pressure canning
+Why vinegar preserves food | Low pH stops microbial growth
+Why salt preserves food | Draws water out of microorganisms (osmosis)
+Why sugar preserves food | Lowers available water
+Why smoking preserves food | Drying and antimicrobial compounds in smoke
+Why freezing preserves food | Stops microbial growth; slows enzymes
+Why drying preserves food | Removes water needed by microorganisms
+Making vinegar | Alcoholic fermentation followed by acetic acid fermentation
+Coconut vinegar source | Fermented coconut water or sap
+Making nata de coco | Coconut water with sugar and acetic acid fermented by Acetobacter (Komagataeibacter) xylinus
+Kesong puti coagulant | Vinegar or rennet
+Meat processing tools | Meat grinder, sausage stuffer, slicer
+Sausage casing | Natural (intestine) or artificial (collagen, cellulose)
+Smokehouse | Structure for smoking meat or fish
+Dehydrator | Machine for drying food with controlled heat and airflow
+Refractometer use in jam making | Checks sugar concentration (°Brix)
+Gel test for jams | Spoon or plate test for setting point
+Setting point of jam | About 104 to 105 °C at sea level
+Product development steps | Idea, formulation, testing, sensory evaluation, packaging, costing, marketing
+Food business permits | Business permit, FDA License to Operate, product registration
+Halal certification | Certifies products as permissible for Muslims
+# Caregiving: child and elderly care drills
+Infant bath frequency | A few times a week is enough for newborns; keep diaper area clean daily
+Umbilical cord care | Keep clean and dry until it falls off
+Diaper rash prevention | Change diapers promptly, clean and dry the skin
+Signs of dehydration in infants | Few wet diapers, sunken fontanel, dry mouth
+Fontanel | Soft spot on a baby's skull
+Infant sleep position | On the back
+Choking hazard for toddlers | Small objects, nuts, whole grapes
+Child-safe medicine storage | Locked, out of reach
+Fall prevention for elderly | Remove clutter, install grab bars, good lighting, non-slip mats
+Nutrition for the elderly | Soft, nutrient-dense foods; enough fluids, calcium and fiber
+Elderly hydration | Older adults may not feel thirst; offer fluids regularly
+Sensory changes in aging | Decline in vision, hearing, taste and smell
+Reality orientation | Reminding confused clients of time, place and person
+Validation therapy | Accepting the feelings of persons with dementia
+Caregiver's documentation | Record care given, observations and changes in condition
+Reporting changes | Report unusual signs to the nurse or family immediately
+Confidentiality in caregiving | Do not share client information without permission
+Respecting client independence | Let clients do what they can for themselves
+Caregiver's personal safety | Use proper body mechanics and PPE
+@ tle-common
+# Entrepreneurship and marketing drills
+Selling price: cost ₱80, markup 25% | ₱100
+Markup percentage: cost ₱50, price ₱75 | 50%
+Gross profit: sales ₱20,000, cost of goods ₱12,000 | ₱8,000
+Net profit: gross profit ₱8,000, expenses ₱3,000 | ₱5,000
+Profit margin: net profit ₱5,000 on sales ₱20,000 | 25%
+ROI: profit ₱2,000 on ₱10,000 capital | 20%
+Product costing for 24 cupcakes costing ₱480 | ₱20 per cupcake
+Pricing with 30% food cost for a ₱45 cost dish | About ₱150
+Market research methods | Surveys, interviews, observation, focus groups
+Focus group | Small group discussion to gather opinions
+Branding | Creating a name, logo and image for a product
+Logo | Symbol representing a business
+Tagline (slogan) | Short memorable phrase about a product
+Promotion tools | Advertising, sales promotion, personal selling, public relations, social media
+Social media marketing | Promoting products on online platforms
+Online selling regulations | Follow consumer and e-commerce laws (RA 11967 Internet Transactions Act, 2023)
+Customer relationship | Building loyalty through good service
+Competitors | Businesses offering similar products
+Business idea sources | Hobbies, skills, community needs, trends
+Startup capital sources | Savings, family, loans, partners, government programs
+Government support for MSMEs | DTI Negosyo Centers, SB Corporation loans
+Negosyo Center | DTI office assisting small businesses (RA 10644, Go Negosyo Act)
+MSME | Micro, Small and Medium Enterprises
+Micro enterprise asset limit | Up to ₱3 million in assets (excluding land)
+Record of sales | Daily log of items sold and income
+Inventory turnover | How often stock is sold and replaced
+Spoilage cost | Loss from expired or damaged goods
+Business ethics in food business | Honest labels, fair prices, safe products

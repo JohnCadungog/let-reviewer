@@ -1,0 +1,265 @@
+@ math
+# Numbers and operations
+Prime number | Whole number greater than 1 with exactly two factors, 1 and itself
+Composite number | Whole number greater than 1 with more than two factors
+Is 1 prime or composite? | Neither
+Only even prime number | 2
+Prime numbers less than 30 | 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+GCF of 12 and 18 | 6
+LCM of 4 and 6 | 12
+LCM of 6, 8 and 12 | 24
+GCF of 24 and 36 | 12
+Divisibility by 3 | Sum of the digits is divisible by 3
+Divisibility by 4 | Last two digits form a number divisible by 4
+Divisibility by 6 | Divisible by both 2 and 3
+Divisibility by 9 | Sum of the digits is divisible by 9
+Divisibility by 11 | Difference of alternating digit sums is 0 or divisible by 11
+PEMDAS (GEMDAS) | Order of operations: grouping, exponents, multiplication/division left to right, addition/subtraction left to right
+8 + 4 × 3 − 6 ÷ 2 | 17
+2³ + 3² | 17
+Integers | Whole numbers and their negatives ( ..., −2, −1, 0, 1, 2, ...)
+Rational number | Can be written as a/b where a and b are integers and b ≠ 0
+Irrational number | Cannot be written as a fraction; non-terminating, non-repeating decimal (π, √2)
+Is 0.333... rational? | Yes, it equals 1/3
+(−6) × (−4) | 24
+(−18) ÷ 3 | −6
+Absolute value of −7 | 7
+Reciprocal of 3/5 | 5/3
+3/4 + 2/3 | 17/12 (or 1 5/12)
+5/6 − 1/4 | 7/12
+2/3 × 9/10 | 3/5
+3/4 ÷ 3/8 | 2
+0.75 as a fraction | 3/4
+0.125 as a fraction | 1/8
+5/8 as a decimal | 0.625
+2/5 as a percent | 40%
+Scientific notation of 45,000 | 4.5 × 10⁴
+Scientific notation of 0.0032 | 3.2 × 10⁻³
+Any nonzero number to the zero power | 1
+a^m × a^n | a^(m+n)
+(a^m)^n | a^(mn)
+a^m ÷ a^n | a^(m−n)
+a^(−n) | 1 / a^n
+√144 | 12
+√50 simplified | 5√2
+Cube root of 64 | 4
+Roman numeral MCMXCIX | 1999
+Roman numeral XLIV | 44
+Roman numeral MMXXV | 2025
+# Ratio, percent and word problems
+Ratio | Comparison of two quantities by division
+Proportion | Equation stating two ratios are equal
+Direct variation | y = kx; as x increases, y increases
+Inverse variation | y = k/x; as x increases, y decreases
+If 3 pens cost ₱45, how much are 7 pens? | ₱105
+Divide ₱600 in the ratio 2:3 | ₱240 and ₱360
+25% of 80 | 20
+What percent of 50 is 15? | 30%
+40 is 20% of what number? | 200
+Percent increase from 50 to 60 | 20%
+Percent decrease from 80 to 60 | 25%
+A ₱1,200 item is 25% off. Sale price? | ₱900
+Simple interest formula | I = Prt (principal × rate × time)
+Interest on ₱10,000 at 5% per year for 3 years (simple) | ₱1,500
+Compound interest formula | A = P(1 + r/n)^(nt)
+₱1,000 at 10% compounded annually for 2 years | ₱1,210
+Distance formula (motion) | d = rt (distance = rate × time)
+A car travels 240 km in 4 hours. Speed? | 60 km/h
+Work problem: A does a job in 6 h, B in 3 h. Together? | 2 hours (1/6 + 1/3 = 1/2)
+Average of 85, 90 and 95 | 90
+Consecutive integers sum to 45 (three numbers) | 14, 15, 16
+Sum of two numbers is 20, difference is 4 | 12 and 8
+Age problem: A is twice B. In 5 years their sum is 40. B now? | 10 (B = 10, A = 20)
+Discount | Amount taken off the original price
+Mark-up | Amount added to cost to get the selling price
+Commission of 5% on ₱40,000 sales | ₱2,000
+VAT rate in the Philippines | 12%
+1 kilometer | 1,000 meters
+1 meter | 100 centimeters
+1 inch | 2.54 centimeters
+1 foot | 12 inches (about 30.48 cm)
+1 kilogram | 1,000 grams (about 2.2 pounds)
+1 liter | 1,000 milliliters
+1 hectare | 10,000 square meters
+1 dozen | 12
+1 gross | 144 (12 dozen)
+Celsius to Fahrenheit | F = (9/5)C + 32
+100 °C in Fahrenheit | 212 °F
+# Algebra
+Variable | Symbol that stands for an unknown value
+Coefficient | Numerical factor of a term (in 5x, it is 5)
+Like terms | Terms with the same variables and exponents
+Solve: 3x + 5 = 20 | x = 5
+Solve: 2(x − 3) = 10 | x = 8
+Solve: x/4 = 7 | x = 28
+Solve: 5x − 7 = 3x + 9 | x = 8
+Solve: x² = 49 | x = 7 or x = −7
+Solve: x² − 5x + 6 = 0 | x = 2 or x = 3
+Quadratic formula | x = [−b ± √(b² − 4ac)] / 2a
+Discriminant | b² − 4ac
+Discriminant > 0 | Two distinct real roots
+Discriminant = 0 | One real (double) root
+Discriminant < 0 | No real roots (two complex roots)
+Sum of roots of ax² + bx + c = 0 | −b/a
+Product of roots of ax² + bx + c = 0 | c/a
+(a + b)² | a² + 2ab + b²
+(a − b)² | a² − 2ab + b²
+(a + b)(a − b) | a² − b²
+Factor x² − 9 | (x + 3)(x − 3)
+Factor x² + 7x + 12 | (x + 3)(x + 4)
+Factor 2x² + 6x | 2x(x + 3)
+a³ − b³ | (a − b)(a² + ab + b²)
+a³ + b³ | (a + b)(a² − ab + b²)
+Slope formula | m = (y₂ − y₁) / (x₂ − x₁)
+Slope of line through (1, 2) and (3, 8) | 3
+Slope-intercept form | y = mx + b
+Point-slope form | y − y₁ = m(x − x₁)
+Slope of a horizontal line | 0
+Slope of a vertical line | Undefined
+Parallel lines | Have equal slopes
+Perpendicular lines | Slopes are negative reciprocals (product = −1)
+y-intercept of y = 2x − 5 | −5
+Function | Relation where each input has exactly one output
+Vertical line test | A graph is a function if no vertical line crosses it more than once
+f(x) = 2x + 3; f(4) | 11
+Domain | Set of all possible input (x) values
+Range | Set of all possible output (y) values
+Linear inequality: 2x − 1 > 7 | x > 4
+Flip the inequality sign when | Multiplying or dividing both sides by a negative number
+System: x + y = 10, x − y = 2 | x = 6, y = 4
+log₁₀ 1000 | 3
+log₂ 8 | 3
+Logarithm definition | log_b a = c means b^c = a
+Arithmetic sequence | Each term differs from the one before by a constant difference d
+nth term of arithmetic sequence | aₙ = a₁ + (n − 1)d
+Sum of arithmetic series | Sₙ = n/2 (a₁ + aₙ)
+Geometric sequence | Each term is multiplied by a constant ratio r
+nth term of geometric sequence | aₙ = a₁ × r^(n−1)
+Sum of first 100 positive integers | 5,050
+Next term: 2, 6, 18, 54, ... | 162
+Next term: 1, 1, 2, 3, 5, 8, ... | 13 (Fibonacci sequence)
+Fibonacci sequence | Each term is the sum of the two before it
+Golden ratio (φ) | About 1.618
+Mathematics in the Modern World | GE course on patterns in nature, mathematical language, problem solving, statistics and logic
+# Geometry and measurement
+Point, line, plane | Undefined terms of geometry
+Acute angle | Less than 90°
+Right angle | Exactly 90°
+Obtuse angle | Between 90° and 180°
+Straight angle | Exactly 180°
+Reflex angle | Between 180° and 360°
+Complementary angles | Sum to 90°
+Supplementary angles | Sum to 180°
+Complement of 35° | 55°
+Supplement of 110° | 70°
+Vertical angles | Opposite angles formed by intersecting lines; they are equal
+Sum of interior angles of a triangle | 180°
+Sum of interior angles of a polygon | (n − 2) × 180°
+Sum of interior angles of a hexagon | 720°
+Each interior angle of a regular hexagon | 120°
+Sum of exterior angles of any convex polygon | 360°
+Number of diagonals of a polygon | n(n − 3) / 2
+Diagonals of a pentagon | 5
+Equilateral triangle | All three sides equal
+Isosceles triangle | At least two sides equal
+Scalene triangle | No sides equal
+Pythagorean theorem | a² + b² = c² in a right triangle (c = hypotenuse)
+Legs 6 and 8; hypotenuse? | 10
+Legs 5 and 12; hypotenuse? | 13
+Triangle inequality | Sum of any two sides must be greater than the third side
+Area of a rectangle | length × width
+Area of a triangle | ½ × base × height
+Area of a parallelogram | base × height
+Area of a trapezoid | ½ (b₁ + b₂) × h
+Area of a circle | πr²
+Circumference of a circle | 2πr or πd
+Area of a circle with radius 7 (π = 22/7) | 154 square units
+Perimeter of a square with side 9 | 36
+Volume of a rectangular prism | l × w × h
+Volume of a cube with edge 4 | 64 cubic units
+Volume of a cylinder | πr²h
+Volume of a cone | ⅓ πr²h
+Volume of a sphere | (4/3) πr³
+Surface area of a cube | 6s²
+Surface area of a sphere | 4πr²
+Volume of a pyramid | ⅓ × base area × height
+Radius | Distance from center to any point on the circle
+Chord | Segment joining two points on a circle
+Diameter | Longest chord; passes through the center; twice the radius
+Tangent line | Touches a circle at exactly one point
+Central angle | Vertex at the center; equal to its intercepted arc
+Inscribed angle | Half of its intercepted arc
+Similar figures | Same shape, proportional sides, different size possible
+Congruent figures | Same shape and same size
+Distance formula | d = √[(x₂ − x₁)² + (y₂ − y₁)²]
+Midpoint formula | ((x₁ + x₂)/2, (y₁ + y₂)/2)
+Distance between (0, 0) and (3, 4) | 5
+sin θ | opposite / hypotenuse
+cos θ | adjacent / hypotenuse
+tan θ | opposite / adjacent
+SOH-CAH-TOA | Memory aid for sine, cosine and tangent ratios
+sin 30° | ½
+cos 60° | ½
+tan 45° | 1
+sin² θ + cos² θ | 1
+# Statistics, probability and logic
+Mean | Sum of values divided by the number of values
+Median | Middle value of ordered data
+Mode | Most frequent value
+Range | Highest value minus lowest value
+Median of 4, 8, 6, 2, 10 | 6
+Median of 3, 5, 7, 9 | 6
+Mode of 3, 5, 5, 7, 8, 8, 8 | 8
+Bimodal | Data set with two modes
+Standard deviation | Measure of how spread out values are from the mean
+Variance | Square of the standard deviation
+Normal distribution | Bell-shaped, symmetric curve; mean = median = mode
+68-95-99.7 rule | Percent of data within 1, 2 and 3 standard deviations of the mean in a normal curve
+Positively skewed | Tail to the right; mean > median
+Negatively skewed | Tail to the left; mean < median
+z-score | (x − mean) / standard deviation
+Population | Entire group being studied
+Sample | Subset of the population
+Parameter | Measure describing a population
+Statistic | Measure describing a sample
+Nominal data | Categories with no order (sex, religion)
+Ordinal data | Categories with order but unequal intervals (rank, rating)
+Interval data | Equal intervals, no true zero (temperature in °C)
+Ratio data | Equal intervals with a true zero (height, weight)
+Pearson r | Measures linear correlation between two variables (−1 to +1)
+Probability formula | Favorable outcomes / total outcomes
+Probability of heads on a fair coin | ½
+Probability of rolling a 6 on one die | 1/6
+Probability of a sum of 7 with two dice | 1/6 (6 of 36 outcomes)
+Probability of drawing an ace from 52 cards | 1/13
+Complement rule | P(not A) = 1 − P(A)
+Independent events | P(A and B) = P(A) × P(B)
+Mutually exclusive events | Cannot happen at the same time; P(A or B) = P(A) + P(B)
+Fundamental counting principle | If one task has m ways and another n ways, both have m × n ways
+5! (5 factorial) | 120
+0! | 1
+Permutation | Arrangement where order matters: nPr = n! / (n − r)!
+Combination | Selection where order does not matter: nCr = n! / [r!(n − r)!]
+Ways to arrange 4 books on a shelf | 24
+Ways to choose 2 from 5 | 10
+Ways to arrange letters of "BOOK" | 12 (4!/2!)
+Proposition | Statement that is either true or false
+Negation of p | ~p; has the opposite truth value
+Conjunction (p ∧ q) | True only when both p and q are true
+Disjunction (p ∨ q) | False only when both p and q are false
+Conditional (p → q) | False only when p is true and q is false
+Biconditional (p ↔ q) | True when p and q have the same truth value
+Converse of p → q | q → p
+Inverse of p → q | ~p → ~q
+Contrapositive of p → q | ~q → ~p (logically equivalent to the original)
+Tautology | Statement that is always true
+Contradiction (logic) | Statement that is always false
+Inductive reasoning | From specific examples to a general conclusion
+Deductive reasoning | From general premises to a specific conclusion
+Venn diagram | Uses overlapping circles to show relationships between sets
+Union of sets (A ∪ B) | Elements in A or B or both
+Intersection of sets (A ∩ B) | Elements in both A and B
+Subsets of a set with n elements | 2^n
+Empty set | Set with no elements, written { } or ∅
+Binary 1011 in decimal | 11
+Decimal 10 in binary | 1010

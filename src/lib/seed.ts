@@ -3,6 +3,7 @@ import { SAMPLE_LESSONS, SAMPLE_QUESTIONS } from '../data/samples'
 import { newCard } from './srs'
 import { SAMPLE_TOPICS } from '../data/topics'
 import { addPathCard, addTopic } from '../services/content'
+import { seedPack } from './pack'
 
 export async function seedIfEmpty() {
   if (await getSetting('seeded', false)) return
@@ -36,6 +37,7 @@ export async function seedIfEmpty() {
 
 /** Sample topics with level paths, added once (also for people who already had v1 or v2). */
 export async function seedTopics() {
+  void seedPack() // built-in 6,000-card pack; loads in the background once
   if (await getSetting('seededV2', false)) return
   await setSetting('seededV2', true)
   for (const t of SAMPLE_TOPICS) {
